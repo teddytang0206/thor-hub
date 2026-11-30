@@ -660,29 +660,6 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Rare Random Crash",
-          "en": "Rare Random Crash"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #90 verfolgen.",
-            "en": "No fix published yet. Follow issue #90."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #90",
-          "en": "GitHub issue #90"
-        },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/90"
-      },
-      {
-        "id": "A2",
-        "status": "open",
-        "symptom": {
           "de": "Feature suggestion: Toggleable visibility for individual on-screen buttons (like DuckStation)",
           "en": "Feature suggestion: Toggleable visibility for individual on-screen buttons (like DuckStation)"
         },
@@ -701,79 +678,10 @@
           "en": "GitHub issue #88"
         },
         "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/88"
-      },
-      {
-        "id": "A3",
-        "status": "open",
-        "symptom": {
-          "de": "ff7recomp",
-          "en": "ff7recomp"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #86 verfolgen.",
-            "en": "No fix published yet. Follow issue #86."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #86",
-          "en": "GitHub issue #86"
-        },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/86"
-      },
-      {
-        "id": "A4",
-        "status": "open",
-        "symptom": {
-          "de": "FF7Recomp",
-          "en": "FF7Recomp"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #84 verfolgen.",
-            "en": "No fix published yet. Follow issue #84."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #84",
-          "en": "GitHub issue #84"
-        },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/84"
-      },
-      {
-        "id": "A5",
-        "status": "open",
-        "symptom": {
-          "de": "bmw2005",
-          "en": "bmw2005"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #83 verfolgen.",
-            "en": "No fix published yet. Follow issue #83."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #83",
-          "en": "GitHub issue #83"
-        },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/83"
       }
     ],
-    "sterne": 121,
-    "zuletzt_aktiv": "2026-11-26",
+    "sterne": 129,
+    "zuletzt_aktiv": "2026-11-30",
     "pruefdatum": null,
     "entwurf_vom": "2026-11-26"
   },
@@ -825,6 +733,52 @@
         "id": "A1",
         "status": "open",
         "symptom": {
+          "de": "[Feature]: Provide a joint screenshot of both screen instead of taking two seperate screenshot",
+          "en": "[Feature]: Provide a joint screenshot of both screen instead of taking two seperate screenshot"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #30 verfolgen.",
+            "en": "No fix published yet. Follow issue #30."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #30",
+          "en": "GitHub issue #30"
+        },
+        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/30"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "[Bug]: D-Pad Navigation isn't working",
+          "en": "[Bug]: D-Pad Navigation isn't working"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #27 verfolgen.",
+            "en": "No fix published yet. Follow issue #27."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #27",
+          "en": "GitHub issue #27"
+        },
+        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/27"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
           "de": "Cocoon's splash screen animation gets skipped on startup",
           "en": "Cocoon's splash screen animation gets skipped on startup"
         },
@@ -843,52 +797,6 @@
           "en": "GitHub issue #22"
         },
         "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/22"
-      },
-      {
-        "id": "A2",
-        "status": "open",
-        "symptom": {
-          "de": "catpuccin theme",
-          "en": "catpuccin theme"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #21 verfolgen.",
-            "en": "No fix published yet. Follow issue #21."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #21",
-          "en": "GitHub issue #21"
-        },
-        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/21"
-      },
-      {
-        "id": "A3",
-        "status": "open",
-        "symptom": {
-          "de": "Trigger Setting descriptions are swapped.",
-          "en": "Trigger Setting descriptions are swapped."
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #18 verfolgen.",
-            "en": "No fix published yet. Follow issue #18."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #18",
-          "en": "GitHub issue #18"
-        },
-        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/18"
       },
       {
         "id": "A4",
@@ -917,8 +825,8 @@
         "id": "A5",
         "status": "open",
         "symptom": {
-          "de": "Screen Record",
-          "en": "Screen Record"
+          "de": "Home and Back Focus Lock gets randomly enabled with BDSA on",
+          "en": "Home and Back Focus Lock gets randomly enabled with BDSA on"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -926,19 +834,19 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #7 verfolgen.",
-            "en": "No fix published yet. Follow issue #7."
+            "de": "Noch keine Lösung veröffentlicht. Issue #3 verfolgen.",
+            "en": "No fix published yet. Follow issue #3."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #7",
-          "en": "GitHub issue #7"
+          "de": "GitHub-Issue #3",
+          "en": "GitHub issue #3"
         },
-        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/7"
+        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/3"
       }
     ],
-    "sterne": 117,
-    "zuletzt_aktiv": "2026-11-26",
+    "sterne": 127,
+    "zuletzt_aktiv": "2026-11-30",
     "pruefdatum": null,
     "entwurf_vom": "2026-11-26"
   },
@@ -1089,5 +997,609 @@
     "zuletzt_aktiv": "2026-11-26",
     "pruefdatum": null,
     "entwurf_vom": "2026-11-26"
+  },
+  {
+    "id": "gaft",
+    "auto": true,
+    "repo": "andreyvelsk/GAFT",
+    "spiel": "GAFT",
+    "mod_name": "andreyvelsk/GAFT",
+    "typ": "dual-screen-mod",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "GAFT",
+      "website"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: A curated collection of games and apps that truly shine on the AYN Thor dual-screen handheld console",
+      "en": "Description from GitHub: A curated collection of games and apps that truly shine on the AYN Thor dual-screen handheld console"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/andreyvelsk/GAFT",
+    "entwickler_thread": "https://github.com/andreyvelsk/GAFT/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://andreyvelsk.github.io/GAFT/"
+      }
+    ],
+    "bekannte_fehler": [],
+    "sterne": 28,
+    "zuletzt_aktiv": "2026-11-30",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-11-30"
+  },
+  {
+    "id": "spirit-tracks-recomp",
+    "auto": true,
+    "repo": "dguillot-gh/spirit-tracks-recomp",
+    "spiel": "spirit tracks recomp",
+    "mod_name": "dguillot-gh/spirit-tracks-recomp",
+    "typ": "recomp",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "spirit-tracks-recomp",
+      "spirit tracks recomp"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Native PC and Android port of Zelda: Spirit Tracks (DS) by static recompilation. No game data: build from your own ROM.",
+      "en": "Description from GitHub: Native PC and Android port of Zelda: Spirit Tracks (DS) by static recompilation. No game data: build from your own ROM."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/dguillot-gh/spirit-tracks-recomp",
+    "entwickler_thread": "https://github.com/dguillot-gh/spirit-tracks-recomp/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Feature request: controller button remapping (A/B swap)",
+          "en": "Feature request: controller button remapping (A/B swap)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #49 verfolgen.",
+            "en": "No fix published yet. Follow issue #49."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #49",
+          "en": "GitHub issue #49"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/spirit-tracks-recomp/issues/49"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "[Feature request] Hide all on screen button, even the \"Menu\", maybe add the option to bind it to a keycombo ( Start + select )",
+          "en": "[Feature request] Hide all on screen button, even the \"Menu\", maybe add the option to bind it to a keycombo ( Start + select )"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #47 verfolgen.",
+            "en": "No fix published yet. Follow issue #47."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #47",
+          "en": "GitHub issue #47"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/spirit-tracks-recomp/issues/47"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "[Feature request] Add option to bind keys",
+          "en": "[Feature request] Add option to bind keys"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #46 verfolgen.",
+            "en": "No fix published yet. Follow issue #46."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #46",
+          "en": "GitHub issue #46"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/spirit-tracks-recomp/issues/46"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Recomp is not detected by Lossless Scaling",
+          "en": "Recomp is not detected by Lossless Scaling"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #27 verfolgen.",
+            "en": "No fix published yet. Follow issue #27."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #27",
+          "en": "GitHub issue #27"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/spirit-tracks-recomp/issues/27"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Support for Frame Interpolation",
+          "en": "Support for Frame Interpolation"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #26 verfolgen.",
+            "en": "No fix published yet. Follow issue #26."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #26",
+          "en": "GitHub issue #26"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/spirit-tracks-recomp/issues/26"
+      }
+    ],
+    "sterne": 65,
+    "zuletzt_aktiv": "2026-11-30",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-11-30"
+  },
+  {
+    "id": "phantom-hourglass-recomp",
+    "auto": true,
+    "repo": "dguillot-gh/phantom-hourglass-recomp",
+    "spiel": "phantom hourglass recomp",
+    "mod_name": "dguillot-gh/phantom-hourglass-recomp",
+    "typ": "recomp",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "phantom-hourglass-recomp",
+      "phantom hourglass recomp"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
+      "en": "Description from GitHub: Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/dguillot-gh/phantom-hourglass-recomp",
+    "entwickler_thread": "https://github.com/dguillot-gh/phantom-hourglass-recomp/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Feature request: controller button remapping (A/B swap)",
+          "en": "Feature request: controller button remapping (A/B swap)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #45 verfolgen.",
+            "en": "No fix published yet. Follow issue #45."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #45",
+          "en": "GitHub issue #45"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/issues/45"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Linux build",
+          "en": "Linux build"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #44 verfolgen.",
+            "en": "No fix published yet. Follow issue #44."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #44",
+          "en": "GitHub issue #44"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/issues/44"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "PC: dynamic screens, graphics fixes and a configurable interface (my fork, in case any of it is useful)",
+          "en": "PC: dynamic screens, graphics fixes and a configurable interface (my fork, in case any of it is useful)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #39 verfolgen.",
+            "en": "No fix published yet. Follow issue #39."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #39",
+          "en": "GitHub issue #39"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/issues/39"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Request: Fully Single Screen with all controls mapped to the controller",
+          "en": "Request: Fully Single Screen with all controls mapped to the controller"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #38 verfolgen.",
+            "en": "No fix published yet. Follow issue #38."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #38",
+          "en": "GitHub issue #38"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/issues/38"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "[Feature Request] Add support for the Brazilian Portuguese (PT-BR) version",
+          "en": "[Feature Request] Add support for the Brazilian Portuguese (PT-BR) version"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #28 verfolgen.",
+            "en": "No fix published yet. Follow issue #28."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #28",
+          "en": "GitHub issue #28"
+        },
+        "quelle_url": "https://github.com/dguillot-gh/phantom-hourglass-recomp/issues/28"
+      }
+    ],
+    "sterne": 111,
+    "zuletzt_aktiv": "2026-11-30",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-11-30"
+  },
+  {
+    "id": "walkthor",
+    "auto": true,
+    "repo": "nerf-herder-29/WalkThor",
+    "spiel": "Walk Thor",
+    "mod_name": "nerf-herder-29/WalkThor",
+    "typ": "app",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "WalkThor",
+      "Walk Thor"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: This is an Android app for the bottom screen of the AYN Thor that displays game guides in a clean, sleek fashion.",
+      "en": "Description from GitHub: This is an Android app for the bottom screen of the AYN Thor that displays game guides in a clean, sleek fashion."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/nerf-herder-29/WalkThor",
+    "entwickler_thread": "https://github.com/nerf-herder-29/WalkThor/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [],
+    "sterne": 21,
+    "zuletzt_aktiv": "2026-11-30",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-11-30"
+  },
+  {
+    "id": "thor-wayfinder",
+    "auto": true,
+    "repo": "Thor-Wayfinder/thor-wayfinder",
+    "spiel": "thor wayfinder",
+    "mod_name": "Thor-Wayfinder/thor-wayfinder",
+    "typ": "app",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "thor-wayfinder",
+      "thor wayfinder",
+      "ayn",
+      "multi screen",
+      "thor",
+      "utility application"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Wayfinder — two screens, one controller. Moves apps between the AYN Thor's screens, per-game controls, quick panel. Source-available.",
+      "en": "Description from GitHub: Wayfinder — two screens, one controller. Moves apps between the AYN Thor's screens, per-game controls, quick panel. Source-available."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/Thor-Wayfinder/thor-wayfinder",
+    "entwickler_thread": "https://github.com/Thor-Wayfinder/thor-wayfinder/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://ko-fi.com/thorwayfinder"
+      }
+    ],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "2.4GHz 8bitdo Controller Beta Bug",
+          "en": "2.4GHz 8bitdo Controller Beta Bug"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #155 verfolgen.",
+            "en": "No fix published yet. Follow issue #155."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #155",
+          "en": "GitHub issue #155"
+        },
+        "quelle_url": "https://github.com/Thor-Wayfinder/thor-wayfinder/issues/155"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Odin 3/ single screen handheld support. ULTIMATE DOCKED EXPERIENCE. [Feature Request]",
+          "en": "Odin 3/ single screen handheld support. ULTIMATE DOCKED EXPERIENCE. [Feature Request]"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #153 verfolgen.",
+            "en": "No fix published yet. Follow issue #153."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #153",
+          "en": "GitHub issue #153"
+        },
+        "quelle_url": "https://github.com/Thor-Wayfinder/thor-wayfinder/issues/153"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Rumble/Vibration",
+          "en": "Rumble/Vibration"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #152 verfolgen.",
+            "en": "No fix published yet. Follow issue #152."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #152",
+          "en": "GitHub issue #152"
+        },
+        "quelle_url": "https://github.com/Thor-Wayfinder/thor-wayfinder/issues/152"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "[Bug] Controller Focus Mode \"Always Bottom\" causes ghost touches on the bottom screen when touching the top screen (AYN Thor, v1.4.1)",
+          "en": "[Bug] Controller Focus Mode \"Always Bottom\" causes ghost touches on the bottom screen when touching the top screen (AYN Thor, v1.4.1)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #147 verfolgen.",
+            "en": "No fix published yet. Follow issue #147."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #147",
+          "en": "GitHub issue #147"
+        },
+        "quelle_url": "https://github.com/Thor-Wayfinder/thor-wayfinder/issues/147"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "[BUG] Home removes cursor and controls, focus mode keeps reverting to auto, fixed by restarting Wayfinder's accessibility service",
+          "en": "[BUG] Home removes cursor and controls, focus mode keeps reverting to auto, fixed by restarting Wayfinder's accessibility service"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #145 verfolgen.",
+            "en": "No fix published yet. Follow issue #145."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #145",
+          "en": "GitHub issue #145"
+        },
+        "quelle_url": "https://github.com/Thor-Wayfinder/thor-wayfinder/issues/145"
+      }
+    ],
+    "sterne": 237,
+    "zuletzt_aktiv": "2026-11-30",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-11-30"
   }
 ]
