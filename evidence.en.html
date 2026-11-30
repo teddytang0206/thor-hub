@@ -11,7 +11,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="theme-color" content="#141228">
 <link rel="alternate" hreflang="de" href="evidence.html">
-<link rel="stylesheet" href="styles.css?v=202611300235">
+<link rel="stylesheet" href="styles.css?v=202611300242">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -51,18 +51,18 @@
     <div class="callout">
       <p style="margin:0">The install helper exists in two versions. It's switched off in this public GitHub Pages version, because the feature it uses to ask Claude only works inside a Claude artifact page. I have a test version with the helper there. The reason is explained under <a href="#fehl">failed attempts</a>.</p>
     </div>
-    <p>Things V1 deliberately leaves out: user accounts, comments, hosting files and finding new mods automatically. That's how the backlog from 17 Nov puts it.</p>
+    <p>Things V1 deliberately leaves out: user accounts, comments and hosting files. Finding new mods automatically was on this list on 17 Nov, but I added it on 26 Nov after all.</p>
 
     <h2 id="stand">2 · Done criteria and test status</h2>
-    <p>I set the criteria on 17 Nov with the app planner. To be honest, none of them is fully checked yet. So far only Claude has run pre-tests.</p>
+    <p>I set the criteria on 17 Nov with the app planner. On 30 Nov I tested two of them myself, and both worked. The rest are still open or were dropped by a later decision.</p>
     <div class="tablewrap"><table>
-      <thead><tr><th>#</th><th>Criterion</th><th>Status on 24 Nov</th></tr></thead>
+      <thead><tr><th>#</th><th>Criterion</th><th>Status on 30 Nov</th></tr></thead>
       <tbody>
         <tr><td>1</td><td>All 5 mod pages complete and checked against the original source</td><td><span class="badge bad">changed</span> On 26 Nov I decided the hub runs fully automatically and I no longer check pages by hand. That drops this criterion. The first five pages no longer carry a review label, only a date and a note that the original source wins if in doubt. Automatic ones are marked "automatic · not checked".</td></tr>
-        <tr><td>2</td><td>Misspellings lead to the right mod page</td><td><span class="badge ok">pre-test 14/14</span> Claude ran 14 automated search cases (<code>tests/search.test.js</code>). My own test with 5 spellings is still to do.</td></tr>
+        <tr><td>2</td><td>Misspellings lead to the right mod page</td><td><span class="badge ok">passed</span> On 30 Nov I typed in misspellings myself and every one led to the right page. Before that, Claude had run 14 automated search cases (<code>tests/search.test.js</code>).</td></tr>
         <tr><td>3</td><td>Helper: at least 8 of 10 cases right, says "unknown" when it doesn't know, no harmful instruction</td><td><span class="badge warn">open</span> The helper is built but has never been tested with real cases. That's the <a href="#test">next test</a>.</td></tr>
         <tr><td>4</td><td>A test person with a Thor finds the requirements without help</td><td><span class="badge warn">open</span> I haven't asked anyone yet.</td></tr>
-        <tr><td>5</td><td>Every download path leads to the original source, no files in the hub</td><td><span class="badge warn">partly</span> Built that way, the hub has no downloads of its own. I haven't done the link check yet.</td></tr>
+        <tr><td>5</td><td>Every download path leads to the original source, no files in the hub</td><td><span class="badge ok">passed</span> On 30 Nov I clicked through the download paths myself. All of them lead to the original source, and the hub has no downloads of its own.</td></tr>
         <tr><td>6</td><td>Easy to use on the Thor</td><td><span class="badge warn">open</span> Only looked at in a phone-sized test browser (412 px) so far, not on the device.</td></tr>
       </tbody>
     </table></div>
@@ -84,6 +84,7 @@
         <tr><td>24 Nov</td><td>Retro design</td><td>At my request Claude switched the design to an 8-bit and 16-bit look. Headings and labels use a pixel font, body text uses a readable pixel sans. There are no logos or trademarks of console makers.</td></tr>
         <tr><td>26 Nov</td><td>Fully automatic intake of new mods</td><td>At my request a GitHub Action now searches for new repos every Monday and adds matching ones to the hub without review. The page is built from GitHub data only (description, license, APK in a release, open issues), no AI. The script never touches pages created by hand.</td></tr>
         <tr><td>26 Nov</td><td>First automatic run and apps</td><td>The first run added 5 entries, the per-run limit. Three of them were Thor apps rather than game mods (a launcher, a button tool, an assistant). I decided apps like these are welcome in the hub. They get the type "App", and Claude drew original pixel art for all five, which is kept when the weekly run refreshes them.</td></tr>
+        <tr><td>30 Nov</td><td>My own tests</td><td>I tested criterion 2 (misspellings) and criterion 5 (download paths) myself. Both worked.</td></tr>
         <tr><td>26 Nov</td><td>Images and language switch</td><td>Each mod now has its own pixel art image that Claude drew with a script. I also got a German/English switch. The mod pages exist in both languages, and the helper answers in the selected one.</td></tr>
       </tbody>
     </table></div>
@@ -149,7 +150,7 @@ Reply ONLY with JSON: {"type":..., "reference":..., "text":..., "steps":[...], "
     <div class="tablewrap"><table>
       <thead><tr><th>What happened</th><th>Decision</th></tr></thead>
       <tbody>
-        <tr><td>In D2 I briefly put automatic discovery of new mods into the MVP. That's far too much work for one person, and the entries would have been unchecked.</td><td>Taken out again. It can come later, for example through a GitHub pipeline.</td></tr>
+        <tr><td>In D2 I briefly put automatic discovery of new mods into the MVP. Back then it looked like too much work for one person, and the entries would have been unchecked.</td><td>Taken out of the MVP at first. On 26 Nov I added it after all: a GitHub Action now looks for new mods every week and adds them without review (see the iteration log and the entries further down).</td></tr>
         <tr><td>The official Dusklight site said nothing about dual screen on the Thor.</td><td>I sent the fork with dual-screen support. The page now points to the fork and lists the original as another source.</td></tr>
         <tr><td>Claude wrote that dual screen wasn't confirmed for Black Ops II.</td><td>It's a recomp and doesn't need it. The template now has a "type" field with dual-screen mod or recomp.</td></tr>
         <tr><td>I'm not sure the Stardew mod is the same one as in the TikTok video from D1. The repo has one star and lists no known issues.</td><td>It stays in, with a note on its page. Comparing it with the video is still to do.</td></tr>
