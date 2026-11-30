@@ -45,7 +45,7 @@
       more: "Mehr dazu: ", knownErr: id => `Bekannter Fehler ${id}`, askThread: ["Frag im ", "Entwickler-Thread", " nach. Dort lesen die Entwickler mit."],
       kinds: { loesung: "Lösung", offen: "Bekannt, noch ohne Lösung", rueckfrage: "Rückfrage", unbekannt: "Unbekannt" },
       loadFail: "Die Steckbriefe konnten nicht geladen werden. Bitte Seite neu laden.",
-      navHub: "Hub", navEvidence: "Build Evidence (D3)", skip: "Zum Inhalt springen", langGroup: "Sprache",
+      navHub: "Hub", skip: "Zum Inhalt springen", langGroup: "Sprache",
       footer: "Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle. MVP V1 von Teddy Tang, HdM, WiSe 2026/27. Neue Mods kommen jede Woche automatisch dazu und werden nicht von Hand geprüft. Die Bilder sind eigene Pixel-Art-Motive, keine Originalgrafiken der Spiele.",
       answerLang: "Deutsch", du: "per Du"
     },
@@ -81,7 +81,7 @@
       more: "More: ", knownErr: id => `Known issue ${id}`, askThread: ["Ask in the ", "developer thread", ". The developers read along there."],
       kinds: { loesung: "Fix", offen: "Known, no fix yet", rueckfrage: "Question", unbekannt: "Unknown" },
       loadFail: "The mod pages couldn't be loaded. Please reload.",
-      navHub: "Hub", navEvidence: "Build evidence (D3)", skip: "Skip to content", langGroup: "Language",
+      navHub: "Hub", skip: "Skip to content", langGroup: "Language",
       footer: "The Thor-Hub doesn't host any files. Downloads always go through the original source. MVP V1 by Teddy Tang, HdM, winter term 2026/27. New mods are added automatically every week and aren't checked by hand. The images are original pixel art, not artwork from the games.",
       answerLang: "English", du: "in a casual tone"
     }
@@ -104,8 +104,6 @@
   function applyChrome() {
     document.documentElement.lang = state.lang;
     document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
-    const ev = document.querySelector("[data-evidence-link]");
-    if (ev) ev.setAttribute("href", state.lang === "en" ? "evidence.en.html" : "evidence.html");
     const grp = document.querySelector(".lang");
     if (grp) grp.setAttribute("aria-label", t("langGroup"));
     document.querySelectorAll(".lang [data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === state.lang)));

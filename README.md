@@ -5,11 +5,10 @@ Steckbriefe für Dual-Screen-Mods und Recomps auf dem AYN Thor. Zu jedem Mod ste
 Kursprojekt „AI Startup Game“ an der HdM, WiSe 2026/27, von Teddy Tin Chi Tang.
 
 - Live: https://teddytang0206.github.io/thor-hub/
-- D3 Build Evidence: https://teddytang0206.github.io/thor-hub/evidence.html
 
 ## Stand
 
-MVP V1 mit fünf Mods: Dusklight, Pokémon Emerald, The Minish Cap, Black Ops II (T6 Requiem) und Stardew Valley. Die Steckbriefe sind Entwürfe und noch nicht gegen die Quellen geprüft. Der Installationshelfer ist in dieser Version aus, weil er nur in einer Claude-Artifact-Seite läuft. Details stehen auf der Evidence-Seite.
+MVP V1 mit fünf von Hand angelegten Steckbriefen: Dusklight, Pokémon Emerald, The Minish Cap, Black Ops II (T6 Requiem) und Stardew Valley. Dazu kommen jede Woche automatisch neue Mods, Recomps und Thor-Apps von GitHub. Der Installationshelfer ist in dieser Version aus, weil er nur in einer Claude-Artifact-Seite läuft.
 
 Der Hub stellt keine Mod-Dateien bereit. Alle Downloads laufen über die Originalquellen.
 
@@ -21,7 +20,6 @@ Der Hub stellt keine Mod-Dateien bereit. Alle Downloads laufen über die Origina
 | `app.js` | Übersicht, Steckbrief-Ansicht, Abhak-Liste, Helfer (mit Plan B) |
 | `search.js` | Suche ohne KI, verträgt Tippfehler |
 | `data/steckbriefe.json` | Die fünf Steckbriefe, von Hand gepflegt |
-| `evidence.html`, `evidence.en.html` | D3: Iterationslog, Prompts, Tools, Fehlversuche, nächster Test (Deutsch und Englisch) |
 | `images/`, `logo.svg` | Eigene Pixel-Art-Bilder, keine Originalgrafiken der Spiele |
 | `tests/` | Suchtest (Node) und Render-Check (Playwright) |
 
@@ -58,4 +56,4 @@ Alles steht in `data/steckbriefe.json`. Texte stehen dort als `{"de": "…", "en
 
 ## Mit KI gebaut
 
-Planung, Code und Steckbrief-Entwürfe hat Claude (Opus 5.5) erstellt. Entschieden und korrigiert habe ich. Wie das ablief, steht in `evidence.html`.
+Planung, Code und Steckbrief-Entwürfe hat Claude (Opus 5.5) erstellt. Entschieden und korrigiert habe ich.
