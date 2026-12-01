@@ -1005,10 +1005,10 @@
     "spiel": "GAFT",
     "mod_name": "andreyvelsk/GAFT",
     "typ": "dual-screen-mod",
-    "bild": "images/auto.svg",
+    "bild": "images/gaft.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: Regal voller bunter Spielmodule",
+      "en": "Pixel art: a shelf full of colourful game cartridges"
     },
     "namensvarianten": [
       "GAFT",
@@ -1062,10 +1062,10 @@
     "spiel": "spirit tracks recomp",
     "mod_name": "dguillot-gh/spirit-tracks-recomp",
     "typ": "recomp",
-    "bild": "images/auto.svg",
+    "bild": "images/spirit-tracks-recomp.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: Dampflok auf Gleisen bei Abendrot",
+      "en": "Pixel art: a steam engine on tracks at sunset"
     },
     "namensvarianten": [
       "spirit-tracks-recomp",
@@ -1224,10 +1224,10 @@
     "spiel": "phantom hourglass recomp",
     "mod_name": "dguillot-gh/phantom-hourglass-recomp",
     "typ": "recomp",
-    "bild": "images/auto.svg",
+    "bild": "images/phantom-hourglass-recomp.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: Sanduhr über dem Meer mit kleinem Segelboot",
+      "en": "Pixel art: an hourglass over the sea with a small sailboat"
     },
     "namensvarianten": [
       "phantom-hourglass-recomp",
@@ -1386,10 +1386,10 @@
     "spiel": "Walk Thor",
     "mod_name": "nerf-herder-29/WalkThor",
     "typ": "app",
-    "bild": "images/auto.svg",
+    "bild": "images/walkthor.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: aufgeklapptes Lösungsbuch mit gepunktetem Weg",
+      "en": "Pixel art: an open guidebook with a dotted path"
     },
     "namensvarianten": [
       "WalkThor",
@@ -1432,10 +1432,10 @@
     "spiel": "thor wayfinder",
     "mod_name": "Thor-Wayfinder/thor-wayfinder",
     "typ": "app",
-    "bild": "images/auto.svg",
+    "bild": "images/thor-wayfinder.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: zwei Bildschirme mit Pfeilen und Kompass",
+      "en": "Pixel art: two screens with arrows and a compass"
     },
     "namensvarianten": [
       "thor-wayfinder",
