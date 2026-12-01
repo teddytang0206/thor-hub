@@ -46,7 +46,7 @@
       kinds: { loesung: "Lösung", offen: "Bekannt, noch ohne Lösung", rueckfrage: "Rückfrage", unbekannt: "Unbekannt" },
       loadFail: "Die Steckbriefe konnten nicht geladen werden. Bitte Seite neu laden.",
       navHub: "Hub", skip: "Zum Inhalt springen", langGroup: "Sprache",
-      footer: "Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle. MVP V1 von Teddy Tang, HdM, WiSe 2026/27. Neue Mods kommen jede Woche automatisch dazu und werden nicht von Hand geprüft. Die Bilder sind eigene Pixel-Art-Motive, keine Originalgrafiken der Spiele.",
+      footer: "Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle. Neue Mods kommen jede Woche automatisch dazu und werden nicht von Hand geprüft. Die Bilder sind eigene Pixel-Art-Motive, keine Originalgrafiken der Spiele.",
       answerLang: "Deutsch", du: "per Du"
     },
     en: {
@@ -82,7 +82,7 @@
       kinds: { loesung: "Fix", offen: "Known, no fix yet", rueckfrage: "Question", unbekannt: "Unknown" },
       loadFail: "The mod pages couldn't be loaded. Please reload.",
       navHub: "Hub", skip: "Skip to content", langGroup: "Language",
-      footer: "The Thor-Hub doesn't host any files. Downloads always go through the original source. MVP V1 by Teddy Tang, HdM, winter term 2026/27. New mods are added automatically every week and aren't checked by hand. The images are original pixel art, not artwork from the games.",
+      footer: "The Thor-Hub doesn't host any files. Downloads always go through the original source. New mods are added automatically every week and aren't checked by hand. The images are original pixel art, not artwork from the games.",
       answerLang: "English", du: "in a casual tone"
     }
   };

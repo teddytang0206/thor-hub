@@ -2,8 +2,6 @@
 
 Steckbriefe für Dual-Screen-Mods und Recomps auf dem AYN Thor. Zu jedem Mod steht dort, was man zum Installieren braucht, ob er etwas kostet, ob der Code offen ist und welche Fehler bekannt sind.
 
-Kursprojekt „AI Startup Game“ an der HdM, WiSe 2026/27, von Teddy Tin Chi Tang.
-
 - Live: https://teddytang0206.github.io/thor-hub/
 
 ## Stand
@@ -56,4 +54,4 @@ Alles steht in `data/steckbriefe.json`. Texte stehen dort als `{"de": "…", "en
 
 ## Mit KI gebaut
 
-Planung, Code und Steckbrief-Entwürfe hat Claude (Opus 5.5) erstellt. Entschieden und korrigiert habe ich.
+Planung, Code und Steckbrief-Entwürfe hat Claude (Opus 5.5) erstellt. Entschieden und korrigiert hat ein Mensch.
