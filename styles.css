@@ -335,6 +335,25 @@ footer p { margin: 0; }
   .newhere .all { margin: 0; }
 }
 
+
+/* Schritt-für-Schritt-Anleitung */
+.steps { list-style: none; margin: 0; padding: 0; counter-reset: none; }
+.steps li { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; }
+.steps li + li { border-top: 2px dashed var(--hi); }
+.steps .num {
+  flex: none; width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center;
+  font: 11px/1 var(--pixel); color: var(--accent-ink); background: var(--accent); border: 3px solid var(--line); box-shadow: 3px 3px 0 var(--line);
+}
+.steps label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; flex: 1; min-height: 34px; }
+.steps input {
+  appearance: none; -webkit-appearance: none; flex: none; order: 2; margin: 4px 0 0 auto;
+  width: 22px; height: 22px; background: var(--field); border: 3px solid var(--line); cursor: pointer;
+}
+.steps input:checked { background: var(--green); }
+.steps input:checked::after { content: ""; display: block; width: 5px; height: 10px; margin: 1px 0 0 5px; border: solid var(--line); border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.steps li.done .num { background: var(--green); color: var(--line); }
+.steps li.done label span { color: var(--muted); text-decoration: line-through; }
+
 @media (max-width: 480px) {
   body { font-size: 17px; }
   .brand h1 { font-size: 20px; }
@@ -377,3 +396,6 @@ footer p { margin: 0; }
   .appendix .pair figure { flex: 1; }
   .pagebreak { break-before: page; }
 }
+
+/* Lange Pfade und Adressen umbrechen statt über den Rand laufen */
+.steps label > span, .checklist label > span, .error p, .error li, .notice, .answer p, .answer li { overflow-wrap: anywhere; min-width: 0; }

@@ -57,6 +57,17 @@
       themeLight: "Hell", themeDark: "Dunkel", themeLabel: "Design wechseln",
       faqTitle: "FAQ", privacyTitle: "Datenschutz", backHome: "← Zurück zum Hub",
       newHere: "Neu hier?", allQuestions: "Alle Fragen →", faqTop: [0, 3, 1],
+      guideTitle: "Schritt für Schritt", stepWord: "Schritt", stepsDone: (a, b) => `${a} von ${b} Schritten`,
+      guideGenericNote: "Allgemeine Anleitung. Die genauen Schritte stehen in der README der Originalquelle.",
+      guideGeneric: [
+        "Prüfe oben unter „Du brauchst“, ob du alles hast.",
+        "Öffne die Originalquelle und lies die README. Dort steht, was das Projekt genau verlangt.",
+        "Lade unter „Releases“ die neueste Version herunter, meistens eine APK-Datei. Lade sie nur von dort.",
+        "Sichere deine Spielstände, bevor du etwas an einem Spiel veränderst.",
+        "Installiere die APK. Fragt Android nach, erlaube die Installation aus deinem Browser oder Dateimanager.",
+        "Starte die App und folge den Hinweisen beim ersten Start.",
+        "Klappt etwas nicht, schau unten unter „Bekannte Fehler“ oder frag im Entwickler-Thread."
+      ],
       faqLead: "Kurze Antworten auf die Fragen, die am häufigsten kommen.",
       faq: [
         ["Was ist der Thor-Hub?", "Eine Sammlung von Steckbriefen zu Dual-Screen-Mods, Recomps und Apps für den AYN Thor. Pro Eintrag steht, was du zum Installieren brauchst, ob er etwas kostet, ob der Code offen liegt und welche Fehler bekannt sind."],
@@ -65,6 +76,7 @@
         ["Ist ein Mod sicher, wenn er hier steht?", "Das kann der Hub nicht garantieren, vor allem nicht bei automatisch aufgenommenen Einträgen. Lies vor der Installation die README, lade nur aus der Originalquelle und sichere vorher deine Spielstände."],
         ["Was bedeuten die Labels?", "Ein Dual-Screen-Mod erweitert ein Spiel um den zweiten Bildschirm. Ein Recomp ist ein Spiel, das nativ auf Android läuft. Eine App ist ein Werkzeug für den Thor selbst. „Keine Bezahlung erwähnt“ heißt, dass die Quelle keinen Preis und kein Patreon nennt."],
         ["Woher bekomme ich ROMs oder Spieldateien?", "Nicht über den Hub. Die meisten Projekte setzen voraus, dass du das Spiel besitzt und deine eigene Kopie verwendest. Was genau nötig ist, steht im Steckbrief unter „Du brauchst“."],
+        ["Wie installiere ich einen Mod?", "Jeder Steckbrief hat den Abschnitt „Schritt für Schritt“. Bei den von Hand gepflegten Einträgen stammen die Schritte aus der Installationsanleitung der Originalquelle, bei automatisch aufgenommenen ist es eine allgemeine Anleitung. Erledigte Schritte kannst du abhaken."],
         ["Was finde ich mit der Suche?", "Spielnamen, auch mit Tippfehlern, dazu Begriffe aus Beschreibung und Voraussetzungen, zum Beispiel „Cinderbox“ oder „ROM“. Mit den Filtern grenzt du nach Typ, Patreon und Open Source ein."],
         ["Ein Mod fehlt oder ein Eintrag stimmt nicht.", "Melde es als Issue im GitHub-Repository des Thor-Hub."],
         ["Warum sehe ich keine Original-Cover?", "Cover und Spielfiguren sind urheberrechtlich geschützt. Die Bilder hier sind eigene Pixel-Art-Motive, die das Spiel nur andeuten."],
@@ -123,6 +135,17 @@
       themeLight: "Light", themeDark: "Dark", themeLabel: "Switch theme",
       faqTitle: "FAQ", privacyTitle: "Privacy", backHome: "← Back to the hub",
       newHere: "New here?", allQuestions: "All questions →", faqTop: [0, 3, 1],
+      guideTitle: "Step by step", stepWord: "Step", stepsDone: (a, b) => `${a} of ${b} steps`,
+      guideGenericNote: "General guide. The exact steps are in the original source's README.",
+      guideGeneric: [
+        "Check \"You need\" above to make sure you have everything.",
+        "Open the original source and read the README. It says what exactly the project needs.",
+        "Download the latest version under \"Releases\", usually an APK file. Only download it from there.",
+        "Back up your saves before you change anything about a game.",
+        "Install the APK. If Android asks, allow installing from your browser or file manager.",
+        "Launch the app and follow the prompts on first start.",
+        "If something doesn't work, check \"Known issues\" below or ask in the developer thread."
+      ],
       faqLead: "Short answers to the questions that come up most.",
       faq: [
         ["What is the Thor-Hub?", "A collection of pages about dual-screen mods, recomps and apps for the AYN Thor. Each entry shows what you need to install it, whether it costs anything, whether the code is open and which issues are known."],
@@ -131,6 +154,7 @@
         ["Is a mod safe because it's listed here?", "The hub can't guarantee that, especially not for entries added automatically. Read the README before installing, only download from the original source and back up your saves first."],
         ["What do the labels mean?", "A dual-screen mod adds the second screen to a game. A recomp is a game that runs natively on Android. An app is a tool for the Thor itself. \"No payment mentioned\" means the source names no price and no Patreon."],
         ["Where do I get ROMs or game files?", "Not from the hub. Most projects expect you to own the game and use your own copy. What exactly you need is listed under \"You need\" on each page."],
+        ["How do I install a mod?", "Every page has a \"Step by step\" section. For the hand-made entries the steps come from the original source's install instructions; automatic entries get a general guide. You can tick off steps as you go."],
         ["What does the search find?", "Game names, typos included, plus words from the description and requirements, for example \"Cinderbox\" or \"ROM\". The filters narrow things down by type, Patreon and open source."],
         ["A mod is missing or an entry is wrong.", "Report it as an issue in the Thor-Hub's GitHub repository."],
         ["Why are there no original covers?", "Covers and game characters are protected by copyright. The images here are original pixel art that only hints at each game."],
@@ -218,7 +242,7 @@
     return list;
   }
 
-  const textOf = e => [tr(e.kurz), ...(e.du_brauchst || []).map(tr), e.mod_name, t("type")[e.typ] || "", tr(e.lizenz)].join(" ");
+  const textOf = e => [tr(e.kurz), ...(e.du_brauchst || []).map(tr), ...(e.anleitung || []).map(tr), e.mod_name, t("type")[e.typ] || "", tr(e.lizenz)].join(" ");
 
   /* ---------- Übersicht ---------- */
   function renderOverview() {
@@ -357,11 +381,36 @@
           h("p", { class: "hint" }, t("license") + tr(e.lizenz)),
           e.auto ? null : h("p", { class: "hint" }, t("asOf")(fmtDate(e.pruefdatum || e.entwurf_vom)))
         ),
+        guideSection(e),
         helperSection(e),
         h("section", { class: "card", "aria-labelledby": "err-h" }, h("h2", { id: "err-h" }, t("errors")), errors)
       )
     );
     return main.querySelector("h1");
+  }
+
+  /* ---------- Schritt-für-Schritt-Anleitung ---------- */
+  function guideSection(e) {
+    const own = Array.isArray(e.anleitung) && e.anleitung.length;
+    let steps = own ? e.anleitung.map(tr) : t("guideGeneric").slice();
+    if (!own && e.typ === "app") steps = steps.filter((_, i) => i !== 3); // Spielstand-Hinweis passt nicht zu Apps
+    const key = e.id + ":steps";
+    const done = state.checks.get(key) || new Set(); state.checks.set(key, done);
+    const progress = h("span", { class: "progress" });
+    const setP = () => { progress.textContent = t("stepsDone")(done.size, steps.length); };
+    const list = h("ol", { class: "steps" }, steps.map((s, i) => {
+      const cb = h("input", { type: "checkbox", "aria-label": `${t("stepWord")} ${i + 1}` });
+      cb.checked = done.has(i);
+      cb.addEventListener("change", () => { cb.checked ? done.add(i) : done.delete(i); li.classList.toggle("done", cb.checked); setP(); });
+      const li = h("li", { class: done.has(i) ? "done" : "" },
+        h("span", { class: "num", "aria-hidden": "true" }, String(i + 1)),
+        h("label", {}, cb, h("span", {}, s)));
+      return li;
+    }));
+    setP();
+    return h("section", { class: "card guide", "aria-labelledby": "guide-h" },
+      h("h2", { id: "guide-h" }, t("guideTitle"), progress), list,
+      h("p", { class: "hint" }, own ? tr(e.anleitung_quelle) : t("guideGenericNote")));
   }
 
   function errorItem(f) {

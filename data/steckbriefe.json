@@ -137,7 +137,41 @@
       }
     ],
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-24"
+    "entwurf_vom": "2026-11-24",
+    "anleitung": [
+      {
+        "de": "Dumpe deine eigene Spieldisc. Wie das geht, erklärt der Dolphin-Wiki-Artikel „Ripping Games“.",
+        "en": "Dump your own game disc. The Dolphin wiki article \"Ripping Games\" explains how."
+      },
+      {
+        "de": "Optional: Wandle die .iso mit Dolphin oder nodtool in .rvz um, das spart Platz.",
+        "en": "Optional: convert the .iso to .rvz with Dolphin or nodtool to save space."
+      },
+      {
+        "de": "Hattest du schon das Original-Dusklight installiert? Dann zuerst Settings → Prelaunch → Data Folder → Change Data Folder öffnen und einen Ordner im gemeinsamen Speicher wählen, zum Beispiel /storage/emulated/0/Dusklight. Prüfe, dass dort dein Regionsordner (EUR, USA oder JAP) und config.json liegen. Danach das Original deinstallieren, sonst sind die Spielstände weg.",
+        "en": "Already had the original Dusklight installed? First open Settings → Prelaunch → Data Folder → Change Data Folder and pick a folder in shared storage, e.g. /storage/emulated/0/Dusklight. Check that your region folder (EUR, USA or JAP) and config.json are there. Then uninstall the original, otherwise your saves are gone."
+      },
+      {
+        "de": "Lade die APK aus den Releases des Forks herunter und öffne sie. Fragt Android nach, erlaube die Installation aus deinem Browser oder Dateimanager.",
+        "en": "Download the APK from the fork's releases and open it. If Android asks, allow installing from your browser or file manager."
+      },
+      {
+        "de": "Starte die App und zeig ihr deine Spieldatei. Wie die Auswahl genau aussieht, beschreibt die Quelle nicht.",
+        "en": "Launch the app and point it at your game file. The source doesn't describe what the selection looks like."
+      },
+      {
+        "de": "Wenn du von der Original-Version kommst: unter Settings → Prelaunch → Data Folder → Change Data Folder denselben Ordner wie vorher auswählen.",
+        "en": "If you're coming from the original: select the same folder again under Settings → Prelaunch → Data Folder → Change Data Folder."
+      },
+      {
+        "de": "Das Layout für den unteren Bildschirm („Wii U Style“ oder „3DS Style“) kannst du jederzeit in den Settings umstellen.",
+        "en": "You can switch the bottom-screen layout (\"Wii U Style\" or \"3DS Style\") in Settings at any time."
+      }
+    ],
+    "anleitung_quelle": {
+      "de": "Nach der Installationsanleitung in der README der Originalquelle.",
+      "en": "Based on the install instructions in the original source's README."
+    }
   },
   {
     "id": "pokemon-emerald",
@@ -250,7 +284,33 @@
       }
     ],
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-24"
+    "entwurf_vom": "2026-11-24",
+    "anleitung": [
+      {
+        "de": "Lade die APK aus dem neuesten Release herunter und installiere sie.",
+        "en": "Download the APK from the latest release and install it."
+      },
+      {
+        "de": "Starte die App und tippe auf „Select ROM“, wenn sie danach fragt.",
+        "en": "Launch the app and tap \"Select ROM\" when it asks."
+      },
+      {
+        "de": "Wähle deine eigene Pokémon-Emerald-ROM (USA oder Europa). ROMs sind nicht enthalten.",
+        "en": "Pick your own Pokémon Emerald ROM (US or European). No ROMs are included."
+      },
+      {
+        "de": "Beim ersten Start stellt die App die Spieldaten einmal her und startet dann direkt ins Spiel. Spätere Starts überspringen diesen Schritt.",
+        "en": "On first launch the app restores the game data once and then boots straight into the game. Later launches skip this step."
+      },
+      {
+        "de": "Optional: Einen vorhandenen Spielstand (.sav oder .srm, 128 KB Flash) importierst du nach der Anleitung INSTALLATION.md im Repository. Savestates gehen nicht.",
+        "en": "Optional: import an existing save (.sav or .srm, 128 KB flash) following INSTALLATION.md in the repository. Save states don't work."
+      }
+    ],
+    "anleitung_quelle": {
+      "de": "Nach der Installationsanleitung in der README der Originalquelle.",
+      "en": "Based on the install instructions in the original source's README."
+    }
   },
   {
     "id": "minish-cap",
@@ -467,7 +527,29 @@
       }
     ],
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-24"
+    "entwurf_vom": "2026-11-24",
+    "anleitung": [
+      {
+        "de": "Lade die APK aus den Releases herunter und installiere sie. Die Warnung vor einem unbekannten Entwickler ist bei dieser APK normal.",
+        "en": "Download the APK from the releases and install it. The unknown-developer warning is normal for this APK."
+      },
+      {
+        "de": "Benenne deine eigene ROM in baserom.gba um. Am besten passt die USA-Version (siehe bekannte Fehler M1).",
+        "en": "Rename your own ROM to baserom.gba. The US version works best (see known issue M1)."
+      },
+      {
+        "de": "Lege baserom.gba im internen Speicher unter Android/data/dev.picori.tmc/files/ ab.",
+        "en": "Put baserom.gba in internal storage under Android/data/dev.picori.tmc/files/."
+      },
+      {
+        "de": "Starte die App. Karte, Quest-Status und Inventar erscheinen automatisch auf dem zweiten Bildschirm.",
+        "en": "Launch the app. Map, quest status and inventory appear on the second screen automatically."
+      }
+    ],
+    "anleitung_quelle": {
+      "de": "Nach der Installationsanleitung in der README der Originalquelle.",
+      "en": "Based on the install instructions in the original source's README."
+    }
   },
   {
     "id": "black-ops-2",
@@ -550,7 +632,33 @@
       }
     ],
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-24"
+    "entwurf_vom": "2026-11-24",
+    "anleitung": [
+      {
+        "de": "Stell sicher, dass du die Steam-Version von Black Ops II mit den Zombies- und Multiplayer-Dateien besitzt. Die APK ersetzt diese Dateien nicht.",
+        "en": "Make sure you own the Steam version of Black Ops II including the Zombies and multiplayer files. The APK doesn't replace them."
+      },
+      {
+        "de": "Lade die neueste stabile APK aus den Releases herunter.",
+        "en": "Download the latest stable APK from the releases."
+      },
+      {
+        "de": "Installiere die APK und öffne den Launcher.",
+        "en": "Install the APK and open the launcher."
+      },
+      {
+        "de": "Folge den Anweisungen im Launcher, um die Spieldateien einzurichten oder zu aktualisieren. Welche Dateien wohin gehören, zeigt der Launcher; die README nennt keine Pfade.",
+        "en": "Follow the launcher's instructions to set up or update the game files. The launcher shows which files go where; the README lists no paths."
+      },
+      {
+        "de": "Wähle Zombies oder Multiplayer und starte das Spiel.",
+        "en": "Pick Zombies or Multiplayer and start the game."
+      }
+    ],
+    "anleitung_quelle": {
+      "de": "Nach der Installationsanleitung in der README der Originalquelle.",
+      "en": "Based on the install instructions in the original source's README."
+    }
   },
   {
     "id": "stardew-valley",
@@ -609,7 +717,33 @@
       "en": "Not sure this is the right mod yet: compare it with the TikTok video from signal 09."
     },
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-24"
+    "entwurf_vom": "2026-11-24",
+    "anleitung": [
+      {
+        "de": "Richte Cinderbox mit SMAPI ein (siehe Cinderbox-Projekt) und stell sicher, dass Stardew Valley darin läuft.",
+        "en": "Set up Cinderbox with SMAPI (see the Cinderbox project) and make sure Stardew Valley runs in it."
+      },
+      {
+        "de": "Sichere deine Spielstände aus /sdcard/StardewValley/desktop/Saves.",
+        "en": "Back up your saves from /sdcard/StardewValley/desktop/Saves."
+      },
+      {
+        "de": "Lade den Ordner ThorDualScreen aus den Releases herunter. Kopien von anderen Seiten können verändert sein.",
+        "en": "Download the ThorDualScreen folder from the releases. Copies from other sites may have been tampered with."
+      },
+      {
+        "de": "Kopiere den Ordner nach /sdcard/StardewValley/desktop/Mods/ThorDualScreen/.",
+        "en": "Copy the folder to /sdcard/StardewValley/desktop/Mods/ThorDualScreen/."
+      },
+      {
+        "de": "Starte das Spiel über Cinderbox. Schon auf dem Titelbildschirm leuchtet der untere Bildschirm auf.",
+        "en": "Start the game from Cinderbox. The bottom screen lights up on the title screen."
+      }
+    ],
+    "anleitung_quelle": {
+      "de": "Nach der Installationsanleitung in der README der Originalquelle.",
+      "en": "Based on the install instructions in the original source's README."
+    }
   },
   {
     "id": "ff7-recomp-android",
