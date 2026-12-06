@@ -999,63 +999,6 @@
     "entwurf_vom": "2026-11-26"
   },
   {
-    "id": "gaft",
-    "auto": true,
-    "repo": "andreyvelsk/GAFT",
-    "spiel": "GAFT",
-    "mod_name": "andreyvelsk/GAFT",
-    "typ": "dual-screen-mod",
-    "bild": "images/gaft.svg",
-    "bild_alt": {
-      "de": "Pixelbild: Regal voller bunter Spielmodule",
-      "en": "Pixel art: a shelf full of colourful game cartridges"
-    },
-    "namensvarianten": [
-      "GAFT",
-      "website"
-    ],
-    "kurz": {
-      "de": "Beschreibung aus GitHub: A curated collection of games and apps that truly shine on the AYN Thor dual-screen handheld console",
-      "en": "Description from GitHub: A curated collection of games and apps that truly shine on the AYN Thor dual-screen handheld console"
-    },
-    "du_brauchst": [
-      {
-        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
-        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
-      },
-      {
-        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
-        "en": "Install steps from the original source's README (no APK found in releases)"
-      },
-      {
-        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
-        "en": "Other requirements such as game files or ROM: see README"
-      }
-    ],
-    "kosten": "none_mentioned",
-    "open_source": "unclear",
-    "lizenz": {
-      "de": "nicht angegeben",
-      "en": "not stated"
-    },
-    "originalquelle": "https://github.com/andreyvelsk/GAFT",
-    "entwickler_thread": "https://github.com/andreyvelsk/GAFT/issues",
-    "weitere_quellen": [
-      {
-        "titel": {
-          "de": "Projektseite",
-          "en": "Project page"
-        },
-        "url": "https://andreyvelsk.github.io/GAFT/"
-      }
-    ],
-    "bekannte_fehler": [],
-    "sterne": 28,
-    "zuletzt_aktiv": "2026-11-30",
-    "pruefdatum": null,
-    "entwurf_vom": "2026-11-30"
-  },
-  {
     "id": "spirit-tracks-recomp",
     "auto": true,
     "repo": "dguillot-gh/spirit-tracks-recomp",
