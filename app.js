@@ -9,7 +9,9 @@
   const main = document.getElementById("main");
   const ON_PAGES = /\.github\.io$/.test(location.hostname);
   const LANG_KEY = "thorhub-lang";
-  const state = { entries: [], byId: new Map(), query: "", checks: new Map(), sample: undefined, abort: null, lang: initialLang() };
+  const THEME_KEY = "thorhub-theme";
+  const state = { entries: [], byId: new Map(), query: "", checks: new Map(), sample: undefined, abort: null, lang: initialLang(),
+    filter: { typ: "all", noPatreon: false, openSource: false } };
 
   /* ---------- Sprache ---------- */
   const I18N = {
@@ -47,7 +49,36 @@
       loadFail: "Die Steckbriefe konnten nicht geladen werden. Bitte Seite neu laden.",
       navHub: "Hub", skip: "Zum Inhalt springen", langGroup: "Sprache",
       footer: "Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle. Neue Mods kommen jede Woche automatisch dazu und werden nicht von Hand geprüft. Die Bilder sind eigene Pixel-Art-Motive, keine Originalgrafiken der Spiele.",
-      answerLang: "Deutsch", du: "per Du"
+      answerLang: "Deutsch", du: "per Du",
+      filterLabel: "Filter", typeAll: "Alle", typePlural: { "dual-screen-mod": "Dual-Screen-Mods", recomp: "Recomps", app: "Apps" },
+      noPatreon: "Kein Patreon", onlyOS: "Nur Open Source", resetFilters: "Filter zurücksetzen",
+      countFiltered: (n, m) => `${n} von ${m} Einträgen`, textHits: k => k === 1 ? " · 1 davon über Beschreibung oder Voraussetzungen" : ` · ${k} davon über Beschreibung oder Voraussetzungen`,
+      noneFiltered: "Mit diesen Filtern gibt es keinen Treffer.",
+      themeLight: "Hell", themeDark: "Dunkel", themeLabel: "Design wechseln",
+      faqTitle: "FAQ", privacyTitle: "Datenschutz", backHome: "← Zurück zum Hub",
+      faqLead: "Kurze Antworten auf die Fragen, die am häufigsten kommen.",
+      faq: [
+        ["Was ist der Thor-Hub?", "Eine Sammlung von Steckbriefen zu Dual-Screen-Mods, Recomps und Apps für den AYN Thor. Pro Eintrag steht, was du zum Installieren brauchst, ob er etwas kostet, ob der Code offen liegt und welche Fehler bekannt sind."],
+        ["Woher kommen die Einträge?", "Fünf Steckbriefe wurden von Hand aus den Originalquellen zusammengefasst. Alle weiteren nimmt ein Skript einmal pro Woche automatisch von GitHub auf. Diese Einträge sind als „automatisch · nicht geprüft“ markiert."],
+        ["Kann ich hier Mods herunterladen?", "Nein. Der Hub stellt keine Dateien bereit. Jeder Button führt zur Originalquelle, meistens zu den Releases auf GitHub."],
+        ["Ist ein Mod sicher, wenn er hier steht?", "Das kann der Hub nicht garantieren, vor allem nicht bei automatisch aufgenommenen Einträgen. Lies vor der Installation die README, lade nur aus der Originalquelle und sichere vorher deine Spielstände."],
+        ["Was bedeuten die Labels?", "Ein Dual-Screen-Mod erweitert ein Spiel um den zweiten Bildschirm. Ein Recomp ist ein Spiel, das nativ auf Android läuft. Eine App ist ein Werkzeug für den Thor selbst. „Keine Bezahlung erwähnt“ heißt, dass die Quelle keinen Preis und kein Patreon nennt."],
+        ["Woher bekomme ich ROMs oder Spieldateien?", "Nicht über den Hub. Die meisten Projekte setzen voraus, dass du das Spiel besitzt und deine eigene Kopie verwendest. Was genau nötig ist, steht im Steckbrief unter „Du brauchst“."],
+        ["Was finde ich mit der Suche?", "Spielnamen, auch mit Tippfehlern, dazu Begriffe aus Beschreibung und Voraussetzungen, zum Beispiel „Cinderbox“ oder „ROM“. Mit den Filtern grenzt du nach Typ, Patreon und Open Source ein."],
+        ["Ein Mod fehlt oder ein Eintrag stimmt nicht.", "Melde es als Issue im GitHub-Repository des Thor-Hub."],
+        ["Warum sehe ich keine Original-Cover?", "Cover und Spielfiguren sind urheberrechtlich geschützt. Die Bilder hier sind eigene Pixel-Art-Motive, die das Spiel nur andeuten."],
+        ["Wo ist der Installationshelfer?", "Er läuft bisher nur in einer Testversion und ist auf dieser Seite ausgeschaltet. Bis dahin helfen die bekannten Fehler im Steckbrief und der Entwickler-Thread."]
+      ],
+      faqRepo: "Zum GitHub-Repository ↗",
+      privacyLead: "Kurz gesagt: keine Konten, keine Cookies, kein Tracking, keine Werbung.",
+      privacy: [
+        ["Hosting", "Die Seite liegt bei GitHub Pages, einem Dienst von GitHub, Inc. (USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse und den Zeitpunkt, um die Seite auszuliefern und vor Missbrauch zu schützen. Dafür gilt die Datenschutzerklärung von GitHub."],
+        ["Schriften und Bilder", "Alle Schriften und Bilder liegen auf demselben Server wie die Seite. Es werden keine Inhalte von Google oder anderen Drittanbietern nachgeladen."],
+        ["Was in deinem Browser gespeichert wird", "Deine Wahl der Sprache und des Designs (hell oder dunkel) speichert der Browser lokal im sogenannten localStorage. Diese Werte verlassen dein Gerät nicht, und du kannst sie in den Browser-Einstellungen löschen. Was du in „Du brauchst“ abhakst, wird nicht gespeichert."],
+        ["Links zu anderen Seiten", "Steckbriefe verlinken auf externe Seiten wie GitHub. Dort gelten deren eigene Datenschutzbestimmungen."],
+        ["Fragen zum Datenschutz", "Schreib ein Issue im GitHub-Repository des Thor-Hub."]
+      ],
+      privacyGithub: "Datenschutzerklärung von GitHub ↗", privacyAsOf: "Stand: Dezember 2026"
     },
     en: {
       tagline: "Dual-screen mods, recomps and apps for the AYN Thor",
@@ -83,7 +114,36 @@
       loadFail: "The mod pages couldn't be loaded. Please reload.",
       navHub: "Hub", skip: "Skip to content", langGroup: "Language",
       footer: "The Thor-Hub doesn't host any files. Downloads always go through the original source. New mods are added automatically every week and aren't checked by hand. The images are original pixel art, not artwork from the games.",
-      answerLang: "English", du: "in a casual tone"
+      answerLang: "English", du: "in a casual tone",
+      filterLabel: "Filter", typeAll: "All", typePlural: { "dual-screen-mod": "Dual-screen mods", recomp: "Recomps", app: "Apps" },
+      noPatreon: "No Patreon", onlyOS: "Open source only", resetFilters: "Reset filters",
+      countFiltered: (n, m) => `${n} of ${m} entries`, textHits: k => k === 1 ? " · 1 of them via description or requirements" : ` · ${k} of them via description or requirements`,
+      noneFiltered: "No results with these filters.",
+      themeLight: "Light", themeDark: "Dark", themeLabel: "Switch theme",
+      faqTitle: "FAQ", privacyTitle: "Privacy", backHome: "← Back to the hub",
+      faqLead: "Short answers to the questions that come up most.",
+      faq: [
+        ["What is the Thor-Hub?", "A collection of pages about dual-screen mods, recomps and apps for the AYN Thor. Each entry shows what you need to install it, whether it costs anything, whether the code is open and which issues are known."],
+        ["Where do the entries come from?", "Five pages were summarised by hand from the original sources. Everything else is added automatically from GitHub by a script once a week. Those entries are marked \"automatic · not checked\"."],
+        ["Can I download mods here?", "No. The hub doesn't host any files. Every button leads to the original source, usually the releases on GitHub."],
+        ["Is a mod safe because it's listed here?", "The hub can't guarantee that, especially not for entries added automatically. Read the README before installing, only download from the original source and back up your saves first."],
+        ["What do the labels mean?", "A dual-screen mod adds the second screen to a game. A recomp is a game that runs natively on Android. An app is a tool for the Thor itself. \"No payment mentioned\" means the source names no price and no Patreon."],
+        ["Where do I get ROMs or game files?", "Not from the hub. Most projects expect you to own the game and use your own copy. What exactly you need is listed under \"You need\" on each page."],
+        ["What does the search find?", "Game names, typos included, plus words from the description and requirements, for example \"Cinderbox\" or \"ROM\". The filters narrow things down by type, Patreon and open source."],
+        ["A mod is missing or an entry is wrong.", "Report it as an issue in the Thor-Hub's GitHub repository."],
+        ["Why are there no original covers?", "Covers and game characters are protected by copyright. The images here are original pixel art that only hints at each game."],
+        ["Where is the install helper?", "So far it only runs in a test version and is switched off on this site. Until then, the known issues on each page and the developer thread are the way to go."]
+      ],
+      faqRepo: "Go to the GitHub repository ↗",
+      privacyLead: "In short: no accounts, no cookies, no tracking, no ads.",
+      privacy: [
+        ["Hosting", "This site is hosted on GitHub Pages, a service of GitHub, Inc. (USA). When you visit, GitHub processes technically necessary data such as your IP address and the time of access to deliver the site and protect it from abuse. GitHub's privacy statement applies."],
+        ["Fonts and images", "All fonts and images are served from the same server as the site. Nothing is loaded from Google or other third parties."],
+        ["What's stored in your browser", "Your language and theme choice (light or dark) are kept locally by your browser in localStorage. These values never leave your device, and you can delete them in your browser settings. What you tick under \"You need\" isn't stored."],
+        ["Links to other sites", "Mod pages link to external sites such as GitHub. Their own privacy policies apply there."],
+        ["Privacy questions", "Open an issue in the Thor-Hub's GitHub repository."]
+      ],
+      privacyGithub: "GitHub privacy statement ↗", privacyAsOf: "As of December 2026"
     }
   };
   const t = key => I18N[state.lang][key];
@@ -100,6 +160,14 @@
     applyChrome();
     if (state.entries.length) route();
   }
+  /* ---------- Hell/Dunkel ---------- */
+  function currentTheme() { return document.documentElement.dataset.theme === "light" ? "light" : "dark"; }
+  function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    try { localStorage.setItem(THEME_KEY, theme); } catch (_) {}
+    applyChrome();
+  }
+
   // Seitenrahmen (Navigation, Fußzeile, Sprachknöpfe) übersetzen
   function applyChrome() {
     document.documentElement.lang = state.lang;
@@ -107,6 +175,15 @@
     const grp = document.querySelector(".lang");
     if (grp) grp.setAttribute("aria-label", t("langGroup"));
     document.querySelectorAll(".lang [data-lang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === state.lang)));
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", currentTheme() === "light" ? "#efe6cf" : "#141228");
+    const tb = document.querySelector("[data-theme-toggle]");
+    if (tb) {
+      const light = currentTheme() === "light";
+      tb.textContent = light ? "☾ " + t("themeDark") : "☀ " + t("themeLight");
+      tb.setAttribute("aria-label", t("themeLabel"));
+      tb.setAttribute("aria-pressed", String(light));
+    }
   }
 
   /* ---------- kleine DOM-Helfer (kein innerHTML für fremde Texte) ---------- */
@@ -139,6 +216,8 @@
     return list;
   }
 
+  const textOf = e => [tr(e.kurz), ...(e.du_brauchst || []).map(tr), e.mod_name, t("type")[e.typ] || "", tr(e.lizenz)].join(" ");
+
   /* ---------- Übersicht ---------- */
   function renderOverview() {
     document.title = "Thor-Hub";
@@ -146,27 +225,51 @@
     input.value = state.query;
     const status = h("p", { id: "status", class: "status", role: "status", "aria-live": "polite" });
     const grid = h("ul", { class: "grid", "aria-label": t("gridLabel") });
+    const f = state.filter;
+    const filterActive = () => f.typ !== "all" || f.noPatreon || f.openSource;
+    const pass = e => (f.typ === "all" || e.typ === f.typ) && (!f.noPatreon || e.kosten !== "patreon") && (!f.openSource || e.open_source === "yes");
+
+    // Filterleiste: Typ (eine Auswahl) und zwei Schalter
+    const typen = ["all", "dual-screen-mod", "recomp", "app"].filter(x => x === "all" || state.entries.some(e => e.typ === x));
+    const typeBtns = typen.map(x => h("button", { type: "button", class: "fchip", "aria-pressed": String(f.typ === x),
+      onclick: () => { f.typ = x; syncFilters(); update(); } }, x === "all" ? t("typeAll") : t("typePlural")[x]));
+    const toggle = (key, label) => h("button", { type: "button", class: "fchip toggle", "aria-pressed": String(f[key]),
+      onclick: () => { f[key] = !f[key]; syncFilters(); update(); } }, label);
+    const tPatreon = toggle("noPatreon", t("noPatreon")), tOS = toggle("openSource", t("onlyOS"));
+    const resetBtn = h("button", { type: "button", class: "linkish reset", onclick: () => { Object.assign(f, { typ: "all", noPatreon: false, openSource: false }); syncFilters(); update(); } }, t("resetFilters"));
+    function syncFilters() {
+      typeBtns.forEach((b, i) => b.setAttribute("aria-pressed", String(f.typ === typen[i])));
+      tPatreon.setAttribute("aria-pressed", String(f.noPatreon)); tOS.setAttribute("aria-pressed", String(f.openSource));
+      resetBtn.hidden = !filterActive();
+    }
+    const filters = h("div", { class: "filters", role: "group", "aria-label": t("filterLabel") },
+      h("span", { class: "flabel" }, t("filterLabel")), typeBtns, h("span", { class: "fsep", "aria-hidden": "true" }), tPatreon, tOS, resetBtn);
 
     function update() {
       state.query = input.value;
-      const r = window.ThorSearch.search(state.query, state.entries);
-      grid.replaceChildren(...r.results.map(tile));
+      const r = window.ThorSearch.search(state.query, state.entries, { textOf });
+      const list = r.results.filter(pass);
+      grid.replaceChildren(...list.map(tile));
       status.replaceChildren();
-      if (r.mode === "all") status.append(t("countAll")(r.results.length));
-      else if (r.mode === "direct") status.append(t("countHits")(r.results.length));
-      else if (r.mode === "suggest") {
+      const hits = list.filter(e => r.results.indexOf(e) >= r.results.length - r.textHits).length;
+      if (r.mode === "suggest" && list.length) {
         status.append(t("didYouMean"),
           h("button", { class: "linkish", type: "button", onclick: () => { location.hash = r.suggestion.id; } }, r.suggestion.spiel), "?");
-      } else status.append(t("none"));
+      } else if (r.mode === "none") status.append(t("none"));
+      else if (!list.length) status.append(t("noneFiltered"));
+      else if (filterActive()) status.append(t("countFiltered")(list.length, state.entries.length), hits ? t("textHits")(hits) : "");
+      else if (r.mode === "all") status.append(t("countAll")(list.length));
+      else status.append(t("countHits")(list.length), hits ? t("textHits")(hits) : "");
     }
     input.addEventListener("input", update);
+    syncFilters();
 
     main.replaceChildren(
       h("div", { class: "brand" }, h("img", { class: "logo", src: "logo.svg", alt: "", width: "44", height: "44" }),
         h("h1", { tabindex: "-1" }, "Thor-Hub"), h("span", { class: "tag" }, t("tagline"))),
       h("p", { class: "lead" }, t("lead")),
       h("div", { class: "search", role: "search" }, h("label", { for: "q" }, t("searchLabel")), input),
-      status, grid
+      filters, status, grid
     );
     update();
     return main.querySelector("h1");
@@ -177,6 +280,35 @@
       h("a", { class: "tile", href: "#" + e.id },
         picture(e, "tile-img"),
         h("div", { class: "tile-body" }, h("h2", {}, e.spiel), h("p", { class: "mod" }, e.mod_name), chips(e))));
+  }
+
+  /* ---------- FAQ und Datenschutz ---------- */
+  const REPO = "https://github.com/teddytang0206/thor-hub";
+  function renderFaq() {
+    document.title = t("faqTitle") + " · Thor-Hub";
+    main.replaceChildren(
+      h("a", { class: "back", href: "#" }, t("backHome")),
+      h("article", { class: "detail page" },
+        h("h1", { tabindex: "-1" }, t("faqTitle")),
+        h("p", { class: "kurz" }, t("faqLead")),
+        h("div", { class: "faq" }, t("faq").map(([q, a], i) =>
+          h("details", { class: "card", open: i === 0 ? true : null }, h("summary", {}, q), h("p", {}, a)))),
+        h("div", { class: "actions" }, ext(REPO, t("faqRepo"), "btn secondary"))));
+    return main.querySelector("h1");
+  }
+  function renderPrivacy() {
+    document.title = t("privacyTitle") + " · Thor-Hub";
+    main.replaceChildren(
+      h("a", { class: "back", href: "#" }, t("backHome")),
+      h("article", { class: "detail page" },
+        h("h1", { tabindex: "-1" }, t("privacyTitle")),
+        h("p", { class: "kurz" }, t("privacyLead")),
+        t("privacy").map(([head, body]) => h("section", { class: "card" }, h("h2", {}, head), h("p", {}, body))),
+        h("div", { class: "actions" },
+          ext("https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement", t("privacyGithub"), "btn secondary"),
+          ext(REPO + "/issues", "GitHub Issues ↗", "btn secondary")),
+        h("p", { class: "hint" }, t("privacyAsOf"))));
+    return main.querySelector("h1");
   }
 
   /* ---------- Steckbrief ---------- */
@@ -367,7 +499,9 @@
     if (state.abort) { state.abort.abort(); state.abort = null; }
     const id = decodeURIComponent(location.hash.slice(1));
     const entry = state.byId.get(id);
-    const heading = entry ? renderDetail(entry) : renderOverview();
+    const heading = id === "faq" ? renderFaq()
+      : (id === "datenschutz" || id === "privacy") ? renderPrivacy()
+      : entry ? renderDetail(entry) : renderOverview();
     window.scrollTo(0, 0);
     if (heading && routed) heading.focus({ preventScroll: true }); // Fokus nur bei Ansichtswechsel, nicht beim ersten Laden
     routed = true;
@@ -376,6 +510,8 @@
   const skip = document.querySelector(".skip");
   if (skip) skip.addEventListener("click", ev => { ev.preventDefault(); main.focus(); });
   document.querySelectorAll(".lang [data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
+  const themeBtn = document.querySelector("[data-theme-toggle]");
+  if (themeBtn) themeBtn.addEventListener("click", () => setTheme(currentTheme() === "light" ? "dark" : "light"));
 
   async function boot() {
     applyChrome();

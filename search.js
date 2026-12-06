@@ -80,25 +80,34 @@
     return { score: best, matchedName: label };
   }
 
+  // Volltext: jedes Suchwort muss als Wortanfang irgendwo im Text vorkommen (Beschreibung, Voraussetzungen …)
+  function inText(query, text) {
+    const words = normalize(text).split(" ");
+    return normalize(query).split(" ").every(q => q.length >= 2 && words.some(w => w.startsWith(q)));
+  }
+
   /**
-   * @returns {{mode:"all"|"direct"|"suggest"|"none", results:Array, suggestion:object|null}}
+   * opts.textOf(entry) liefert optional den Volltext eines Eintrags.
+   * @returns {{mode:"all"|"direct"|"suggest"|"none", results:Array, suggestion:object|null, textHits:number}}
    */
   function search(query, entries, opts) {
     const threshold = (opts && opts.threshold) || 0.55;
-    if (!normalize(query)) return { mode: "all", results: entries.slice(), suggestion: null };
+    const textOf = opts && opts.textOf;
+    if (!normalize(query)) return { mode: "all", results: entries.slice(), suggestion: null, textHits: 0 };
     const direct = entries.filter(e => isDirect(query, e));
-    if (direct.length) return { mode: "direct", results: direct, suggestion: null };
+    const text = textOf ? entries.filter(e => !direct.includes(e) && inText(query, textOf(e))) : [];
+    if (direct.length || text.length) return { mode: "direct", results: direct.concat(text), suggestion: null, textHits: text.length };
     const scored = entries.map(e => Object.assign({ entry: e }, bestScore(query, e)))
       .sort((a, b) => b.score - a.score);
     const top = scored[0];
     if (top && top.score >= threshold) {
       const close = scored.filter(s => s.score >= threshold && s.score >= top.score - 0.08).map(s => s.entry);
-      return { mode: "suggest", results: close, suggestion: top.entry };
+      return { mode: "suggest", results: close, suggestion: top.entry, textHits: 0 };
     }
-    return { mode: "none", results: [], suggestion: null };
+    return { mode: "none", results: [], suggestion: null, textHits: 0 };
   }
 
-  const api = { normalize, levenshtein, phraseSim, search };
+  const api = { normalize, levenshtein, phraseSim, inText, search };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.ThorSearch = api;
 })(typeof window !== "undefined" ? window : this);

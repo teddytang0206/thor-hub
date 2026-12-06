@@ -1,6 +1,6 @@
 # Thor-Hub
 
-Steckbriefe für Dual-Screen-Mods und Recomps auf dem AYN Thor. Zu jedem Mod steht dort, was man zum Installieren braucht, ob er etwas kostet, ob der Code offen ist und welche Fehler bekannt sind.
+Steckbriefe für Dual-Screen-Mods, Recomps und Apps auf dem AYN Thor. Zu jedem Mod steht dort, was man zum Installieren braucht, ob er etwas kostet, ob der Code offen ist und welche Fehler bekannt sind.
 
 - Live: https://teddytang0206.github.io/thor-hub/
 
@@ -19,7 +19,16 @@ Der Hub stellt keine Mod-Dateien bereit. Alle Downloads laufen über die Origina
 | `search.js` | Suche ohne KI, verträgt Tippfehler |
 | `data/steckbriefe.json` | Die fünf Steckbriefe, von Hand gepflegt |
 | `images/`, `logo.svg` | Eigene Pixel-Art-Bilder, keine Originalgrafiken der Spiele |
+| `fonts/` | Pixelschriften Press Start 2P und Pixelify Sans (SIL Open Font License), lokal statt über Google Fonts |
 | `tests/` | Suchtest (Node) und Render-Check (Playwright) |
+
+## Funktionen
+
+- Suche nach Spielnamen (auch mit Tippfehlern) und nach Begriffen aus Beschreibung und Voraussetzungen
+- Filter nach Typ (Dual-Screen-Mod, Recomp, App), „Kein Patreon“ und „Nur Open Source“
+- Deutsch und Englisch, helles und dunkles Design (Wahl wird nur lokal im Browser gespeichert)
+- FAQ unter `#faq`, Datenschutzhinweise unter `#datenschutz`
+- Keine Cookies, kein Tracking, keine Inhalte von Drittanbietern
 
 ## Neue Mods kommen automatisch
 

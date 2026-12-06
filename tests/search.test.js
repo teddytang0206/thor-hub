@@ -16,7 +16,21 @@ const cases = [
   ["mario kart", null, "none"],
   ["", null, "all"],
 ];
+// Volltextsuche: Begriffe aus Beschreibung und Voraussetzungen
+const tr = v => (v && typeof v === "object" && !Array.isArray(v)) ? v.de : (v || "");
+const textOf = e => [tr(e.kurz), ...(e.du_brauchst || []).map(tr), e.mod_name, e.typ].join(" ");
+const extra = [
+  ["baserom", "minish-cap"],
+  ["cinderbox", "stardew-valley"],
+  ["vulkan", "black-ops-2"],
+];
 let fail = 0;
+for (const [q, id] of extra) {
+  const r = S.search(q, data, { textOf });
+  const ok = r.results.some(e => e.id === id) && r.textHits > 0;
+  if (!ok) fail++;
+  console.log(ok ? "OK  " : "FAIL", ("Volltext " + JSON.stringify(q)).padEnd(22), r.mode.padEnd(8), r.results.map(e => e.id).join(","));
+}
 for (const [q, id, mode] of cases) {
   const r = S.search(q, data);
   const ids = r.results.map(e => e.id);
