@@ -312,6 +312,29 @@ html[data-theme="light"] .answer { border-color: var(--line); }
 .footlinks { margin-top: 8px; }
 footer p { margin: 0; }
 
+
+/* FAQ im Vordergrund: gelber Knopf oben und Kasten „Neu hier?“ */
+.topnav a.faqbtn { color: var(--accent-ink); background: var(--accent); gap: 8px; }
+.topnav a.faqbtn span[aria-hidden] { font-size: 12px; color: var(--red); }
+.newhere {
+  margin: 0 0 18px; padding: 14px 16px; position: relative;
+  background: var(--dialog); border: var(--px) solid var(--blue); box-shadow: 6px 6px 0 var(--line);
+}
+.newhere h2 { font: 11px/1.4 var(--pixel); text-transform: uppercase; color: var(--accent-text); margin: 0 0 10px; }
+.newhere h2::before { content: "? "; color: var(--red); }
+.newhere ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.newhere li a { display: inline-flex; min-height: 32px; align-items: center; color: var(--text); text-decoration: underline dashed; text-underline-offset: 4px; }
+.newhere li a::before { content: "▶"; font: 8px var(--pixel); color: var(--blue); margin-right: 10px; }
+.newhere li a:hover { color: var(--accent-text); }
+.newhere .all { display: inline-block; margin-top: 10px; font: 9px/1 var(--pixel); text-transform: uppercase; color: var(--blue); }
+@media (min-width: 720px) {
+  .newhere { display: grid; grid-template-columns: auto 1fr auto; gap: 8px 18px; align-items: center; }
+  .newhere h2 { margin: 0; }
+  .newhere ul { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+  .newhere li a { white-space: nowrap; }
+  .newhere .all { margin: 0; }
+}
+
 @media (max-width: 480px) {
   body { font-size: 17px; }
   .brand h1 { font-size: 20px; }

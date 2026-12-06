@@ -56,6 +56,7 @@
       noneFiltered: "Mit diesen Filtern gibt es keinen Treffer.",
       themeLight: "Hell", themeDark: "Dunkel", themeLabel: "Design wechseln",
       faqTitle: "FAQ", privacyTitle: "Datenschutz", backHome: "← Zurück zum Hub",
+      newHere: "Neu hier?", allQuestions: "Alle Fragen →", faqTop: [0, 3, 1],
       faqLead: "Kurze Antworten auf die Fragen, die am häufigsten kommen.",
       faq: [
         ["Was ist der Thor-Hub?", "Eine Sammlung von Steckbriefen zu Dual-Screen-Mods, Recomps und Apps für den AYN Thor. Pro Eintrag steht, was du zum Installieren brauchst, ob er etwas kostet, ob der Code offen liegt und welche Fehler bekannt sind."],
@@ -121,6 +122,7 @@
       noneFiltered: "No results with these filters.",
       themeLight: "Light", themeDark: "Dark", themeLabel: "Switch theme",
       faqTitle: "FAQ", privacyTitle: "Privacy", backHome: "← Back to the hub",
+      newHere: "New here?", allQuestions: "All questions →", faqTop: [0, 3, 1],
       faqLead: "Short answers to the questions that come up most.",
       faq: [
         ["What is the Thor-Hub?", "A collection of pages about dual-screen mods, recomps and apps for the AYN Thor. Each entry shows what you need to install it, whether it costs anything, whether the code is open and which issues are known."],
@@ -268,6 +270,10 @@
       h("div", { class: "brand" }, h("img", { class: "logo", src: "logo.svg", alt: "", width: "44", height: "44" }),
         h("h1", { tabindex: "-1" }, "Thor-Hub"), h("span", { class: "tag" }, t("tagline"))),
       h("p", { class: "lead" }, t("lead")),
+      h("aside", { class: "newhere", "aria-labelledby": "newhere-h" },
+        h("h2", { id: "newhere-h" }, t("newHere")),
+        h("ul", {}, t("faqTop").map(i => h("li", {}, h("a", { href: "#faq-" + (i + 1) }, t("faq")[i][0])))),
+        h("a", { class: "all", href: "#faq" }, t("allQuestions"))),
       h("div", { class: "search", role: "search" }, h("label", { for: "q" }, t("searchLabel")), input),
       filters, status, grid
     );
@@ -284,15 +290,16 @@
 
   /* ---------- FAQ und Datenschutz ---------- */
   const REPO = "https://github.com/teddytang0206/thor-hub";
-  function renderFaq() {
+  function renderFaq(openIndex) {
     document.title = t("faqTitle") + " · Thor-Hub";
+    const want = Number.isInteger(openIndex) ? openIndex : 0;
     main.replaceChildren(
       h("a", { class: "back", href: "#" }, t("backHome")),
       h("article", { class: "detail page" },
         h("h1", { tabindex: "-1" }, t("faqTitle")),
         h("p", { class: "kurz" }, t("faqLead")),
         h("div", { class: "faq" }, t("faq").map(([q, a], i) =>
-          h("details", { class: "card", open: i === 0 ? true : null }, h("summary", {}, q), h("p", {}, a)))),
+          h("details", { class: "card", id: "frage-" + (i + 1), open: i === want ? true : null }, h("summary", {}, q), h("p", {}, a)))),
         h("div", { class: "actions" }, ext(REPO, t("faqRepo"), "btn secondary"))));
     return main.querySelector("h1");
   }
@@ -499,11 +506,17 @@
     if (state.abort) { state.abort.abort(); state.abort = null; }
     const id = decodeURIComponent(location.hash.slice(1));
     const entry = state.byId.get(id);
+    const faqMatch = /^faq-(\d+)$/.exec(id);
     const heading = id === "faq" ? renderFaq()
+      : faqMatch ? renderFaq(Number(faqMatch[1]) - 1)
       : (id === "datenschutz" || id === "privacy") ? renderPrivacy()
       : entry ? renderDetail(entry) : renderOverview();
     window.scrollTo(0, 0);
-    if (heading && routed) heading.focus({ preventScroll: true }); // Fokus nur bei Ansichtswechsel, nicht beim ersten Laden
+    if (faqMatch) { // gewählte Frage in den Blick holen
+      const el = document.getElementById("frage-" + faqMatch[1]);
+      if (el) setTimeout(() => { el.scrollIntoView({ block: "start" }); el.querySelector("summary").focus({ preventScroll: true }); }, 0);
+    }
+    if (heading && routed && !faqMatch) heading.focus({ preventScroll: true }); // Fokus nur bei Ansichtswechsel, nicht beim ersten Laden
     routed = true;
   }
 
