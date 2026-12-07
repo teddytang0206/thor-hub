@@ -867,8 +867,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "[Feature]: Provide a joint screenshot of both screen instead of taking two seperate screenshot",
-          "en": "[Feature]: Provide a joint screenshot of both screen instead of taking two seperate screenshot"
+          "de": "[Feature]: Retroid Pocket Duo: Allow Modifying Home Button Operation/Implement Back Focus Lock",
+          "en": "[Feature]: Retroid Pocket Duo: Allow Modifying Home Button Operation/Implement Back Focus Lock"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -876,18 +876,41 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #30 verfolgen.",
-            "en": "No fix published yet. Follow issue #30."
+            "de": "Noch keine Lösung veröffentlicht. Issue #36 verfolgen.",
+            "en": "No fix published yet. Follow issue #36."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #30",
-          "en": "GitHub issue #30"
+          "de": "GitHub-Issue #36",
+          "en": "GitHub issue #36"
         },
-        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/30"
+        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/36"
       },
       {
         "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "[Feature]: Expose the \"Screenshot: Both\" functionality to other apps",
+          "en": "[Feature]: Expose the \"Screenshot: Both\" functionality to other apps"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #35 verfolgen.",
+            "en": "No fix published yet. Follow issue #35."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #35",
+          "en": "GitHub issue #35"
+        },
+        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/35"
+      },
+      {
+        "id": "A3",
         "status": "open",
         "symptom": {
           "de": "[Bug]: D-Pad Navigation isn't working",
@@ -910,7 +933,7 @@
         "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/27"
       },
       {
-        "id": "A3",
+        "id": "A4",
         "status": "open",
         "symptom": {
           "de": "Cocoon's splash screen animation gets skipped on startup",
@@ -933,7 +956,7 @@
         "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/22"
       },
       {
-        "id": "A4",
+        "id": "A5",
         "status": "open",
         "symptom": {
           "de": "feat(monitor): add dedicated real-time hardware telemetry monitor tab for AYN Thor",
@@ -954,33 +977,10 @@
           "en": "GitHub issue #9"
         },
         "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/9"
-      },
-      {
-        "id": "A5",
-        "status": "open",
-        "symptom": {
-          "de": "Home and Back Focus Lock gets randomly enabled with BDSA on",
-          "en": "Home and Back Focus Lock gets randomly enabled with BDSA on"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #3 verfolgen.",
-            "en": "No fix published yet. Follow issue #3."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #3",
-          "en": "GitHub issue #3"
-        },
-        "quelle_url": "https://github.com/stormpanda/better-dual-screen-assistant/issues/3"
       }
     ],
-    "sterne": 127,
-    "zuletzt_aktiv": "2026-11-30",
+    "sterne": 139,
+    "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
     "entwurf_vom": "2026-11-26"
   },
@@ -1678,5 +1678,609 @@
     "zuletzt_aktiv": "2026-11-30",
     "pruefdatum": null,
     "entwurf_vom": "2026-11-30"
+  },
+  {
+    "id": "ctrnative",
+    "auto": true,
+    "repo": "zeranemesis/ctrnative",
+    "spiel": "ctrnative",
+    "mod_name": "zeranemesis/ctrnative",
+    "typ": "recomp",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "ctrnative"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Jeux Nintendo 3DS en natif sur PC et Android, sans émulateur (3dsrecomp + picanative)",
+      "en": "Description from GitHub: Jeux Nintendo 3DS en natif sur PC et Android, sans émulateur (3dsrecomp + picanative)"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/zeranemesis/ctrnative",
+    "entwickler_thread": "https://github.com/zeranemesis/ctrnative/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Tried it with Pokémon Rumble Blast, didn't work",
+          "en": "Tried it with Pokémon Rumble Blast, didn't work"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4 verfolgen.",
+            "en": "No fix published yet. Follow issue #4."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4",
+          "en": "GitHub issue #4"
+        },
+        "quelle_url": "https://github.com/zeranemesis/ctrnative/issues/4"
+      }
+    ],
+    "sterne": 26,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "msr2ds",
+    "auto": true,
+    "repo": "gminustwo/msr2ds",
+    "spiel": "msr2ds",
+    "mod_name": "gminustwo/msr2ds",
+    "typ": "recomp",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "msr2ds"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Metroid: Samus Returns without an emulator: the game's code recompiled from your own dump into native code, for Windows, Linux / Steam Deck and Android. Bring your own dump.",
+      "en": "Description from GitHub: Metroid: Samus Returns without an emulator: the game's code recompiled from your own dump into native code, for Windows, Linux / Steam Deck and Android. Bring your own dump."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-2.0",
+    "originalquelle": "https://github.com/gminustwo/msr2ds",
+    "entwickler_thread": "https://github.com/gminustwo/msr2ds/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Unable to open User folder on Red Magic",
+          "en": "Unable to open User folder on Red Magic"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #109 verfolgen.",
+            "en": "No fix published yet. Follow issue #109."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #109",
+          "en": "GitHub issue #109"
+        },
+        "quelle_url": "https://github.com/gminustwo/msr2ds/issues/109"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Stutters at every frame rate setting from 30 all the way to 144.",
+          "en": "Stutters at every frame rate setting from 30 all the way to 144."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #108 verfolgen.",
+            "en": "No fix published yet. Follow issue #108."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #108",
+          "en": "GitHub issue #108"
+        },
+        "quelle_url": "https://github.com/gminustwo/msr2ds/issues/108"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "[Feature Request] SDL3 support",
+          "en": "[Feature Request] SDL3 support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #107 verfolgen.",
+            "en": "No fix published yet. Follow issue #107."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #107",
+          "en": "GitHub issue #107"
+        },
+        "quelle_url": "https://github.com/gminustwo/msr2ds/issues/107"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "UI textures erroneously filtered",
+          "en": "UI textures erroneously filtered"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #106 verfolgen.",
+            "en": "No fix published yet. Follow issue #106."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #106",
+          "en": "GitHub issue #106"
+        },
+        "quelle_url": "https://github.com/gminustwo/msr2ds/issues/106"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Display scaling not working properly",
+          "en": "Display scaling not working properly"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #105 verfolgen.",
+            "en": "No fix published yet. Follow issue #105."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #105",
+          "en": "GitHub issue #105"
+        },
+        "quelle_url": "https://github.com/gminustwo/msr2ds/issues/105"
+      }
+    ],
+    "sterne": 322,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "ds-forever",
+    "auto": true,
+    "repo": "Jreese702/DS-Forever",
+    "spiel": "DS Forever",
+    "mod_name": "Jreese702/DS-Forever",
+    "typ": "dual-screen-mod",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "DS-Forever",
+      "DS Forever"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: DS Forever: a two-screen, controller-first companion for WoW Forever on the AYN Thor",
+      "en": "Description from GitHub: DS Forever: a two-screen, controller-first companion for WoW Forever on the AYN Thor"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/Jreese702/DS-Forever",
+    "entwickler_thread": "https://github.com/Jreese702/DS-Forever/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Player report (1.0.46 (1575)): Sometimes can't send messages via keyboard or voice at different times",
+          "en": "Player report (1.0.46 (1575)): Sometimes can't send messages via keyboard or voice at different times"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #675 verfolgen.",
+            "en": "No fix published yet. Follow issue #675."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #675",
+          "en": "GitHub issue #675"
+        },
+        "quelle_url": "https://github.com/Jreese702/DS-Forever/issues/675"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Player report (1.0.46 (1575)): Any time i loot i get a forcetaint strong error that keeps coming back",
+          "en": "Player report (1.0.46 (1575)): Any time i loot i get a forcetaint strong error that keeps coming back"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #674 verfolgen.",
+            "en": "No fix published yet. Follow issue #674."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #674",
+          "en": "GitHub issue #674"
+        },
+        "quelle_url": "https://github.com/Jreese702/DS-Forever/issues/674"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Player report (1.0.46 (1575)): all of a sudden my keybindings don't work after being attacked. only 1",
+          "en": "Player report (1.0.46 (1575)): all of a sudden my keybindings don't work after being attacked. only 1"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #673 verfolgen.",
+            "en": "No fix published yet. Follow issue #673."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #673",
+          "en": "GitHub issue #673"
+        },
+        "quelle_url": "https://github.com/Jreese702/DS-Forever/issues/673"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Unable to select deadmimes in LFG",
+          "en": "Unable to select deadmimes in LFG"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #672 verfolgen.",
+            "en": "No fix published yet. Follow issue #672."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #672",
+          "en": "GitHub issue #672"
+        },
+        "quelle_url": "https://github.com/Jreese702/DS-Forever/issues/672"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Player report (1.0.46 (1575)): Stuck on 'Conneting' game screen. Tried restarting device and tried sw",
+          "en": "Player report (1.0.46 (1575)): Stuck on 'Conneting' game screen. Tried restarting device and tried sw"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #671 verfolgen.",
+            "en": "No fix published yet. Follow issue #671."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #671",
+          "en": "GitHub issue #671"
+        },
+        "quelle_url": "https://github.com/Jreese702/DS-Forever/issues/671"
+      }
+    ],
+    "sterne": 125,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "duolauncher",
+    "auto": true,
+    "repo": "GenKnot/DuoLauncher",
+    "spiel": "Duo Launcher",
+    "mod_name": "GenKnot/DuoLauncher",
+    "typ": "app",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "DuoLauncher",
+      "Duo Launcher",
+      "retroid dual screen",
+      "retroid pocket",
+      "retroid pocket duo",
+      "rpduo"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Dual-screen 3DS-style game launcher for the Retroid Pocket Duo",
+      "en": "Description from GitHub: Dual-screen 3DS-style game launcher for the Retroid Pocket Duo"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/GenKnot/DuoLauncher",
+    "entwickler_thread": "https://github.com/GenKnot/DuoLauncher/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [],
+    "sterne": 7,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "retro-ds",
+    "auto": true,
+    "repo": "iosue-iulianus/retro-ds",
+    "spiel": "retro ds",
+    "mod_name": "iosue-iulianus/retro-ds",
+    "typ": "dual-screen-mod",
+    "bild": "images/auto.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Spielmodul mit Fragezeichen",
+      "en": "Pixel art: a game cartridge with a question mark"
+    },
+    "namensvarianten": [
+      "retro-ds",
+      "retro ds"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Your favourite classics, with the second screen they never had: Super Nintendo and PlayStation games on dual-screen Android handhelds (built for the Retroid Pocket Duo). Not a Nintendo DS emulator.",
+      "en": "Description from GitHub: Your favourite classics, with the second screen they never had: Super Nintendo and PlayStation games on dual-screen Android handhelds (built for the Retroid Pocket Duo). Not a Nintendo DS emulator."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/iosue-iulianus/retro-ds",
+    "entwickler_thread": "https://github.com/iosue-iulianus/retro-ds/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Clean up stray binary file rec and minor GBA/SNES rename leftovers",
+          "en": "Clean up stray binary file rec and minor GBA/SNES rename leftovers"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #26 verfolgen.",
+            "en": "No fix published yet. Follow issue #26."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #26",
+          "en": "GitHub issue #26"
+        },
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/26"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Texture and session-state lifecycle leaks across renderer reset and game restarts",
+          "en": "Texture and session-state lifecycle leaks across renderer reset and game restarts"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #25 verfolgen.",
+            "en": "No fix published yet. Follow issue #25."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #25",
+          "en": "GitHub issue #25"
+        },
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/25"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "A Link to the Past second screen: write capacity check, scrolling capture, and zoom texture edge cases",
+          "en": "A Link to the Past second screen: write capacity check, scrolling capture, and zoom texture edge cases"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #24 verfolgen.",
+            "en": "No fix published yet. Follow issue #24."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #24",
+          "en": "GitHub issue #24"
+        },
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/24"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Symphony of the Night and PSX disc reading: defensive edge cases",
+          "en": "Symphony of the Night and PSX disc reading: defensive edge cases"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #23 verfolgen.",
+            "en": "No fix published yet. Follow issue #23."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #23",
+          "en": "GitHub issue #23"
+        },
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/23"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "120 Hz pacing and Android draw-budget defer second-screen redraws",
+          "en": "120 Hz pacing and Android draw-budget defer second-screen redraws"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #21 verfolgen.",
+            "en": "No fix published yet. Follow issue #21."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #21",
+          "en": "GitHub issue #21"
+        },
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/21"
+      }
+    ],
+    "sterne": 18,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
   }
 ]
