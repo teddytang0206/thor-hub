@@ -61,4 +61,15 @@ assert.equal(second.entries.find(e => e.repo === "beispiel/gute-mod").entwurf_vo
 // Sperrliste nachträglich: Auto-Eintrag verschwindet
 const third = await run({ api, entries: second.entries, blocklist: ["https://github.com/beispiel/gute-mod"], today: "2026-12-10", now, log: () => {} });
 assert.equal(third.entries.some(e => e.repo === "beispiel/gute-mod"), false);
+// automatische Pixel-Art: neue Auto-Einträge bekommen ein eigenes Bild, gleich für gleiche Namen
+import { makeArt } from "../scripts/pixelart.mjs";
+const fresh = report.art.find(a => a.file === "gute-mod.svg");
+assert.ok(fresh, "neuer Eintrag bekommt ein Bild");
+assert.match(fresh.svg, /^<svg[^>]+viewBox="0 0 32 18"/);
+assert.equal(entries.find(e => e.repo === "beispiel/gute-mod").bild, "images/gute-mod.svg");
+assert.equal(makeArt({ id: "x", typ: "app" }).svg, makeArt({ id: "x", typ: "app" }).svg, "gleicher Name, gleiches Bild");
+assert.notEqual(makeArt({ id: "a", typ: "app" }).svg, makeArt({ id: "b", typ: "app" }).svg, "anderer Name, anderes Bild");
+assert.equal(makeArt({ id: "z", repo: "x/train-sim", typ: "recomp" }).motif, "train");
+assert.equal(makeArt({ id: "z", repo: "x/tool", typ: "app" }).motif, "apps");
+assert.equal(second.report.art.length, 0, "vorhandene Bilder werden nicht neu gezeichnet");
 console.log("discover: alle Prüfungen bestanden");

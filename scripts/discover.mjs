@@ -14,10 +14,12 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { makeArt } from "./pixelart.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data", "steckbriefe.json");
 const BLOCK = path.join(ROOT, "data", "sperrliste.json");
+const IMAGES = path.join(ROOT, "images");
 
 export const CONFIG = {
   queries: [
@@ -142,7 +144,7 @@ export async function run({ api, entries, blocklist, today, now = Date.now(), lo
   for (const q of CONFIG.queries) for (const r of await api.search(q)) seen.set(r.full_name, r);
 
   let added = 0;
-  const report = { added: [], refreshed: [], skipped: [] };
+  const report = { added: [], refreshed: [], skipped: [], art: [] };
   for (const repo of seen.values()) {
     const url = repo.html_url.toLowerCase();
     if (blocked.has(url)) { report.skipped.push([repo.full_name, "Sperrliste"]); continue; }
@@ -163,12 +165,20 @@ export async function run({ api, entries, blocklist, today, now = Date.now(), lo
       knownIds.add(entry.id); known.add(url); entries.push(entry); added++; report.added.push(repo.full_name);
     }
   }
+  // Auto-Einträge ohne eigenes Bild bekommen eine automatisch gezeichnete Pixel-Art
+  for (const e of entries) {
+    if (!e.auto || (e.bild && e.bild !== "images/auto.svg")) continue;
+    const art = makeArt(e);
+    e.bild = `images/${e.id}.svg`; e.bild_alt = art.alt;
+    report.art.push({ file: `${e.id}.svg`, svg: art.svg, motif: art.motif });
+  }
   // Auto-Einträge, die auf der Sperrliste gelandet sind, wieder entfernen
   const before = entries.length;
   const kept = entries.filter(e => !(e.auto && blocked.has((e.originalquelle || "").toLowerCase())));
   if (kept.length !== before) log(`Entfernt (Sperrliste): ${before - kept.length}`);
   log(`Neu: ${report.added.length} · aufgefrischt: ${report.refreshed.length} · übersprungen: ${report.skipped.length}`);
   report.added.forEach(r => log("  + " + r));
+  report.art.forEach(a => log(`  Bild: ${a.file} (${a.motif})`));
   report.skipped.slice(0, 20).forEach(([r, w]) => log(`  - ${r}: ${w}`));
   return { entries: kept, report };
 }
@@ -181,9 +191,10 @@ async function main() {
   const entries = JSON.parse(await readFile(DATA, "utf8"));
   const blocklist = JSON.parse(await readFile(BLOCK, "utf8").catch(() => "[]"));
   const today = new Date().toISOString().slice(0, 10);
-  const { entries: out } = await run({ api: makeApi(fixture), entries, blocklist, today });
+  const { entries: out, report } = await run({ api: makeApi(fixture), entries, blocklist, today });
   const json = JSON.stringify(out, null, 2) + "\n";
-  if (dry) { console.log(`(Probelauf) ${out.length} Steckbriefe, nichts geschrieben.`); return; }
+  if (dry) { console.log(`(Probelauf) ${out.length} Steckbriefe, ${report.art.length} Bilder, nichts geschrieben.`); return; }
+  for (const a of report.art) await writeFile(path.join(IMAGES, a.file), a.svg);
   await writeFile(DATA, json);
 }
 

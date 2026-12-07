@@ -38,7 +38,7 @@ Jeden Montag und Donnerstag läuft die GitHub Action „Neue Mods suchen“ (`.g
 - Einen Mod wieder loswerden: seine Repo-Adresse in `data/sperrliste.json` eintragen, beim nächsten Lauf verschwindet er
 - Filter anpassen (Sterne, Alter, Suchbegriffe): `CONFIG` oben in `scripts/discover.mjs`
 
-Automatische Einträge sind auf der Seite als „automatisch · nicht geprüft“ markiert und zeigen einen Warnhinweis.
+Automatische Einträge sind auf der Seite als „automatisch · nicht geprüft“ markiert und zeigen einen Warnhinweis. Ihr Bild zeichnet `scripts/pixelart.mjs` selbst: Das Motiv richtet sich nach Typ und Stichwörtern (zum Beispiel Zug, Boot, Burg, Chip, App-Raster), Farben und Details kommen aus dem Namen. Ein von Hand gezeichnetes Bild in `images/` ersetzt es jederzeit und bleibt erhalten.
 
 ## Lokal starten
 
