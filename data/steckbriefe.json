@@ -794,6 +794,52 @@
         "id": "A1",
         "status": "open",
         "symptom": {
+          "de": "Unstable fps in new update 2.0.22",
+          "en": "Unstable fps in new update 2.0.22"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #124 verfolgen.",
+            "en": "No fix published yet. Follow issue #124."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #124",
+          "en": "GitHub issue #124"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/124"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "SD Card Issue",
+          "en": "SD Card Issue"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #120 verfolgen.",
+            "en": "No fix published yet. Follow issue #120."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #120",
+          "en": "GitHub issue #120"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/120"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
           "de": "Feature suggestion: Toggleable visibility for individual on-screen buttons (like DuckStation)",
           "en": "Feature suggestion: Toggleable visibility for individual on-screen buttons (like DuckStation)"
         },
@@ -814,8 +860,8 @@
         "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/88"
       }
     ],
-    "sterne": 129,
-    "zuletzt_aktiv": "2026-11-30",
+    "sterne": 154,
+    "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
     "entwurf_vom": "2026-11-26"
   },
@@ -2166,8 +2212,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Clean up stray binary file rec and minor GBA/SNES rename leftovers",
-          "en": "Clean up stray binary file rec and minor GBA/SNES rename leftovers"
+          "de": "PlayStation: .chd and .pbp discs",
+          "en": "PlayStation: .chd and .pbp discs"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2175,15 +2221,15 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #26 verfolgen.",
-            "en": "No fix published yet. Follow issue #26."
+            "de": "Noch keine Lösung veröffentlicht. Issue #40 verfolgen.",
+            "en": "No fix published yet. Follow issue #40."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #26",
-          "en": "GitHub issue #26"
+          "de": "GitHub-Issue #40",
+          "en": "GitHub issue #40"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/26"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/40"
       },
       {
         "id": "A2",
@@ -2279,6 +2325,608 @@
       }
     ],
     "sterne": 18,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "thorbro",
+    "auto": true,
+    "repo": "catzeyea/ThorBro",
+    "spiel": "Thor Bro",
+    "mod_name": "catzeyea/ThorBro",
+    "typ": "dual-screen-mod",
+    "bild": "images/thorbro.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Handheld mit zwei Bildschirmen",
+      "en": "Pixel art: a handheld with two screens"
+    },
+    "namensvarianten": [
+      "ThorBro",
+      "Thor Bro"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Desktop companion for the AYN Thor: drag & drop games into the right folder, sync saves between PC and Thor, and mirror both screens. More features coming soon.",
+      "en": "Description from GitHub: Desktop companion for the AYN Thor: drag & drop games into the right folder, sync saves between PC and Thor, and mirror both screens. More features coming soon."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/catzeyea/ThorBro",
+    "entwickler_thread": "https://github.com/catzeyea/ThorBro/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://github.com/catzeyea/ThorBroAndroid"
+      }
+    ],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "README: dark-mode logo and screenshots",
+          "en": "README: dark-mode logo and screenshots"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #37 verfolgen.",
+            "en": "No fix published yet. Follow issue #37."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #37",
+          "en": "GitHub issue #37"
+        },
+        "quelle_url": "https://github.com/catzeyea/ThorBro/issues/37"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Scan the PC game library and make shortcuts for the Thor",
+          "en": "Scan the PC game library and make shortcuts for the Thor"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #36 verfolgen.",
+            "en": "No fix published yet. Follow issue #36."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #36",
+          "en": "GitHub issue #36"
+        },
+        "quelle_url": "https://github.com/catzeyea/ThorBro/issues/36"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "PS Vita: accept .pkg (with zRIF)",
+          "en": "PS Vita: accept .pkg (with zRIF)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #33 verfolgen.",
+            "en": "No fix published yet. Follow issue #33."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #33",
+          "en": "GitHub issue #33"
+        },
+        "quelle_url": "https://github.com/catzeyea/ThorBro/issues/33"
+      }
+    ],
+    "sterne": 9,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "pkforge",
+    "auto": true,
+    "repo": "sofianeelhor/PKForge",
+    "spiel": "PKForge",
+    "mod_name": "sofianeelhor/PKForge",
+    "typ": "dual-screen-mod",
+    "bild": "images/pkforge.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Handheld mit zwei Bildschirmen",
+      "en": "Pixel art: a handheld with two screens"
+    },
+    "namensvarianten": [
+      "PKForge",
+      "maui",
+      "pkhex",
+      "pokemon",
+      "save editor",
+      "skiasharp"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Pokémon save editor and bank for Android",
+      "en": "Description from GitHub: Pokémon save editor and bank for Android"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/sofianeelhor/PKForge",
+    "entwickler_thread": "https://github.com/sofianeelhor/PKForge/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Trainer editor in romhacks",
+          "en": "Trainer editor in romhacks"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #103 verfolgen.",
+            "en": "No fix published yet. Follow issue #103."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #103",
+          "en": "GitHub issue #103"
+        },
+        "quelle_url": "https://github.com/sofianeelhor/PKForge/issues/103"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Gen 2 not registering Hall of Fame",
+          "en": "Gen 2 not registering Hall of Fame"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #102 verfolgen.",
+            "en": "No fix published yet. Follow issue #102."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #102",
+          "en": "GitHub issue #102"
+        },
+        "quelle_url": "https://github.com/sofianeelhor/PKForge/issues/102"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Feature Request: Add 32-bit ARM (armeabi-v7a) Support",
+          "en": "Feature Request: Add 32-bit ARM (armeabi-v7a) Support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #99 verfolgen.",
+            "en": "No fix published yet. Follow issue #99."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #99",
+          "en": "GitHub issue #99"
+        },
+        "quelle_url": "https://github.com/sofianeelhor/PKForge/issues/99"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "[Feature Request] Add more than 30 pkm to Pokepark",
+          "en": "[Feature Request] Add more than 30 pkm to Pokepark"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #95 verfolgen.",
+            "en": "No fix published yet. Follow issue #95."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #95",
+          "en": "GitHub issue #95"
+        },
+        "quelle_url": "https://github.com/sofianeelhor/PKForge/issues/95"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Editing Gen VII+ Save: TID and SID are not accurate.",
+          "en": "Editing Gen VII+ Save: TID and SID are not accurate."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #93 verfolgen.",
+            "en": "No fix published yet. Follow issue #93."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #93",
+          "en": "GitHub issue #93"
+        },
+        "quelle_url": "https://github.com/sofianeelhor/PKForge/issues/93"
+      }
+    ],
+    "sterne": 1163,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "awesome-reverse-engineer-anything",
+    "auto": true,
+    "repo": "maluramichael/awesome-reverse-engineer-anything",
+    "spiel": "awesome reverse engineer anything",
+    "mod_name": "maluramichael/awesome-reverse-engineer-anything",
+    "typ": "recomp",
+    "bild": "images/awesome-reverse-engineer-anything.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Rakete im Sternenhimmel",
+      "en": "Pixel art: a rocket among the stars"
+    },
+    "namensvarianten": [
+      "awesome-reverse-engineer-anything",
+      "awesome reverse engineer anything",
+      "awesome",
+      "awesome list",
+      "clean room",
+      "decompilation",
+      "emulators",
+      "reverse engineering",
+      "static recompilation"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Trending open projects that reverse engineered apps, games, consoles, protocols and devices, plus the tools they used. Star trends refreshed daily.",
+      "en": "Description from GitHub: Trending open projects that reverse engineered apps, games, consoles, protocols and devices, plus the tools they used. Star trends refreshed daily."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "CC-BY-4.0",
+    "originalquelle": "https://github.com/maluramichael/awesome-reverse-engineer-anything",
+    "entwickler_thread": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Candidates from the weekly search",
+          "en": "Candidates from the weekly search"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #7 verfolgen.",
+            "en": "No fix published yet. Follow issue #7."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #7",
+          "en": "GitHub issue #7"
+        },
+        "quelle_url": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/7"
+      }
+    ],
+    "sterne": 485,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "ff9-recomp-android",
+    "auto": true,
+    "repo": "bhuiyah/ff9-recomp-android",
+    "spiel": "ff9 recomp android",
+    "mod_name": "bhuiyah/ff9-recomp-android",
+    "typ": "recomp",
+    "bild": "images/ff9-recomp-android.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Burg bei Nacht",
+      "en": "Pixel art: a castle at night"
+    },
+    "namensvarianten": [
+      "ff9-recomp-android",
+      "ff9 recomp android"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: FINAL FANTASY IX (Steam) with Memoria and Moguri Mod, running natively on Android. No game files included.",
+      "en": "Description from GitHub: FINAL FANTASY IX (Steam) with Memoria and Moguri Mod, running natively on Android. No game files included."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/bhuiyah/ff9-recomp-android",
+    "entwickler_thread": "https://github.com/bhuiyah/ff9-recomp-android/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "# Bug Report: Kupo Mods graphics issues on Android (AYN Thor Pro) + Spanish language support",
+          "en": "# Bug Report: Kupo Mods graphics issues on Android (AYN Thor Pro) + Spanish language support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #80 verfolgen.",
+            "en": "No fix published yet. Follow issue #80."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #80",
+          "en": "GitHub issue #80"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/80"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Allow game / mod storage on SD card",
+          "en": "Allow game / mod storage on SD card"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #79 verfolgen.",
+            "en": "No fix published yet. Follow issue #79."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #79",
+          "en": "GitHub issue #79"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/79"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Fire effect stays too long",
+          "en": "Fire effect stays too long"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #78 verfolgen.",
+            "en": "No fix published yet. Follow issue #78."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #78",
+          "en": "GitHub issue #78"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/78"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Player Character Pack crash",
+          "en": "Player Character Pack crash"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #77 verfolgen.",
+            "en": "No fix published yet. Follow issue #77."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #77",
+          "en": "GitHub issue #77"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/77"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Save States",
+          "en": "Save States"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #76 verfolgen.",
+            "en": "No fix published yet. Follow issue #76."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #76",
+          "en": "GitHub issue #76"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/76"
+      }
+    ],
+    "sterne": 91,
+    "zuletzt_aktiv": "2026-12-07",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "ff8-recomp-android",
+    "auto": true,
+    "repo": "bhuiyah/ff8-recomp-android",
+    "spiel": "ff8 recomp android",
+    "mod_name": "bhuiyah/ff8-recomp-android",
+    "typ": "recomp",
+    "bild": "images/ff8-recomp-android.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Burg bei Nacht",
+      "en": "Pixel art: a castle at night"
+    },
+    "namensvarianten": [
+      "ff8-recomp-android",
+      "ff8 recomp android"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: FINAL FANTASY VIII (2013 or Remastered) recompiled to native ARM64 Android, built on your device from your own copy",
+      "en": "Description from GitHub: FINAL FANTASY VIII (2013 or Remastered) recompiled to native ARM64 Android, built on your device from your own copy"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/bhuiyah/ff8-recomp-android",
+    "entwickler_thread": "https://github.com/bhuiyah/ff8-recomp-android/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Feature request: let me remap quick save and quick load, plus a question about black bars on field screens",
+          "en": "Feature request: let me remap quick save and quick load, plus a question about black bars on field screens"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #14 verfolgen.",
+            "en": "No fix published yet. Follow issue #14."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #14",
+          "en": "GitHub issue #14"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff8-recomp-android/issues/14"
+      }
+    ],
+    "sterne": 41,
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
