@@ -1686,10 +1686,10 @@
     "spiel": "ctrnative",
     "mod_name": "zeranemesis/ctrnative",
     "typ": "recomp",
-    "bild": "images/auto.svg",
+    "bild": "images/ctrnative.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: Handheld mit zwei Bildschirmen neben einem Chip",
+      "en": "Pixel art: a dual-screen handheld next to a chip"
     },
     "namensvarianten": [
       "ctrnative"
@@ -1755,10 +1755,10 @@
     "spiel": "msr2ds",
     "mod_name": "gminustwo/msr2ds",
     "typ": "recomp",
-    "bild": "images/auto.svg",
+    "bild": "images/msr2ds.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: dunkle Höhle mit leuchtenden Kristallen",
+      "en": "Pixel art: a dark cave with glowing crystals"
     },
     "namensvarianten": [
       "msr2ds"
@@ -1916,10 +1916,10 @@
     "spiel": "DS Forever",
     "mod_name": "Jreese702/DS-Forever",
     "typ": "dual-screen-mod",
-    "bild": "images/auto.svg",
+    "bild": "images/ds-forever.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: Fantasy-Turm bei Nacht mit Controller",
+      "en": "Pixel art: a fantasy tower at night with a controller"
     },
     "namensvarianten": [
       "DS-Forever",
@@ -2078,10 +2078,10 @@
     "spiel": "Duo Launcher",
     "mod_name": "GenKnot/DuoLauncher",
     "typ": "app",
-    "bild": "images/auto.svg",
+    "bild": "images/duolauncher.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: App-Symbole auf zwei Bildschirmen mit kleiner Rakete",
+      "en": "Pixel art: app icons on two screens with a small rocket"
     },
     "namensvarianten": [
       "DuoLauncher",
@@ -2128,10 +2128,10 @@
     "spiel": "retro ds",
     "mod_name": "iosue-iulianus/retro-ds",
     "typ": "dual-screen-mod",
-    "bild": "images/auto.svg",
+    "bild": "images/retro-ds.svg",
     "bild_alt": {
-      "de": "Pixelbild: Spielmodul mit Fragezeichen",
-      "en": "Pixel art: a game cartridge with a question mark"
+      "de": "Pixelbild: Gamepad mit einem zweiten Bildschirm darüber",
+      "en": "Pixel art: a gamepad with a second screen above it"
     },
     "namensvarianten": [
       "retro-ds",

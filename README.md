@@ -32,7 +32,7 @@ Der Hub stellt keine Mod-Dateien bereit. Alle Downloads laufen über die Origina
 
 ## Neue Mods kommen automatisch
 
-Jeden Montag läuft die GitHub Action „Neue Mods suchen“ (`.github/workflows/neue-mods.yml`). Sie sucht auf GitHub nach Repos zu AYN Thor, Dual Screen und Recomps und nimmt passende ohne Prüfung auf. Der Steckbrief entsteht nur aus GitHub-Daten, ohne KI. Von Hand angelegte Steckbriefe bleiben unverändert.
+Jeden Montag und Donnerstag läuft die GitHub Action „Neue Mods suchen“ (`.github/workflows/neue-mods.yml`). Sie sucht auf GitHub nach Repos zu AYN Thor, Dual Screen und Recomps und nimmt passende ohne Prüfung auf. Der Steckbrief entsteht nur aus GitHub-Daten, ohne KI. Von Hand angelegte Steckbriefe bleiben unverändert.
 
 - Von Hand starten: im Repo unter **Actions → Neue Mods suchen → Run workflow**
 - Einen Mod wieder loswerden: seine Repo-Adresse in `data/sperrliste.json` eintragen, beim nächsten Lauf verschwindet er
