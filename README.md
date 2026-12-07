@@ -25,7 +25,7 @@ Der Hub stellt keine Mod-Dateien bereit. Alle Downloads laufen über die Origina
 ## Funktionen
 
 - Suche nach Spielnamen (auch mit Tippfehlern) und nach Begriffen aus Beschreibung und Voraussetzungen
-- Filter nach Typ (Dual-Screen-Mod, Recomp, App), „Kein Patreon“ und „Nur Open Source“
+- Filter nach Typ (Dual-Screen-Mod, Recomp, App)
 - Deutsch und Englisch, helles und dunkles Design (Wahl wird nur lokal im Browser gespeichert)
 - FAQ unter `#faq`, Datenschutzhinweise unter `#datenschutz`
 - Keine Cookies, kein Tracking, keine Inhalte von Drittanbietern

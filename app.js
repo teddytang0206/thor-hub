@@ -11,7 +11,7 @@
   const LANG_KEY = "thorhub-lang";
   const THEME_KEY = "thorhub-theme";
   const state = { entries: [], byId: new Map(), query: "", checks: new Map(), sample: undefined, abort: null, lang: initialLang(),
-    filter: { typ: "all", noPatreon: false, openSource: false } };
+    filter: { typ: "all" } };
 
   /* ---------- Sprache ---------- */
   const I18N = {
@@ -51,7 +51,6 @@
       footer: "Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle. Neue Mods kommen jede Woche automatisch dazu und werden nicht von Hand geprüft. Die Bilder sind eigene Pixel-Art-Motive, keine Originalgrafiken der Spiele.",
       answerLang: "Deutsch", du: "per Du",
       filterLabel: "Filter", typeAll: "Alle", typePlural: { "dual-screen-mod": "Dual-Screen-Mods", recomp: "Recomps", app: "Apps" },
-      noPatreon: "Kein Patreon", onlyOS: "Nur Open Source", resetFilters: "Filter zurücksetzen",
       countFiltered: (n, m) => `${n} von ${m} Einträgen`, textHits: k => k === 1 ? " · 1 davon über Beschreibung oder Voraussetzungen" : ` · ${k} davon über Beschreibung oder Voraussetzungen`,
       noneFiltered: "Mit diesen Filtern gibt es keinen Treffer.",
       themeLight: "Hell", themeDark: "Dunkel", themeLabel: "Design wechseln",
@@ -77,7 +76,7 @@
         ["Was bedeuten die Labels?", "Ein Dual-Screen-Mod erweitert ein Spiel um den zweiten Bildschirm. Ein Recomp ist ein Spiel, das nativ auf Android läuft. Eine App ist ein Werkzeug für den Thor selbst. „Keine Bezahlung erwähnt“ heißt, dass die Quelle keinen Preis und kein Patreon nennt."],
         ["Woher bekomme ich ROMs oder Spieldateien?", "Nicht über den Hub. Die meisten Projekte setzen voraus, dass du das Spiel besitzt und deine eigene Kopie verwendest. Was genau nötig ist, steht im Steckbrief unter „Du brauchst“."],
         ["Wie installiere ich einen Mod?", "Jeder Steckbrief hat den Abschnitt „Schritt für Schritt“. Bei den von Hand gepflegten Einträgen stammen die Schritte aus der Installationsanleitung der Originalquelle, bei automatisch aufgenommenen ist es eine allgemeine Anleitung. Erledigte Schritte kannst du abhaken."],
-        ["Was finde ich mit der Suche?", "Spielnamen, auch mit Tippfehlern, dazu Begriffe aus Beschreibung und Voraussetzungen, zum Beispiel „Cinderbox“ oder „ROM“. Mit den Filtern grenzt du nach Typ, Patreon und Open Source ein."],
+        ["Was finde ich mit der Suche?", "Spielnamen, auch mit Tippfehlern, dazu Begriffe aus Beschreibung und Voraussetzungen, zum Beispiel „Cinderbox“ oder „ROM“. Mit dem Filter grenzt du nach Typ ein: Dual-Screen-Mods, Recomps oder Apps."],
         ["Ein Mod fehlt oder ein Eintrag stimmt nicht.", "Melde es als Issue im GitHub-Repository des Thor-Hub."],
         ["Warum sehe ich keine Original-Cover?", "Cover und Spielfiguren sind urheberrechtlich geschützt. Die Bilder hier sind eigene Pixel-Art-Motive, die das Spiel nur andeuten."],
         ["Wo ist der Installationshelfer?", "Er läuft bisher nur in einer Testversion und ist auf dieser Seite ausgeschaltet. Bis dahin helfen die bekannten Fehler im Steckbrief und der Entwickler-Thread."]
@@ -129,7 +128,6 @@
       footer: "The Thor-Hub doesn't host any files. Downloads always go through the original source. New mods are added automatically every week and aren't checked by hand. The images are original pixel art, not artwork from the games.",
       answerLang: "English", du: "in a casual tone",
       filterLabel: "Filter", typeAll: "All", typePlural: { "dual-screen-mod": "Dual-screen mods", recomp: "Recomps", app: "Apps" },
-      noPatreon: "No Patreon", onlyOS: "Open source only", resetFilters: "Reset filters",
       countFiltered: (n, m) => `${n} of ${m} entries`, textHits: k => k === 1 ? " · 1 of them via description or requirements" : ` · ${k} of them via description or requirements`,
       noneFiltered: "No results with these filters.",
       themeLight: "Light", themeDark: "Dark", themeLabel: "Switch theme",
@@ -155,7 +153,7 @@
         ["What do the labels mean?", "A dual-screen mod adds the second screen to a game. A recomp is a game that runs natively on Android. An app is a tool for the Thor itself. \"No payment mentioned\" means the source names no price and no Patreon."],
         ["Where do I get ROMs or game files?", "Not from the hub. Most projects expect you to own the game and use your own copy. What exactly you need is listed under \"You need\" on each page."],
         ["How do I install a mod?", "Every page has a \"Step by step\" section. For the hand-made entries the steps come from the original source's install instructions; automatic entries get a general guide. You can tick off steps as you go."],
-        ["What does the search find?", "Game names, typos included, plus words from the description and requirements, for example \"Cinderbox\" or \"ROM\". The filters narrow things down by type, Patreon and open source."],
+        ["What does the search find?", "Game names, typos included, plus words from the description and requirements, for example \"Cinderbox\" or \"ROM\". The filter narrows things down by type: dual-screen mods, recomps or apps."],
         ["A mod is missing or an entry is wrong.", "Report it as an issue in the Thor-Hub's GitHub repository."],
         ["Why are there no original covers?", "Covers and game characters are protected by copyright. The images here are original pixel art that only hints at each game."],
         ["Where is the install helper?", "So far it only runs in a test version and is switched off on this site. Until then, the known issues on each page and the developer thread are the way to go."]
@@ -252,24 +250,18 @@
     const status = h("p", { id: "status", class: "status", role: "status", "aria-live": "polite" });
     const grid = h("ul", { class: "grid", "aria-label": t("gridLabel") });
     const f = state.filter;
-    const filterActive = () => f.typ !== "all" || f.noPatreon || f.openSource;
-    const pass = e => (f.typ === "all" || e.typ === f.typ) && (!f.noPatreon || e.kosten !== "patreon") && (!f.openSource || e.open_source === "yes");
+    const filterActive = () => f.typ !== "all";
+    const pass = e => f.typ === "all" || e.typ === f.typ;
 
-    // Filterleiste: Typ (eine Auswahl) und zwei Schalter
+    // Filterleiste: Typ (eine Auswahl)
     const typen = ["all", "dual-screen-mod", "recomp", "app"].filter(x => x === "all" || state.entries.some(e => e.typ === x));
     const typeBtns = typen.map(x => h("button", { type: "button", class: "fchip", "aria-pressed": String(f.typ === x),
       onclick: () => { f.typ = x; syncFilters(); update(); } }, x === "all" ? t("typeAll") : t("typePlural")[x]));
-    const toggle = (key, label) => h("button", { type: "button", class: "fchip toggle", "aria-pressed": String(f[key]),
-      onclick: () => { f[key] = !f[key]; syncFilters(); update(); } }, label);
-    const tPatreon = toggle("noPatreon", t("noPatreon")), tOS = toggle("openSource", t("onlyOS"));
-    const resetBtn = h("button", { type: "button", class: "linkish reset", onclick: () => { Object.assign(f, { typ: "all", noPatreon: false, openSource: false }); syncFilters(); update(); } }, t("resetFilters"));
     function syncFilters() {
       typeBtns.forEach((b, i) => b.setAttribute("aria-pressed", String(f.typ === typen[i])));
-      tPatreon.setAttribute("aria-pressed", String(f.noPatreon)); tOS.setAttribute("aria-pressed", String(f.openSource));
-      resetBtn.hidden = !filterActive();
     }
     const filters = h("div", { class: "filters", role: "group", "aria-label": t("filterLabel") },
-      h("span", { class: "flabel" }, t("filterLabel")), typeBtns, h("span", { class: "fsep", "aria-hidden": "true" }), tPatreon, tOS, resetBtn);
+      h("span", { class: "flabel" }, t("filterLabel")), typeBtns);
 
     function update() {
       state.query = input.value;
