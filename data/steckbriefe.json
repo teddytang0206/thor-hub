@@ -1172,9 +1172,56 @@
         "url": "https://zahakj.github.io/tandem/"
       }
     ],
-    "bekannte_fehler": [],
-    "sterne": 3,
-    "zuletzt_aktiv": "2026-11-26",
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Proposal: build and publish the APK and release from the tag with CI",
+          "en": "Proposal: build and publish the APK and release from the tag with CI"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #37 verfolgen.",
+            "en": "No fix published yet. Follow issue #37."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #37",
+          "en": "GitHub issue #37"
+        },
+        "quelle_url": "https://github.com/ZahakJ/tandem/issues/37"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Opening the panel with a gamepad button is hard to find and fails silently without \"draw over apps\"",
+          "en": "Opening the panel with a gamepad button is hard to find and fails silently without \"draw over apps\""
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #35 verfolgen.",
+            "en": "No fix published yet. Follow issue #35."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #35",
+          "en": "GitHub issue #35"
+        },
+        "quelle_url": "https://github.com/ZahakJ/tandem/issues/35"
+      }
+    ],
+    "sterne": 6,
+    "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
     "entwurf_vom": "2026-11-26"
   },
@@ -2212,8 +2259,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "PlayStation: .chd and .pbp discs",
-          "en": "PlayStation: .chd and .pbp discs"
+          "de": "Game list: smooth art changes, the hero cross-faded and the logo with a reverse zoom",
+          "en": "Game list: smooth art changes, the hero cross-faded and the logo with a reverse zoom"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2221,22 +2268,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #40 verfolgen.",
-            "en": "No fix published yet. Follow issue #40."
+            "de": "Noch keine Lösung veröffentlicht. Issue #98 verfolgen.",
+            "en": "No fix published yet. Follow issue #98."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #40",
-          "en": "GitHub issue #40"
+          "de": "GitHub-Issue #98",
+          "en": "GitHub issue #98"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/40"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/98"
       },
       {
         "id": "A2",
         "status": "open",
         "symptom": {
-          "de": "Texture and session-state lifecycle leaks across renderer reset and game restarts",
-          "en": "Texture and session-state lifecycle leaks across renderer reset and game restarts"
+          "de": "Suite: short soaks on a normal PR, the theme check only for UI changes, and a stable ra-loaded page",
+          "en": "Suite: short soaks on a normal PR, the theme check only for UI changes, and a stable ra-loaded page"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2244,22 +2291,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #25 verfolgen.",
-            "en": "No fix published yet. Follow issue #25."
+            "de": "Noch keine Lösung veröffentlicht. Issue #96 verfolgen.",
+            "en": "No fix published yet. Follow issue #96."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #25",
-          "en": "GitHub issue #25"
+          "de": "GitHub-Issue #96",
+          "en": "GitHub issue #96"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/25"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/96"
       },
       {
         "id": "A3",
         "status": "open",
         "symptom": {
-          "de": "A Link to the Past second screen: write capacity check, scrolling capture, and zoom texture edge cases",
-          "en": "A Link to the Past second screen: write capacity check, scrolling capture, and zoom texture edge cases"
+          "de": "Starting a game: the reel's slanted red wipe across both screens",
+          "en": "Starting a game: the reel's slanted red wipe across both screens"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2267,22 +2314,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #24 verfolgen.",
-            "en": "No fix published yet. Follow issue #24."
+            "de": "Noch keine Lösung veröffentlicht. Issue #95 verfolgen.",
+            "en": "No fix published yet. Follow issue #95."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #24",
-          "en": "GitHub issue #24"
+          "de": "GitHub-Issue #95",
+          "en": "GitHub issue #95"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/24"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/95"
       },
       {
         "id": "A4",
         "status": "open",
         "symptom": {
-          "de": "Symphony of the Night and PSX disc reading: defensive edge cases",
-          "en": "Symphony of the Night and PSX disc reading: defensive edge cases"
+          "de": "Suite: one run per PR, cases in parallel, and only the touched games unless shared code changed",
+          "en": "Suite: one run per PR, cases in parallel, and only the touched games unless shared code changed"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2290,22 +2337,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #23 verfolgen.",
-            "en": "No fix published yet. Follow issue #23."
+            "de": "Noch keine Lösung veröffentlicht. Issue #94 verfolgen.",
+            "en": "No fix published yet. Follow issue #94."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #23",
-          "en": "GitHub issue #23"
+          "de": "GitHub-Issue #94",
+          "en": "GitHub issue #94"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/23"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/94"
       },
       {
         "id": "A5",
         "status": "open",
         "symptom": {
-          "de": "120 Hz pacing and Android draw-budget defer second-screen redraws",
-          "en": "120 Hz pacing and Android draw-budget defer second-screen redraws"
+          "de": "Settings: App Appearance in two panes, grouped, as Integrations",
+          "en": "Settings: App Appearance in two panes, grouped, as Integrations"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2313,19 +2360,19 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #21 verfolgen.",
-            "en": "No fix published yet. Follow issue #21."
+            "de": "Noch keine Lösung veröffentlicht. Issue #93 verfolgen.",
+            "en": "No fix published yet. Follow issue #93."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #21",
-          "en": "GitHub issue #21"
+          "de": "GitHub-Issue #93",
+          "en": "GitHub issue #93"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/21"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/93"
       }
     ],
-    "sterne": 18,
-    "zuletzt_aktiv": "2026-12-07",
+    "sterne": 31,
+    "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -2694,8 +2741,8 @@
         "quelle_url": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/7"
       }
     ],
-    "sterne": 485,
-    "zuletzt_aktiv": "2026-12-07",
+    "sterne": 492,
+    "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -2744,8 +2791,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "# Bug Report: Kupo Mods graphics issues on Android (AYN Thor Pro) + Spanish language support",
-          "en": "# Bug Report: Kupo Mods graphics issues on Android (AYN Thor Pro) + Spanish language support"
+          "de": "IfaMods 2.3 multiplayer works, but IMGUI is not rendered",
+          "en": "IfaMods 2.3 multiplayer works, but IMGUI is not rendered"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2753,22 +2800,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #80 verfolgen.",
-            "en": "No fix published yet. Follow issue #80."
+            "de": "Noch keine Lösung veröffentlicht. Issue #92 verfolgen.",
+            "en": "No fix published yet. Follow issue #92."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #80",
-          "en": "GitHub issue #80"
+          "de": "GitHub-Issue #92",
+          "en": "GitHub issue #92"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/80"
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/92"
       },
       {
         "id": "A2",
         "status": "open",
         "symptom": {
-          "de": "Allow game / mod storage on SD card",
-          "en": "Allow game / mod storage on SD card"
+          "de": "Renderer Option",
+          "en": "Renderer Option"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2776,22 +2823,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #79 verfolgen.",
-            "en": "No fix published yet. Follow issue #79."
+            "de": "Noch keine Lösung veröffentlicht. Issue #91 verfolgen.",
+            "en": "No fix published yet. Follow issue #91."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #79",
-          "en": "GitHub issue #79"
+          "de": "GitHub-Issue #91",
+          "en": "GitHub issue #91"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/79"
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/91"
       },
       {
         "id": "A3",
         "status": "open",
         "symptom": {
-          "de": "Fire effect stays too long",
-          "en": "Fire effect stays too long"
+          "de": "bell sound effect",
+          "en": "bell sound effect"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2799,41 +2846,18 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #78 verfolgen.",
-            "en": "No fix published yet. Follow issue #78."
+            "de": "Noch keine Lösung veröffentlicht. Issue #86 verfolgen.",
+            "en": "No fix published yet. Follow issue #86."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #78",
-          "en": "GitHub issue #78"
+          "de": "GitHub-Issue #86",
+          "en": "GitHub issue #86"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/78"
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/86"
       },
       {
         "id": "A4",
-        "status": "open",
-        "symptom": {
-          "de": "Player Character Pack crash",
-          "en": "Player Character Pack crash"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #77 verfolgen.",
-            "en": "No fix published yet. Follow issue #77."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #77",
-          "en": "GitHub issue #77"
-        },
-        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/77"
-      },
-      {
-        "id": "A5",
         "status": "open",
         "symptom": {
           "de": "Save States",
@@ -2856,8 +2880,8 @@
         "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/76"
       }
     ],
-    "sterne": 91,
-    "zuletzt_aktiv": "2026-12-07",
+    "sterne": 99,
+    "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -2930,5 +2954,815 @@
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
+  },
+  {
+    "id": "xrecomp",
+    "auto": true,
+    "repo": "MisterAlex95/Xrecomp",
+    "spiel": "Xrecomp",
+    "mod_name": "MisterAlex95/Xrecomp",
+    "typ": "recomp",
+    "bild": "images/xrecomp.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "Xrecomp",
+      "android gaming",
+      "emulation",
+      "gamecube",
+      "gba",
+      "n64",
+      "ps1",
+      "recompilation",
+      "recompiler",
+      "retro handheld",
+      "static recompilation",
+      "xbox",
+      "xbox 360"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Console games statically recompiled into native Android, macOS and Linux apps. No emulator, bring your own games.",
+      "en": "Description from GitHub: Console games statically recompiled into native Android, macOS and Linux apps. No emulator, bring your own games."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/MisterAlex95/Xrecomp",
+    "entwickler_thread": "https://github.com/MisterAlex95/Xrecomp/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Performance issue and black screen",
+          "en": "Performance issue and black screen"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #3 verfolgen.",
+            "en": "No fix published yet. Follow issue #3."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #3",
+          "en": "GitHub issue #3"
+        },
+        "quelle_url": "https://github.com/MisterAlex95/Xrecomp/issues/3"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Sonic heroes stage Loading freeze",
+          "en": "Sonic heroes stage Loading freeze"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #2 verfolgen.",
+            "en": "No fix published yet. Follow issue #2."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #2",
+          "en": "GitHub issue #2"
+        },
+        "quelle_url": "https://github.com/MisterAlex95/Xrecomp/issues/2"
+      }
+    ],
+    "sterne": 24,
+    "zuletzt_aktiv": "2026-12-10",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-10"
+  },
+  {
+    "id": "silksongandroid",
+    "auto": true,
+    "repo": "jakobkhansen/SilksongAndroid",
+    "spiel": "Silksong Android",
+    "mod_name": "jakobkhansen/SilksongAndroid",
+    "typ": "recomp",
+    "bild": "images/silksongandroid.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Burg bei Nacht",
+      "en": "Pixel art: a castle at night"
+    },
+    "namensvarianten": [
+      "SilksongAndroid",
+      "Silksong Android"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Hollow Knight: Silksong Dual-Screen Android port (+Steam integration)",
+      "en": "Description from GitHub: Hollow Knight: Silksong Dual-Screen Android port (+Steam integration)"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/jakobkhansen/SilksongAndroid",
+    "entwickler_thread": "https://github.com/jakobkhansen/SilksongAndroid/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Sea of Sorrow",
+          "en": "Sea of Sorrow"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #60 verfolgen.",
+            "en": "No fix published yet. Follow issue #60."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #60",
+          "en": "GitHub issue #60"
+        },
+        "quelle_url": "https://github.com/jakobkhansen/SilksongAndroid/issues/60"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Could you please support dual-screen display for foldable phones and add a top/bottom screen switching feature?",
+          "en": "Could you please support dual-screen display for foldable phones and add a top/bottom screen switching feature?"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #59 verfolgen.",
+            "en": "No fix published yet. Follow issue #59."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #59",
+          "en": "GitHub issue #59"
+        },
+        "quelle_url": "https://github.com/jakobkhansen/SilksongAndroid/issues/59"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Problem when porting silksong",
+          "en": "Problem when porting silksong"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #58 verfolgen.",
+            "en": "No fix published yet. Follow issue #58."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #58",
+          "en": "GitHub issue #58"
+        },
+        "quelle_url": "https://github.com/jakobkhansen/SilksongAndroid/issues/58"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Mod Support: Starting Crest Mod Error",
+          "en": "Mod Support: Starting Crest Mod Error"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #57 verfolgen.",
+            "en": "No fix published yet. Follow issue #57."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #57",
+          "en": "GitHub issue #57"
+        },
+        "quelle_url": "https://github.com/jakobkhansen/SilksongAndroid/issues/57"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Metal OST Mod?",
+          "en": "Metal OST Mod?"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #51 verfolgen.",
+            "en": "No fix published yet. Follow issue #51."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #51",
+          "en": "GitHub issue #51"
+        },
+        "quelle_url": "https://github.com/jakobkhansen/SilksongAndroid/issues/51"
+      }
+    ],
+    "sterne": 185,
+    "zuletzt_aktiv": "2026-12-10",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-10"
+  },
+  {
+    "id": "p3p3ds",
+    "auto": true,
+    "repo": "endercodezz/P3P3DS",
+    "spiel": "P3P3DS",
+    "mod_name": "endercodezz/P3P3DS",
+    "typ": "recomp",
+    "bild": "images/p3p3ds.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "P3P3DS",
+      "3ds",
+      "3ds homebrew",
+      "atlus",
+      "homebrew",
+      "nintendo",
+      "nintendo 3ds",
+      "persona",
+      "persona 3",
+      "psp",
+      "psp homebrew",
+      "reverse engineering",
+      "sega",
+      "static recompilation"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Persona 3 Portable port for New Nintendo 3DS",
+      "en": "Description from GitHub: Persona 3 Portable port for New Nintendo 3DS"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/endercodezz/P3P3DS",
+    "entwickler_thread": "https://github.com/endercodezz/P3P3DS/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "perf: function-level code generator (guest registers in locals, native calls, fibers)",
+          "en": "perf: function-level code generator (guest registers in locals, native calls, fibers)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #148 verfolgen.",
+            "en": "No fix published yet. Follow issue #148."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #148",
+          "en": "GitHub issue #148"
+        },
+        "quelle_url": "https://github.com/endercodezz/P3P3DS/issues/148"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Support the European and Japanese releases",
+          "en": "Support the European and Japanese releases"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #122 verfolgen.",
+            "en": "No fix published yet. Follow issue #122."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #122",
+          "en": "GitHub issue #122"
+        },
+        "quelle_url": "https://github.com/endercodezz/P3P3DS/issues/122"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "ThreadMan: the stack is not filled again when a finished thread is restarted",
+          "en": "ThreadMan: the stack is not filled again when a finished thread is restarted"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #100 verfolgen.",
+            "en": "No fix published yet. Follow issue #100."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #100",
+          "en": "GitHub issue #100"
+        },
+        "quelle_url": "https://github.com/endercodezz/P3P3DS/issues/100"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "ModuleMgr: loading a second copy of a library takes over the first one's exports",
+          "en": "ModuleMgr: loading a second copy of a library takes over the first one's exports"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #99 verfolgen.",
+            "en": "No fix published yet. Follow issue #99."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #99",
+          "en": "GitHub issue #99"
+        },
+        "quelle_url": "https://github.com/endercodezz/P3P3DS/issues/99"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "sceKernelStartModule: a deleted or failed start thread is handled differently from the PSP",
+          "en": "sceKernelStartModule: a deleted or failed start thread is handled differently from the PSP"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #98 verfolgen.",
+            "en": "No fix published yet. Follow issue #98."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #98",
+          "en": "GitHub issue #98"
+        },
+        "quelle_url": "https://github.com/endercodezz/P3P3DS/issues/98"
+      }
+    ],
+    "sterne": 71,
+    "zuletzt_aktiv": "2026-12-10",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-10"
+  },
+  {
+    "id": "uprisingrecompiled",
+    "auto": true,
+    "repo": "Angle-Brackets/UprisingRecompiled",
+    "spiel": "Uprising Recompiled",
+    "mod_name": "Angle-Brackets/UprisingRecompiled",
+    "typ": "recomp",
+    "bild": "images/uprisingrecompiled.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "UprisingRecompiled",
+      "Uprising Recompiled",
+      "aarch64",
+      "aot compiler",
+      "apple silicon",
+      "game port",
+      "homebrew",
+      "kid icarus uprising",
+      "libnx",
+      "linux",
+      "macos",
+      "nintendo 3ds",
+      "nintendo switch",
+      "pc port",
+      "recompilation",
+      "rust",
+      "steam deck",
+      "vulkan",
+      "windows",
+      "x86 64",
+      "zakuro"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
+      "en": "Description from GitHub: Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/Angle-Brackets/UprisingRecompiled",
+    "entwickler_thread": "https://github.com/Angle-Brackets/UprisingRecompiled/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://recomplauncher.com/game/uprisingrecompiled"
+      }
+    ],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "feature request: Texture dumping",
+          "en": "feature request: Texture dumping"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #72 verfolgen.",
+            "en": "No fix published yet. Follow issue #72."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #72",
+          "en": "GitHub issue #72"
+        },
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/72"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Voice lines muted for half of chapters",
+          "en": "Voice lines muted for half of chapters"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #71 verfolgen.",
+            "en": "No fix published yet. Follow issue #71."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #71",
+          "en": "GitHub issue #71"
+        },
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/71"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Feature - Use gyro on menus",
+          "en": "Feature - Use gyro on menus"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #69 verfolgen.",
+            "en": "No fix published yet. Follow issue #69."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #69",
+          "en": "GitHub issue #69"
+        },
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/69"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Feature request - Divide Flight/Land button config",
+          "en": "Feature request - Divide Flight/Land button config"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #68 verfolgen.",
+            "en": "No fix published yet. Follow issue #68."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #68",
+          "en": "GitHub issue #68"
+        },
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/68"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "RetroAchievements support",
+          "en": "RetroAchievements support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #65 verfolgen.",
+            "en": "No fix published yet. Follow issue #65."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #65",
+          "en": "GitHub issue #65"
+        },
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/65"
+      }
+    ],
+    "sterne": 154,
+    "zuletzt_aktiv": "2026-12-10",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-10"
+  },
+  {
+    "id": "cps2recomp",
+    "auto": true,
+    "repo": "tmcleroy/cps2recomp",
+    "spiel": "cps2recomp",
+    "mod_name": "tmcleroy/cps2recomp",
+    "typ": "recomp",
+    "bild": "images/cps2recomp.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Zug auf Gleisen",
+      "en": "Pixel art: a train on tracks"
+    },
+    "namensvarianten": [
+      "cps2recomp",
+      "arcade",
+      "cpp20",
+      "cps2",
+      "darkstalkers",
+      "decompilation",
+      "fighting game",
+      "fighting games",
+      "game port",
+      "m68k",
+      "pc port",
+      "puzzle fighter",
+      "recompilation",
+      "sdl3",
+      "static recompilation",
+      "steam deck",
+      "street fighter",
+      "training mode"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+      "en": "Description from GitHub: CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/tmcleroy/cps2recomp",
+    "entwickler_thread": "https://github.com/tmcleroy/cps2recomp/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Sync menu \"Free Play\" toggle with CPS-1 DIP switches and CPS-2 EEPROM test menu",
+          "en": "Sync menu \"Free Play\" toggle with CPS-1 DIP switches and CPS-2 EEPROM test menu"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #712 verfolgen.",
+            "en": "No fix published yet. Follow issue #712."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #712",
+          "en": "GitHub issue #712"
+        },
+        "quelle_url": "https://github.com/tmcleroy/cps2recomp/issues/712"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Option to turn off the camera zoom's gamepad shortcut (L3 + shoulder)",
+          "en": "Option to turn off the camera zoom's gamepad shortcut (L3 + shoulder)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #711 verfolgen.",
+            "en": "No fix published yet. Follow issue #711."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #711",
+          "en": "GitHub issue #711"
+        },
+        "quelle_url": "https://github.com/tmcleroy/cps2recomp/issues/711"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "X-Men COTA: restore Anne-Marie Cortez in the post-Magneto scene (cut after 941208)",
+          "en": "X-Men COTA: restore Anne-Marie Cortez in the post-Magneto scene (cut after 941208)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #696 verfolgen.",
+            "en": "No fix published yet. Follow issue #696."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #696",
+          "en": "GitHub issue #696"
+        },
+        "quelle_url": "https://github.com/tmcleroy/cps2recomp/issues/696"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Add direct launch exes for the other versions of games",
+          "en": "Add direct launch exes for the other versions of games"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #692 verfolgen.",
+            "en": "No fix published yet. Follow issue #692."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #692",
+          "en": "GitHub issue #692"
+        },
+        "quelle_url": "https://github.com/tmcleroy/cps2recomp/issues/692"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Screen Won't Rotate (1941..19XX)...Picture Included",
+          "en": "Screen Won't Rotate (1941..19XX)...Picture Included"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #688 verfolgen.",
+            "en": "No fix published yet. Follow issue #688."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #688",
+          "en": "GitHub issue #688"
+        },
+        "quelle_url": "https://github.com/tmcleroy/cps2recomp/issues/688"
+      }
+    ],
+    "sterne": 340,
+    "zuletzt_aktiv": "2026-12-10",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-10"
   }
 ]
