@@ -794,8 +794,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Unstable fps in new update 2.0.22",
-          "en": "Unstable fps in new update 2.0.22"
+          "de": "Battery drain in sleep mode.",
+          "en": "Battery drain in sleep mode."
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -803,22 +803,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #124 verfolgen.",
-            "en": "No fix published yet. Follow issue #124."
+            "de": "Noch keine Lösung veröffentlicht. Issue #135 verfolgen.",
+            "en": "No fix published yet. Follow issue #135."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #124",
-          "en": "GitHub issue #124"
+          "de": "GitHub-Issue #135",
+          "en": "GitHub issue #135"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/124"
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/135"
       },
       {
         "id": "A2",
         "status": "open",
         "symptom": {
-          "de": "SD Card Issue",
-          "en": "SD Card Issue"
+          "de": "Question: Achievements on both Steam and RetroAchievements",
+          "en": "Question: Achievements on both Steam and RetroAchievements"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -826,18 +826,64 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #120 verfolgen.",
-            "en": "No fix published yet. Follow issue #120."
+            "de": "Noch keine Lösung veröffentlicht. Issue #128 verfolgen.",
+            "en": "No fix published yet. Follow issue #128."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #120",
-          "en": "GitHub issue #120"
+          "de": "GitHub-Issue #128",
+          "en": "GitHub issue #128"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/120"
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/128"
       },
       {
         "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "How to get game files working, access to directory",
+          "en": "How to get game files working, access to directory"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #127 verfolgen.",
+            "en": "No fix published yet. Follow issue #127."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #127",
+          "en": "GitHub issue #127"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/127"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Issue crashing at forgotten city second fmv",
+          "en": "Issue crashing at forgotten city second fmv"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #126 verfolgen.",
+            "en": "No fix published yet. Follow issue #126."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #126",
+          "en": "GitHub issue #126"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/126"
+      },
+      {
+        "id": "A5",
         "status": "open",
         "symptom": {
           "de": "Feature suggestion: Toggleable visibility for individual on-screen buttons (like DuckStation)",
@@ -860,8 +906,8 @@
         "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/88"
       }
     ],
-    "sterne": 154,
-    "zuletzt_aktiv": "2026-12-07",
+    "sterne": 163,
+    "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
     "entwurf_vom": "2026-11-26"
   },
@@ -2259,8 +2305,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Game list: smooth art changes, the hero cross-faded and the logo with a reverse zoom",
-          "en": "Game list: smooth art changes, the hero cross-faded and the logo with a reverse zoom"
+          "de": "One suite run at a time on the PC: pr-check and check-games wait their turn",
+          "en": "One suite run at a time on the PC: pr-check and check-games wait their turn"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2268,22 +2314,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #98 verfolgen.",
-            "en": "No fix published yet. Follow issue #98."
+            "de": "Noch keine Lösung veröffentlicht. Issue #145 verfolgen.",
+            "en": "No fix published yet. Follow issue #145."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #98",
-          "en": "GitHub issue #98"
+          "de": "GitHub-Issue #145",
+          "en": "GitHub issue #145"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/98"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/145"
       },
       {
         "id": "A2",
         "status": "open",
         "symptom": {
-          "de": "Suite: short soaks on a normal PR, the theme check only for UI changes, and a stable ra-loaded page",
-          "en": "Suite: short soaks on a normal PR, the theme check only for UI changes, and a stable ra-loaded page"
+          "de": "Goldens per branch until merge: a branch's re-approved pictures don't fail every other branch",
+          "en": "Goldens per branch until merge: a branch's re-approved pictures don't fail every other branch"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2291,22 +2337,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #96 verfolgen.",
-            "en": "No fix published yet. Follow issue #96."
+            "de": "Noch keine Lösung veröffentlicht. Issue #143 verfolgen.",
+            "en": "No fix published yet. Follow issue #143."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #96",
-          "en": "GitHub issue #96"
+          "de": "GitHub-Issue #143",
+          "en": "GitHub issue #143"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/96"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/143"
       },
       {
         "id": "A3",
         "status": "open",
         "symptom": {
-          "de": "Starting a game: the reel's slanted red wipe across both screens",
-          "en": "Starting a game: the reel's slanted red wipe across both screens"
+          "de": "The game list runs under the dock: no black band, the dock's buttons and pill floating over the games",
+          "en": "The game list runs under the dock: no black band, the dock's buttons and pill floating over the games"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2314,22 +2360,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #95 verfolgen.",
-            "en": "No fix published yet. Follow issue #95."
+            "de": "Noch keine Lösung veröffentlicht. Issue #140 verfolgen.",
+            "en": "No fix published yet. Follow issue #140."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #95",
-          "en": "GitHub issue #95"
+          "de": "GitHub-Issue #140",
+          "en": "GitHub issue #140"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/95"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/140"
       },
       {
         "id": "A4",
         "status": "open",
         "symptom": {
-          "de": "Suite: one run per PR, cases in parallel, and only the touched games unless shared code changed",
-          "en": "Suite: one run per PR, cases in parallel, and only the touched games unless shared code changed"
+          "de": "Mega Man series",
+          "en": "Mega Man series"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2337,22 +2383,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #94 verfolgen.",
-            "en": "No fix published yet. Follow issue #94."
+            "de": "Noch keine Lösung veröffentlicht. Issue #139 verfolgen.",
+            "en": "No fix published yet. Follow issue #139."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #94",
-          "en": "GitHub issue #94"
+          "de": "GitHub-Issue #139",
+          "en": "GitHub issue #139"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/94"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/139"
       },
       {
         "id": "A5",
         "status": "open",
         "symptom": {
-          "de": "Settings: App Appearance in two panes, grouped, as Integrations",
-          "en": "Settings: App Appearance in two panes, grouped, as Integrations"
+          "de": "Run-ahead: fewer frames of input lag, a setting from Off to 4 frames",
+          "en": "Run-ahead: fewer frames of input lag, a setting from Off to 4 frames"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2360,19 +2406,19 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #93 verfolgen.",
-            "en": "No fix published yet. Follow issue #93."
+            "de": "Noch keine Lösung veröffentlicht. Issue #135 verfolgen.",
+            "en": "No fix published yet. Follow issue #135."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #93",
-          "en": "GitHub issue #93"
+          "de": "GitHub-Issue #135",
+          "en": "GitHub issue #135"
         },
-        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/93"
+        "quelle_url": "https://github.com/iosue-iulianus/retro-ds/issues/135"
       }
     ],
-    "sterne": 31,
-    "zuletzt_aktiv": "2026-12-10",
+    "sterne": 34,
+    "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -2741,8 +2787,8 @@
         "quelle_url": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/7"
       }
     ],
-    "sterne": 492,
-    "zuletzt_aktiv": "2026-12-10",
+    "sterne": 501,
+    "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -2791,6 +2837,29 @@
         "id": "A1",
         "status": "open",
         "symptom": {
+          "de": "Can't seem to card battle",
+          "en": "Can't seem to card battle"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #97 verfolgen.",
+            "en": "No fix published yet. Follow issue #97."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #97",
+          "en": "GitHub issue #97"
+        },
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/97"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
           "de": "IfaMods 2.3 multiplayer works, but IMGUI is not rendered",
           "en": "IfaMods 2.3 multiplayer works, but IMGUI is not rendered"
         },
@@ -2811,11 +2880,11 @@
         "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/92"
       },
       {
-        "id": "A2",
+        "id": "A3",
         "status": "open",
         "symptom": {
-          "de": "Renderer Option",
-          "en": "Renderer Option"
+          "de": "Performance Improvements",
+          "en": "Performance Improvements"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2832,29 +2901,6 @@
           "en": "GitHub issue #91"
         },
         "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/91"
-      },
-      {
-        "id": "A3",
-        "status": "open",
-        "symptom": {
-          "de": "bell sound effect",
-          "en": "bell sound effect"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #86 verfolgen.",
-            "en": "No fix published yet. Follow issue #86."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #86",
-          "en": "GitHub issue #86"
-        },
-        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/86"
       },
       {
         "id": "A4",
@@ -2880,8 +2926,8 @@
         "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/76"
       }
     ],
-    "sterne": 99,
-    "zuletzt_aktiv": "2026-12-10",
+    "sterne": 102,
+    "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -2930,8 +2976,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Feature request: let me remap quick save and quick load, plus a question about black bars on field screens",
-          "en": "Feature request: let me remap quick save and quick load, plus a question about black bars on field screens"
+          "de": "Many notes",
+          "en": "Many notes"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2939,19 +2985,19 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #14 verfolgen.",
-            "en": "No fix published yet. Follow issue #14."
+            "de": "Noch keine Lösung veröffentlicht. Issue #32 verfolgen.",
+            "en": "No fix published yet. Follow issue #32."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #14",
-          "en": "GitHub issue #14"
+          "de": "GitHub-Issue #32",
+          "en": "GitHub issue #32"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff8-recomp-android/issues/14"
+        "quelle_url": "https://github.com/bhuiyah/ff8-recomp-android/issues/32"
       }
     ],
-    "sterne": 41,
-    "zuletzt_aktiv": "2026-12-07",
+    "sterne": 47,
+    "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -3054,8 +3100,8 @@
         "quelle_url": "https://github.com/MisterAlex95/Xrecomp/issues/2"
       }
     ],
-    "sterne": 24,
-    "zuletzt_aktiv": "2026-12-10",
+    "sterne": 30,
+    "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-10"
   },
@@ -3764,5 +3810,635 @@
     "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-10"
+  },
+  {
+    "id": "foldcade",
+    "auto": true,
+    "repo": "predmore/foldcade",
+    "spiel": "foldcade",
+    "mod_name": "predmore/foldcade",
+    "typ": "app",
+    "bild": "images/foldcade.svg",
+    "bild_alt": {
+      "de": "Pixelbild: App-Symbole auf zwei Bildschirmen",
+      "en": "Pixel art: app icons on two screens"
+    },
+    "namensvarianten": [
+      "foldcade"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: An open-source gaming frontend built for the AYN Thor.",
+      "en": "Description from GitHub: An open-source gaming frontend built for the AYN Thor."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/predmore/foldcade",
+    "entwickler_thread": "https://github.com/predmore/foldcade/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Ship external plugins as separate APKs",
+          "en": "Ship external plugins as separate APKs"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #101 verfolgen.",
+            "en": "No fix published yet. Follow issue #101."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #101",
+          "en": "GitHub issue #101"
+        },
+        "quelle_url": "https://github.com/predmore/foldcade/issues/101"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Companion app plugins",
+          "en": "Companion app plugins"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #76 verfolgen.",
+            "en": "No fix published yet. Follow issue #76."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #76",
+          "en": "GitHub issue #76"
+        },
+        "quelle_url": "https://github.com/predmore/foldcade/issues/76"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "v1 roadmap",
+          "en": "v1 roadmap"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #44 verfolgen.",
+            "en": "No fix published yet. Follow issue #44."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #44",
+          "en": "GitHub issue #44"
+        },
+        "quelle_url": "https://github.com/predmore/foldcade/issues/44"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Thor hardware test checklist",
+          "en": "Thor hardware test checklist"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #43 verfolgen.",
+            "en": "No fix published yet. Follow issue #43."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #43",
+          "en": "GitHub issue #43"
+        },
+        "quelle_url": "https://github.com/predmore/foldcade/issues/43"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Load plugins from installed Android packages",
+          "en": "Load plugins from installed Android packages"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #30 verfolgen.",
+            "en": "No fix published yet. Follow issue #30."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #30",
+          "en": "GitHub issue #30"
+        },
+        "quelle_url": "https://github.com/predmore/foldcade/issues/30"
+      }
+    ],
+    "sterne": 3,
+    "zuletzt_aktiv": "2026-12-14",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-14"
+  },
+  {
+    "id": "tshop",
+    "auto": true,
+    "repo": "tshop-app/tshop",
+    "spiel": "tshop",
+    "mod_name": "tshop-app/tshop",
+    "typ": "dual-screen-mod",
+    "bild": "images/tshop.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Handheld mit zwei Bildschirmen",
+      "en": "Pixel art: a handheld with two screens"
+    },
+    "namensvarianten": [
+      "tshop"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: shop for the ayn thor",
+      "en": "Description from GitHub: shop for the ayn thor"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "AGPL-3.0",
+    "originalquelle": "https://github.com/tshop-app/tshop",
+    "entwickler_thread": "https://github.com/tshop-app/tshop/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "We desperately need a Discord",
+          "en": "We desperately need a Discord"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #119 verfolgen.",
+            "en": "No fix published yet. Follow issue #119."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #119",
+          "en": "GitHub issue #119"
+        },
+        "quelle_url": "https://github.com/tshop-app/tshop/issues/119"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Settings screen does not scroll up to follow focus when navigating up with controller",
+          "en": "Settings screen does not scroll up to follow focus when navigating up with controller"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #112 verfolgen.",
+            "en": "No fix published yet. Follow issue #112."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #112",
+          "en": "GitHub issue #112"
+        },
+        "quelle_url": "https://github.com/tshop-app/tshop/issues/112"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Move my Setup: export and restore the full app state between devices",
+          "en": "Move my Setup: export and restore the full app state between devices"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #84 verfolgen.",
+            "en": "No fix published yet. Follow issue #84."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #84",
+          "en": "GitHub issue #84"
+        },
+        "quelle_url": "https://github.com/tshop-app/tshop/issues/84"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Client offers no way to choose between Cemu and Cemu Plus (forks)",
+          "en": "Client offers no way to choose between Cemu and Cemu Plus (forks)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #78 verfolgen.",
+            "en": "No fix published yet. Follow issue #78."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #78",
+          "en": "GitHub issue #78"
+        },
+        "quelle_url": "https://github.com/tshop-app/tshop/issues/78"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Idea: use root on Thor to post-configure emulators so they Just Work",
+          "en": "Idea: use root on Thor to post-configure emulators so they Just Work"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #63 verfolgen.",
+            "en": "No fix published yet. Follow issue #63."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #63",
+          "en": "GitHub issue #63"
+        },
+        "quelle_url": "https://github.com/tshop-app/tshop/issues/63"
+      }
+    ],
+    "sterne": 14,
+    "zuletzt_aktiv": "2026-12-14",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-14"
+  },
+  {
+    "id": "fanmakepokemonmaps-android",
+    "auto": true,
+    "repo": "ChimeraGaming/FanmakePokemonMaps_Android",
+    "spiel": "Fanmake Pokemon Maps Android",
+    "mod_name": "ChimeraGaming/FanmakePokemonMaps_Android",
+    "typ": "dual-screen-mod",
+    "bild": "images/fanmakepokemonmaps-android.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Handheld mit zwei Bildschirmen",
+      "en": "Pixel art: a handheld with two screens"
+    },
+    "namensvarianten": [
+      "FanmakePokemonMaps_Android",
+      "Fanmake Pokemon Maps Android"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: A live map database built for the AYN Thor (JoiPlay).",
+      "en": "Description from GitHub: A live map database built for the AYN Thor (JoiPlay)."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/ChimeraGaming/FanmakePokemonMaps_Android",
+    "entwickler_thread": "https://github.com/ChimeraGaming/FanmakePokemonMaps_Android/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "[GAME REQUEST] Pokémon Snowlight Festival",
+          "en": "[GAME REQUEST] Pokémon Snowlight Festival"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #20 verfolgen.",
+            "en": "No fix published yet. Follow issue #20."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #20",
+          "en": "GitHub issue #20"
+        },
+        "quelle_url": "https://github.com/ChimeraGaming/FanmakePokemonMaps_Android/issues/20"
+      }
+    ],
+    "sterne": 22,
+    "zuletzt_aktiv": "2026-12-14",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-14"
+  },
+  {
+    "id": "project-gauntlet",
+    "auto": true,
+    "repo": "760hdz-creator/Project-Gauntlet",
+    "spiel": "Project Gauntlet",
+    "mod_name": "760hdz-creator/Project-Gauntlet",
+    "typ": "recomp",
+    "bild": "images/project-gauntlet.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "Project-Gauntlet",
+      "Project Gauntlet"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Project Gauntlet: native PC port by static recompilation. Bring your own game disc.",
+      "en": "Description from GitHub: Project Gauntlet: native PC port by static recompilation. Bring your own game disc."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/760hdz-creator/Project-Gauntlet",
+    "entwickler_thread": "https://github.com/760hdz-creator/Project-Gauntlet/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Water reflections appearing odd places",
+          "en": "Water reflections appearing odd places"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #14 verfolgen.",
+            "en": "No fix published yet. Follow issue #14."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #14",
+          "en": "GitHub issue #14"
+        },
+        "quelle_url": "https://github.com/760hdz-creator/Project-Gauntlet/issues/14"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "HD texture pack - oddities in character portraits",
+          "en": "HD texture pack - oddities in character portraits"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #13 verfolgen.",
+            "en": "No fix published yet. Follow issue #13."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #13",
+          "en": "GitHub issue #13"
+        },
+        "quelle_url": "https://github.com/760hdz-creator/Project-Gauntlet/issues/13"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Gothic HUD style - suggestions and bugs",
+          "en": "Gothic HUD style - suggestions and bugs"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #12 verfolgen.",
+            "en": "No fix published yet. Follow issue #12."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #12",
+          "en": "GitHub issue #12"
+        },
+        "quelle_url": "https://github.com/760hdz-creator/Project-Gauntlet/issues/12"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "LT/RT with L3 zooms in and out - conflicts with remapped controls",
+          "en": "LT/RT with L3 zooms in and out - conflicts with remapped controls"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #11 verfolgen.",
+            "en": "No fix published yet. Follow issue #11."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #11",
+          "en": "GitHub issue #11"
+        },
+        "quelle_url": "https://github.com/760hdz-creator/Project-Gauntlet/issues/11"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Timer for items runs at 2-3x speed in boss fights",
+          "en": "Timer for items runs at 2-3x speed in boss fights"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #10 verfolgen.",
+            "en": "No fix published yet. Follow issue #10."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #10",
+          "en": "GitHub issue #10"
+        },
+        "quelle_url": "https://github.com/760hdz-creator/Project-Gauntlet/issues/10"
+      }
+    ],
+    "sterne": 7,
+    "zuletzt_aktiv": "2026-12-14",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-14"
+  },
+  {
+    "id": "issd-native",
+    "auto": true,
+    "repo": "sergiomanzur/issd-native",
+    "spiel": "issd native",
+    "mod_name": "sergiomanzur/issd-native",
+    "typ": "recomp",
+    "bild": "images/issd-native.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Auto auf einer Straße",
+      "en": "Pixel art: a car on a road"
+    },
+    "namensvarianten": [
+      "issd-native",
+      "issd native"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: AI-driven native recompilation project for ISS Deluxe on SNES",
+      "en": "Description from GitHub: AI-driven native recompilation project for ISS Deluxe on SNES"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/sergiomanzur/issd-native",
+    "entwickler_thread": "https://github.com/sergiomanzur/issd-native/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "19,000 players from 26/27 season formatted into issd standard",
+          "en": "19,000 players from 26/27 season formatted into issd standard"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #7 verfolgen.",
+            "en": "No fix published yet. Follow issue #7."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #7",
+          "en": "GitHub issue #7"
+        },
+        "quelle_url": "https://github.com/sergiomanzur/issd-native/issues/7"
+      }
+    ],
+    "sterne": 49,
+    "zuletzt_aktiv": "2026-12-14",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-14"
   }
 ]
