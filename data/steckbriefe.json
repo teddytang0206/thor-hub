@@ -171,7 +171,8 @@
     "anleitung_quelle": {
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
-    }
+    },
+    "apk": true
   },
   {
     "id": "pokemon-emerald",
@@ -310,7 +311,8 @@
     "anleitung_quelle": {
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
-    }
+    },
+    "apk": true
   },
   {
     "id": "minish-cap",
@@ -549,7 +551,8 @@
     "anleitung_quelle": {
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
-    }
+    },
+    "apk": true
   },
   {
     "id": "black-ops-2",
@@ -658,7 +661,8 @@
     "anleitung_quelle": {
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
-    }
+    },
+    "apk": true
   },
   {
     "id": "stardew-valley",
@@ -743,7 +747,8 @@
     "anleitung_quelle": {
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
-    }
+    },
+    "apk": false
   },
   {
     "id": "ff7-recomp-android",
@@ -909,7 +914,8 @@
     "sterne": 163,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-26"
+    "entwurf_vom": "2026-11-26",
+    "apk": true
   },
   {
     "id": "better-dual-screen-assistant",
@@ -1074,7 +1080,8 @@
     "sterne": 139,
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-26"
+    "entwurf_vom": "2026-11-26",
+    "apk": true
   },
   {
     "id": "thor-back-button-hero",
@@ -1124,7 +1131,8 @@
     "sterne": 55,
     "zuletzt_aktiv": "2026-11-26",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-26"
+    "entwurf_vom": "2026-11-26",
+    "apk": true
   },
   {
     "id": "jarngreipr",
@@ -1169,7 +1177,8 @@
     "sterne": 120,
     "zuletzt_aktiv": "2026-11-26",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-26"
+    "entwurf_vom": "2026-11-26",
+    "apk": true
   },
   {
     "id": "tandem",
@@ -1269,7 +1278,8 @@
     "sterne": 6,
     "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-26"
+    "entwurf_vom": "2026-11-26",
+    "apk": true
   },
   {
     "id": "spirit-tracks-recomp",
@@ -1431,7 +1441,8 @@
     "sterne": 65,
     "zuletzt_aktiv": "2026-11-30",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-30"
+    "entwurf_vom": "2026-11-30",
+    "apk": true
   },
   {
     "id": "phantom-hourglass-recomp",
@@ -1593,7 +1604,8 @@
     "sterne": 111,
     "zuletzt_aktiv": "2026-11-30",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-30"
+    "entwurf_vom": "2026-11-30",
+    "apk": true
   },
   {
     "id": "walkthor",
@@ -1639,7 +1651,8 @@
     "sterne": 21,
     "zuletzt_aktiv": "2026-11-30",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-30"
+    "entwurf_vom": "2026-11-30",
+    "apk": true
   },
   {
     "id": "thor-wayfinder",
@@ -1816,7 +1829,8 @@
     "sterne": 237,
     "zuletzt_aktiv": "2026-11-30",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-30"
+    "entwurf_vom": "2026-11-30",
+    "apk": true
   },
   {
     "id": "ctrnative",
@@ -1885,7 +1899,8 @@
     "sterne": 26,
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": true
   },
   {
     "id": "msr2ds",
@@ -2046,7 +2061,8 @@
     "sterne": 322,
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": true
   },
   {
     "id": "ds-forever",
@@ -2208,7 +2224,8 @@
     "sterne": 125,
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": true
   },
   {
     "id": "duolauncher",
@@ -2258,7 +2275,8 @@
     "sterne": 7,
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": true
   },
   {
     "id": "retro-ds",
@@ -2420,7 +2438,8 @@
     "sterne": 34,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": true
   },
   {
     "id": "thorbro",
@@ -2544,7 +2563,8 @@
     "sterne": 9,
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": false
   },
   {
     "id": "pkforge",
@@ -2713,7 +2733,8 @@
     "sterne": 1163,
     "zuletzt_aktiv": "2026-12-07",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": true
   },
   {
     "id": "awesome-reverse-engineer-anything",
@@ -2790,7 +2811,8 @@
     "sterne": 501,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": false
   },
   {
     "id": "ff9-recomp-android",
@@ -2929,7 +2951,8 @@
     "sterne": 102,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": true
   },
   {
     "id": "ff8-recomp-android",
@@ -2999,7 +3022,8 @@
     "sterne": 47,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07"
+    "entwurf_vom": "2026-12-07",
+    "apk": true
   },
   {
     "id": "xrecomp",
@@ -3103,7 +3127,8 @@
     "sterne": 30,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-10"
+    "entwurf_vom": "2026-12-10",
+    "apk": true
   },
   {
     "id": "silksongandroid",
@@ -3265,7 +3290,8 @@
     "sterne": 185,
     "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-10"
+    "entwurf_vom": "2026-12-10",
+    "apk": true
   },
   {
     "id": "p3p3ds",
@@ -3439,7 +3465,8 @@
     "sterne": 71,
     "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-10"
+    "entwurf_vom": "2026-12-10",
+    "apk": false
   },
   {
     "id": "uprisingrecompiled",
@@ -3631,7 +3658,8 @@
     "sterne": 154,
     "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-10"
+    "entwurf_vom": "2026-12-10",
+    "apk": false
   },
   {
     "id": "cps2recomp",
@@ -3809,7 +3837,8 @@
     "sterne": 340,
     "zuletzt_aktiv": "2026-12-10",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-10"
+    "entwurf_vom": "2026-12-10",
+    "apk": true
   },
   {
     "id": "foldcade",
@@ -3970,7 +3999,8 @@
     "sterne": 3,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-14"
+    "entwurf_vom": "2026-12-14",
+    "apk": true
   },
   {
     "id": "tshop",
@@ -4131,7 +4161,8 @@
     "sterne": 14,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-14"
+    "entwurf_vom": "2026-12-14",
+    "apk": true
   },
   {
     "id": "fanmakepokemonmaps-android",
@@ -4204,7 +4235,8 @@
     "sterne": 22,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-14"
+    "entwurf_vom": "2026-12-14",
+    "apk": true
   },
   {
     "id": "project-gauntlet",
@@ -4369,7 +4401,8 @@
     "sterne": 7,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-14"
+    "entwurf_vom": "2026-12-14",
+    "apk": false
   },
   {
     "id": "issd-native",
@@ -4439,6 +4472,7 @@
     "sterne": 49,
     "zuletzt_aktiv": "2026-12-14",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-14"
+    "entwurf_vom": "2026-12-14",
+    "apk": true
   }
 ]

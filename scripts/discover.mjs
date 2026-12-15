@@ -124,6 +124,7 @@ export function buildEntry(repo, releases, issues, today) {
     open_source: license ? "yes" : "unclear",
     lizenz: license || { de: "nicht angegeben", en: "not stated" },
     originalquelle: repo.html_url,
+    apk: hasApk,
     entwickler_thread: repo.has_issues ? `${repo.html_url}/issues` : repo.html_url,
     weitere_quellen: repo.homepage ? [{ titel: { de: "Projektseite", en: "Project page" }, url: repo.homepage }] : [],
     bekannte_fehler,

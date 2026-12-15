@@ -31,6 +31,7 @@
       autoNotice: (d, stars, active) => `Automatisch aus GitHub-Daten erstellt (Stand ${d}) und von niemandem geprüft. ${stars} Sterne auf GitHub, zuletzt aktiv am ${active}. Lies vor der Installation die README und lade nur aus der Originalquelle.`,
       checkNote: "Prüfnotiz: ",
       needs: "Du brauchst", progress: (a, b) => `${a} von ${b} erledigt`, toSource: "Zur Originalquelle ↗", license: "Lizenz: ",
+      obtainium: "Zu Obtainium hinzufügen ↗", obtainiumHint: "Obtainium installiert die App direkt aus den GitHub-Releases und meldet Updates. Dafür muss Obtainium auf deinem Gerät installiert sein.",
       errors: "Bekannte Fehler", noErrors: "Die Quelle nennt bisher keine bekannten Fehler. Nutze den Helfer oder frag im Entwickler-Thread.",
       cause: "Ursache: ", source: "Quelle: ",
       status: { solved: "Lösung bekannt", open: "offen", limitation: "Einschränkung", note: "Hinweis" },
@@ -76,6 +77,7 @@
         ["Was bedeuten die Labels?", "Ein Dual-Screen-Mod erweitert ein Spiel um den zweiten Bildschirm. Ein Recomp ist ein Spiel, das nativ auf Android läuft. Eine App ist ein Werkzeug für den Thor selbst. „Keine Bezahlung erwähnt“ heißt, dass die Quelle keinen Preis und kein Patreon nennt."],
         ["Woher bekomme ich ROMs oder Spieldateien?", "Nicht über den Hub. Die meisten Projekte setzen voraus, dass du das Spiel besitzt und deine eigene Kopie verwendest. Was genau nötig ist, steht im Steckbrief unter „Du brauchst“."],
         ["Wie installiere ich einen Mod?", "Jeder Steckbrief hat den Abschnitt „Schritt für Schritt“. Bei den von Hand gepflegten Einträgen stammen die Schritte aus der Installationsanleitung der Originalquelle, bei automatisch aufgenommenen ist es eine allgemeine Anleitung. Erledigte Schritte kannst du abhaken."],
+        ["Was ist der Knopf „Zu Obtainium hinzufügen“?", "Obtainium ist eine kostenlose Android-App, die Apps direkt aus ihren GitHub-Releases installiert und dich bei neuen Versionen benachrichtigt. Der Knopf erscheint bei Projekten, die eine APK auf GitHub anbieten, und öffnet das Projekt in Obtainium."],
         ["Was finde ich mit der Suche?", "Spielnamen, auch mit Tippfehlern, dazu Begriffe aus Beschreibung und Voraussetzungen, zum Beispiel „Cinderbox“ oder „ROM“. Mit dem Filter grenzt du nach Typ ein: Dual-Screen-Mods, Recomps oder Apps."],
         ["Ein Mod fehlt oder ein Eintrag stimmt nicht.", "Melde es als Issue im GitHub-Repository des Thor-Hub."],
         ["Warum sehe ich keine Original-Cover?", "Cover und Spielfiguren sind urheberrechtlich geschützt. Die Bilder hier sind eigene Pixel-Art-Motive, die das Spiel nur andeuten."],
@@ -87,7 +89,7 @@
         ["Hosting", "Die Seite liegt bei GitHub Pages, einem Dienst von GitHub, Inc. (USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse und den Zeitpunkt, um die Seite auszuliefern und vor Missbrauch zu schützen. Dafür gilt die Datenschutzerklärung von GitHub."],
         ["Schriften und Bilder", "Alle Schriften und Bilder liegen auf demselben Server wie die Seite. Es werden keine Inhalte von Google oder anderen Drittanbietern nachgeladen."],
         ["Was in deinem Browser gespeichert wird", "Deine Wahl der Sprache und des Designs (hell oder dunkel) speichert der Browser lokal im sogenannten localStorage. Diese Werte verlassen dein Gerät nicht, und du kannst sie in den Browser-Einstellungen löschen. Was du in „Du brauchst“ abhakst, wird nicht gespeichert."],
-        ["Links zu anderen Seiten", "Steckbriefe verlinken auf externe Seiten wie GitHub. Dort gelten deren eigene Datenschutzbestimmungen."],
+        ["Links zu anderen Seiten", "Steckbriefe verlinken auf externe Seiten wie GitHub. Der Knopf „Zu Obtainium hinzufügen“ führt über eine Weiterleitungsseite des Obtainium-Projekts. Dort gelten jeweils deren eigene Datenschutzbestimmungen."],
         ["Fragen zum Datenschutz", "Schreib ein Issue im GitHub-Repository des Thor-Hub."]
       ],
       privacyGithub: "Datenschutzerklärung von GitHub ↗", privacyAsOf: "Stand: Dezember 2026"
@@ -108,6 +110,7 @@
       autoNotice: (d, stars, active) => `Created automatically from GitHub data (as of ${d}) and not checked by anyone. ${stars} stars on GitHub, last active on ${active}. Read the README before installing and only download from the original source.`,
       checkNote: "Note: ",
       needs: "You need", progress: (a, b) => `${a} of ${b} done`, toSource: "Go to original source ↗", license: "License: ",
+      obtainium: "Add to Obtainium ↗", obtainiumHint: "Obtainium installs the app straight from the GitHub releases and tells you about updates. Obtainium needs to be installed on your device.",
       errors: "Known issues", noErrors: "The source doesn't list any known issues yet. Try the helper or ask in the developer thread.",
       cause: "Cause: ", source: "Source: ",
       status: { solved: "fix known", open: "open", limitation: "limitation", note: "note" },
@@ -153,6 +156,7 @@
         ["What do the labels mean?", "A dual-screen mod adds the second screen to a game. A recomp is a game that runs natively on Android. An app is a tool for the Thor itself. \"No payment mentioned\" means the source names no price and no Patreon."],
         ["Where do I get ROMs or game files?", "Not from the hub. Most projects expect you to own the game and use your own copy. What exactly you need is listed under \"You need\" on each page."],
         ["How do I install a mod?", "Every page has a \"Step by step\" section. For the hand-made entries the steps come from the original source's install instructions; automatic entries get a general guide. You can tick off steps as you go."],
+        ["What is the \"Add to Obtainium\" button?", "Obtainium is a free Android app that installs apps straight from their GitHub releases and notifies you about new versions. The button shows up for projects that offer an APK on GitHub and opens the project in Obtainium."],
         ["What does the search find?", "Game names, typos included, plus words from the description and requirements, for example \"Cinderbox\" or \"ROM\". The filter narrows things down by type: dual-screen mods, recomps or apps."],
         ["A mod is missing or an entry is wrong.", "Report it as an issue in the Thor-Hub's GitHub repository."],
         ["Why are there no original covers?", "Covers and game characters are protected by copyright. The images here are original pixel art that only hints at each game."],
@@ -164,7 +168,7 @@
         ["Hosting", "This site is hosted on GitHub Pages, a service of GitHub, Inc. (USA). When you visit, GitHub processes technically necessary data such as your IP address and the time of access to deliver the site and protect it from abuse. GitHub's privacy statement applies."],
         ["Fonts and images", "All fonts and images are served from the same server as the site. Nothing is loaded from Google or other third parties."],
         ["What's stored in your browser", "Your language and theme choice (light or dark) are kept locally by your browser in localStorage. These values never leave your device, and you can delete them in your browser settings. What you tick under \"You need\" isn't stored."],
-        ["Links to other sites", "Mod pages link to external sites such as GitHub. Their own privacy policies apply there."],
+        ["Links to other sites", "Mod pages link to external sites such as GitHub. The \"Add to Obtainium\" button goes through a redirect page run by the Obtainium project. Their own privacy policies apply there."],
         ["Privacy questions", "Open an issue in the Thor-Hub's GitHub repository."]
       ],
       privacyGithub: "GitHub privacy statement ↗", privacyAsOf: "As of December 2026"
@@ -368,7 +372,9 @@
         notice,
         h("section", { class: "card", "aria-labelledby": "needs-h" },
           h("h2", { id: "needs-h" }, t("needs"), progress), needs,
-          h("div", { class: "actions" }, ext(e.originalquelle, t("toSource"), "btn")),
+          h("div", { class: "actions" }, ext(e.originalquelle, t("toSource"), "btn"),
+            obtainiumUrl(e) ? ext(obtainiumUrl(e), t("obtainium"), "btn secondary") : null),
+          obtainiumUrl(e) ? h("p", { class: "hint" }, t("obtainiumHint")) : null,
           e.weitere_quellen.length ? h("ul", { class: "sources" }, e.weitere_quellen.map(s => h("li", {}, ext(s.url, tr(s.titel))))) : null,
           h("p", { class: "hint" }, t("license") + tr(e.lizenz)),
           e.auto ? null : h("p", { class: "hint" }, t("asOf")(fmtDate(e.pruefdatum || e.entwurf_vom)))
@@ -379,6 +385,14 @@
       )
     );
     return main.querySelector("h1");
+  }
+
+  /* ---------- Obtainium ---------- */
+  // Nur für GitHub-Repos mit APK im Release. Die Web-Weiterleitung von Obtainium macht den Link überall anklickbar.
+  function obtainiumUrl(e) {
+    const m = /^https:\/\/github\.com\/[^/]+\/[^/#?]+/.exec(e.originalquelle || "");
+    if (!m || !e.apk) return null;
+    return "https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/" + m[0];
   }
 
   /* ---------- Schritt-für-Schritt-Anleitung ---------- */
