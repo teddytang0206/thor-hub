@@ -172,7 +172,9 @@
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
     },
-    "apk": true
+    "apk": true,
+    "sterne": 132,
+    "zuletzt_aktiv": "2026-10-06"
   },
   {
     "id": "pokemon-emerald",
@@ -312,7 +314,9 @@
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
     },
-    "apk": true
+    "apk": true,
+    "sterne": 65,
+    "zuletzt_aktiv": "2026-10-14"
   },
   {
     "id": "minish-cap",
@@ -552,7 +556,9 @@
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
     },
-    "apk": true
+    "apk": true,
+    "sterne": 210,
+    "zuletzt_aktiv": "2026-08-19"
   },
   {
     "id": "black-ops-2",
@@ -662,7 +668,9 @@
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
     },
-    "apk": true
+    "apk": true,
+    "sterne": 262,
+    "zuletzt_aktiv": "2026-11-28"
   },
   {
     "id": "stardew-valley",
@@ -748,7 +756,9 @@
       "de": "Nach der Installationsanleitung in der README der Originalquelle.",
       "en": "Based on the install instructions in the original source's README."
     },
-    "apk": false
+    "apk": false,
+    "sterne": 9,
+    "zuletzt_aktiv": "2026-10-22"
   },
   {
     "id": "ff7-recomp-android",
@@ -3528,6 +3538,7 @@
       "en": "not stated"
     },
     "originalquelle": "https://github.com/Angle-Brackets/UprisingRecompiled",
+    "apk": false,
     "entwickler_thread": "https://github.com/Angle-Brackets/UprisingRecompiled/issues",
     "weitere_quellen": [
       {
@@ -3543,8 +3554,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "feature request: Texture dumping",
-          "en": "feature request: Texture dumping"
+          "de": "Request:Japanese rom support (to use Japanese text)",
+          "en": "Request:Japanese rom support (to use Japanese text)"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3552,22 +3563,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #72 verfolgen.",
-            "en": "No fix published yet. Follow issue #72."
+            "de": "Noch keine Lösung veröffentlicht. Issue #85 verfolgen.",
+            "en": "No fix published yet. Follow issue #85."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #72",
-          "en": "GitHub issue #72"
+          "de": "GitHub-Issue #85",
+          "en": "GitHub issue #85"
         },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/72"
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/85"
       },
       {
         "id": "A2",
         "status": "open",
         "symptom": {
-          "de": "Voice lines muted for half of chapters",
-          "en": "Voice lines muted for half of chapters"
+          "de": "Camera restricted when using Sky Jump",
+          "en": "Camera restricted when using Sky Jump"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3575,22 +3586,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #71 verfolgen.",
-            "en": "No fix published yet. Follow issue #71."
+            "de": "Noch keine Lösung veröffentlicht. Issue #83 verfolgen.",
+            "en": "No fix published yet. Follow issue #83."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #71",
-          "en": "GitHub issue #71"
+          "de": "GitHub-Issue #83",
+          "en": "GitHub issue #83"
         },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/71"
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/83"
       },
       {
         "id": "A3",
         "status": "open",
         "symptom": {
-          "de": "Feature - Use gyro on menus",
-          "en": "Feature - Use gyro on menus"
+          "de": "Feature request: true 60+fps (integrate Darkshade/UprisingHack 60FPS patch)",
+          "en": "Feature request: true 60+fps (integrate Darkshade/UprisingHack 60FPS patch)"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3598,41 +3609,18 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #69 verfolgen.",
-            "en": "No fix published yet. Follow issue #69."
+            "de": "Noch keine Lösung veröffentlicht. Issue #82 verfolgen.",
+            "en": "No fix published yet. Follow issue #82."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #69",
-          "en": "GitHub issue #69"
+          "de": "GitHub-Issue #82",
+          "en": "GitHub issue #82"
         },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/69"
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/82"
       },
       {
         "id": "A4",
-        "status": "open",
-        "symptom": {
-          "de": "Feature request - Divide Flight/Land button config",
-          "en": "Feature request - Divide Flight/Land button config"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #68 verfolgen.",
-            "en": "No fix published yet. Follow issue #68."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #68",
-          "en": "GitHub issue #68"
-        },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/68"
-      },
-      {
-        "id": "A5",
         "status": "open",
         "symptom": {
           "de": "RetroAchievements support",
@@ -3653,13 +3641,35 @@
           "en": "GitHub issue #65"
         },
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/65"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Feature suggestion - weapon modifier and homing multipliers as well as Power bans for standard fighters as multiplayer options",
+          "en": "Feature suggestion - weapon modifier and homing multipliers as well as Power bans for standard fighters as multiplayer options"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #64 verfolgen.",
+            "en": "No fix published yet. Follow issue #64."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #64",
+          "en": "GitHub issue #64"
+        },
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/64"
       }
     ],
-    "sterne": 154,
-    "zuletzt_aktiv": "2026-12-10",
+    "sterne": 168,
+    "zuletzt_aktiv": "2026-12-15",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-10",
-    "apk": false
+    "entwurf_vom": "2026-12-10"
   },
   {
     "id": "cps2recomp",
@@ -4205,6 +4215,7 @@
       "en": "not stated"
     },
     "originalquelle": "https://github.com/ChimeraGaming/FanmakePokemonMaps_Android",
+    "apk": true,
     "entwickler_thread": "https://github.com/ChimeraGaming/FanmakePokemonMaps_Android/issues",
     "weitere_quellen": [],
     "bekannte_fehler": [
@@ -4233,10 +4244,9 @@
       }
     ],
     "sterne": 22,
-    "zuletzt_aktiv": "2026-12-14",
+    "zuletzt_aktiv": "2026-12-15",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-14",
-    "apk": true
+    "entwurf_vom": "2026-12-14"
   },
   {
     "id": "project-gauntlet",
@@ -4474,5 +4484,664 @@
     "pruefdatum": null,
     "entwurf_vom": "2026-12-14",
     "apk": true
+  },
+  {
+    "id": "ppsspp-duo",
+    "auto": true,
+    "repo": "mkaflowski/PPSSPP-Duo",
+    "spiel": "PPSSPP Duo",
+    "mod_name": "mkaflowski/PPSSPP-Duo",
+    "typ": "dual-screen-mod",
+    "bild": "images/ppsspp-duo.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Handheld mit zwei Bildschirmen",
+      "en": "Pixel art: a handheld with two screens"
+    },
+    "namensvarianten": [
+      "PPSSPP-Duo",
+      "PPSSPP Duo"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Dual screen implementation of PPSSPP",
+      "en": "Description from GitHub: Dual screen implementation of PPSSPP"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/mkaflowski/PPSSPP-Duo",
+    "apk": true,
+    "entwickler_thread": "https://github.com/mkaflowski/PPSSPP-Duo/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "SMT: P3P Female MC not displayed in the bottom screen",
+          "en": "SMT: P3P Female MC not displayed in the bottom screen"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #6 verfolgen.",
+            "en": "No fix published yet. Follow issue #6."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #6",
+          "en": "GitHub issue #6"
+        },
+        "quelle_url": "https://github.com/mkaflowski/PPSSPP-Duo/issues/6"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Castlevania and other Tag force",
+          "en": "Castlevania and other Tag force"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #2 verfolgen.",
+            "en": "No fix published yet. Follow issue #2."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #2",
+          "en": "GitHub issue #2"
+        },
+        "quelle_url": "https://github.com/mkaflowski/PPSSPP-Duo/issues/2"
+      }
+    ],
+    "sterne": 78,
+    "zuletzt_aktiv": "2026-12-15",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-15"
+  },
+  {
+    "id": "recompa",
+    "auto": true,
+    "repo": "kalasyan/recompa",
+    "spiel": "recompa",
+    "mod_name": "kalasyan/recompa",
+    "typ": "recomp",
+    "bild": "images/recompa.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "recompa"
+    ],
+    "kurz": {
+      "de": "Keine Beschreibung auf GitHub.",
+      "en": "No description on GitHub."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/kalasyan/recompa",
+    "apk": true,
+    "entwickler_thread": "https://github.com/kalasyan/recompa/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Recompa features",
+          "en": "Recompa features"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4011 verfolgen.",
+            "en": "No fix published yet. Follow issue #4011."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4011",
+          "en": "GitHub issue #4011"
+        },
+        "quelle_url": "https://github.com/kalasyan/recompa/issues/4011"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Security hardening: Catalog authentication and software supply chain protection",
+          "en": "Security hardening: Catalog authentication and software supply chain protection"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4009 verfolgen.",
+            "en": "No fix published yet. Follow issue #4009."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4009",
+          "en": "GitHub issue #4009"
+        },
+        "quelle_url": "https://github.com/kalasyan/recompa/issues/4009"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "[port] OpenGroove - PS1's Bust A Groove port",
+          "en": "[port] OpenGroove - PS1's Bust A Groove port"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4008 verfolgen.",
+            "en": "No fix published yet. Follow issue #4008."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4008",
+          "en": "GitHub issue #4008"
+        },
+        "quelle_url": "https://github.com/kalasyan/recompa/issues/4008"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "FEATURE REQUEST: gitlab support",
+          "en": "FEATURE REQUEST: gitlab support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4007 verfolgen.",
+            "en": "No fix published yet. Follow issue #4007."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4007",
+          "en": "GitHub issue #4007"
+        },
+        "quelle_url": "https://github.com/kalasyan/recompa/issues/4007"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "The apk is signed by someone other than expected. It was not installed.",
+          "en": "The apk is signed by someone other than expected. It was not installed."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4004 verfolgen.",
+            "en": "No fix published yet. Follow issue #4004."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4004",
+          "en": "GitHub issue #4004"
+        },
+        "quelle_url": "https://github.com/kalasyan/recompa/issues/4004"
+      }
+    ],
+    "sterne": 434,
+    "zuletzt_aktiv": "2026-12-15",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-15"
+  },
+  {
+    "id": "zeldawwhdrecomp",
+    "auto": true,
+    "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+    "spiel": "Zelda WWHDRecomp",
+    "mod_name": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+    "typ": "recomp",
+    "bild": "images/zeldawwhdrecomp.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "ZeldaWWHDRecomp",
+      "Zelda WWHDRecomp"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Zelda Wind Waker HD Recomp",
+      "en": "Description from GitHub: Zelda Wind Waker HD Recomp"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MPL-2.0",
+    "originalquelle": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+    "apk": true,
+    "entwickler_thread": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Android: A button unavailable during certain minigames with Flexible Touch enabled",
+          "en": "Android: A button unavailable during certain minigames with Flexible Touch enabled"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1075 verfolgen.",
+            "en": "No fix published yet. Follow issue #1075."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1075",
+          "en": "GitHub issue #1075"
+        },
+        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1075"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Support for Samsung Xclipse GPU Eclipse Drivers",
+          "en": "Support for Samsung Xclipse GPU Eclipse Drivers"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1073 verfolgen.",
+            "en": "No fix published yet. Follow issue #1073."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1073",
+          "en": "GitHub issue #1073"
+        },
+        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1073"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "True 60 (decomp): side hop on flat ground lands at once, no hop",
+          "en": "True 60 (decomp): side hop on flat ground lands at once, no hop"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1072 verfolgen.",
+            "en": "No fix published yet. Follow issue #1072."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1072",
+          "en": "GitHub issue #1072"
+        },
+        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1072"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "GameCube Visuals Tweaks",
+          "en": "GameCube Visuals Tweaks"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1057 verfolgen.",
+            "en": "No fix published yet. Follow issue #1057."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1057",
+          "en": "GitHub issue #1057"
+        },
+        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1057"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Disabling Antialiasing doesn't actually disable AA everywhere.",
+          "en": "Disabling Antialiasing doesn't actually disable AA everywhere."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1056 verfolgen.",
+            "en": "No fix published yet. Follow issue #1056."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1056",
+          "en": "GitHub issue #1056"
+        },
+        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1056"
+      }
+    ],
+    "sterne": 2013,
+    "zuletzt_aktiv": "2026-12-15",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-15"
+  },
+  {
+    "id": "mhrise-recomp",
+    "auto": true,
+    "repo": "klark231/mhrise-recomp",
+    "spiel": "mhrise recomp",
+    "mod_name": "klark231/mhrise-recomp",
+    "typ": "recomp",
+    "bild": "images/mhrise-recomp.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "mhrise-recomp",
+      "mhrise recomp"
+    ],
+    "kurz": {
+      "de": "Keine Beschreibung auf GitHub.",
+      "en": "No description on GitHub."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/klark231/mhrise-recomp",
+    "apk": true,
+    "entwickler_thread": "https://github.com/klark231/mhrise-recomp/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "How to make the least heat possible?",
+          "en": "How to make the least heat possible?"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #153 verfolgen.",
+            "en": "No fix published yet. Follow issue #153."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #153",
+          "en": "GitHub issue #153"
+        },
+        "quelle_url": "https://github.com/klark231/mhrise-recomp/issues/153"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "**Title:** [Crash / Segmentation Fault] Force close on loading screen for MR1 Urgent Quest (Blood Orange Bishaten)",
+          "en": "**Title:** [Crash / Segmentation Fault] Force close on loading screen for MR1 Urgent Quest (Blood Orange Bishaten)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #152 verfolgen.",
+            "en": "No fix published yet. Follow issue #152."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #152",
+          "en": "GitHub issue #152"
+        },
+        "quelle_url": "https://github.com/klark231/mhrise-recomp/issues/152"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Possible to unlock 60fps+?",
+          "en": "Possible to unlock 60fps+?"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #151 verfolgen.",
+            "en": "No fix published yet. Follow issue #151."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #151",
+          "en": "GitHub issue #151"
+        },
+        "quelle_url": "https://github.com/klark231/mhrise-recomp/issues/151"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Please make it use less battery if possible...",
+          "en": "Please make it use less battery if possible..."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #150 verfolgen.",
+            "en": "No fix published yet. Follow issue #150."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #150",
+          "en": "GitHub issue #150"
+        },
+        "quelle_url": "https://github.com/klark231/mhrise-recomp/issues/150"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "[v1.0.138] [Snapdragon 7s gen 2] Weird textures flickering, objects randomly appearing and disappearing..",
+          "en": "[v1.0.138] [Snapdragon 7s gen 2] Weird textures flickering, objects randomly appearing and disappearing.."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #149 verfolgen.",
+            "en": "No fix published yet. Follow issue #149."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #149",
+          "en": "GitHub issue #149"
+        },
+        "quelle_url": "https://github.com/klark231/mhrise-recomp/issues/149"
+      }
+    ],
+    "sterne": 178,
+    "zuletzt_aktiv": "2026-12-15",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-15"
+  },
+  {
+    "id": "bloodyroarextreme-port",
+    "auto": true,
+    "repo": "luhaouyu/BloodyRoarExtreme-Port",
+    "spiel": "Bloody Roar Extreme Port",
+    "mod_name": "luhaouyu/BloodyRoarExtreme-Port",
+    "typ": "recomp",
+    "bild": "images/bloodyroarextreme-port.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "BloodyRoarExtreme-Port",
+      "Bloody Roar Extreme Port"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Native Android ARM64 (Vulkan 1.1+) port of Bloody Roar: Extreme (USA) via XboxXBE-Recomp",
+      "en": "Description from GitHub: Native Android ARM64 (Vulkan 1.1+) port of Bloody Roar: Extreme (USA) via XboxXBE-Recomp"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/luhaouyu/BloodyRoarExtreme-Port",
+    "apk": true,
+    "entwickler_thread": "https://github.com/luhaouyu/BloodyRoarExtreme-Port/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Hide touch controls",
+          "en": "Hide touch controls"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1 verfolgen.",
+            "en": "No fix published yet. Follow issue #1."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1",
+          "en": "GitHub issue #1"
+        },
+        "quelle_url": "https://github.com/luhaouyu/BloodyRoarExtreme-Port/issues/1"
+      }
+    ],
+    "sterne": 5,
+    "zuletzt_aktiv": "2026-12-15",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-15"
   }
 ]
