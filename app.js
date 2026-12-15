@@ -8,10 +8,11 @@
 
   const main = document.getElementById("main");
   const ON_PAGES = /\.github\.io$/.test(location.hostname);
+  const REPO = "https://github.com/teddytang0206/thor-hub";
   const LANG_KEY = "thorhub-lang";
   const THEME_KEY = "thorhub-theme";
   const state = { entries: [], byId: new Map(), query: "", checks: new Map(), sample: undefined, abort: null, lang: initialLang(),
-    filter: { typ: "all" } };
+    filter: { typ: "all" }, sort: "default" };
 
   /* ---------- Sprache ---------- */
   const I18N = {
@@ -51,6 +52,9 @@
       navHub: "Hub", skip: "Zum Inhalt springen", langGroup: "Sprache",
       footer: "Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle. Neue Mods kommen jede Woche automatisch dazu und werden nicht von Hand geprüft. Die Bilder sind eigene Pixel-Art-Motive, keine Originalgrafiken der Spiele.",
       answerLang: "Deutsch", du: "per Du",
+      sortLabel: "Sortieren", sorts: { default: "Empfohlen", new: "Neu", popular: "Beliebt", az: "A–Z" },
+      stars: n => `${n} Sterne`, active: d => `aktiv ${d}`, staleTip: "Seit über einem Jahr keine Änderung",
+      suggest: "Projekt fehlt? Vorschlagen ↗",
       filterLabel: "Filter", typeAll: "Alle", typePlural: { "dual-screen-mod": "Dual-Screen-Mods", recomp: "Recomps", app: "Apps" },
       countFiltered: (n, m) => `${n} von ${m} Einträgen`, textHits: k => k === 1 ? " · 1 davon über Beschreibung oder Voraussetzungen" : ` · ${k} davon über Beschreibung oder Voraussetzungen`,
       noneFiltered: "Mit diesen Filtern gibt es keinen Treffer.",
@@ -79,7 +83,8 @@
         ["Wie installiere ich einen Mod?", "Jeder Steckbrief hat den Abschnitt „Schritt für Schritt“. Bei den von Hand gepflegten Einträgen stammen die Schritte aus der Installationsanleitung der Originalquelle, bei automatisch aufgenommenen ist es eine allgemeine Anleitung. Erledigte Schritte kannst du abhaken."],
         ["Was ist der Knopf „Zu Obtainium hinzufügen“?", "Obtainium ist eine kostenlose Android-App, die Apps direkt aus ihren GitHub-Releases installiert und dich bei neuen Versionen benachrichtigt. Der Knopf erscheint bei Projekten, die eine APK auf GitHub anbieten, und öffnet das Projekt in Obtainium."],
         ["Was finde ich mit der Suche?", "Spielnamen, auch mit Tippfehlern, dazu Begriffe aus Beschreibung und Voraussetzungen, zum Beispiel „Cinderbox“ oder „ROM“. Mit dem Filter grenzt du nach Typ ein: Dual-Screen-Mods, Recomps oder Apps."],
-        ["Ein Mod fehlt oder ein Eintrag stimmt nicht.", "Melde es als Issue im GitHub-Repository des Thor-Hub."],
+        ["Ein Mod fehlt oder ein Eintrag stimmt nicht.", "Über „Projekt fehlt? Vorschlagen“ auf der Startseite öffnest du ein kurzes Formular auf GitHub. Fehler in einem Eintrag meldest du dort ebenfalls als Issue."],
+        ["Was bedeuten „Sterne“ und „aktiv“?", "„Sterne“ ist die Zahl der Sterne auf GitHub, also wie viele Leute das Projekt markiert haben. „aktiv“ zeigt, wann zuletzt etwas am Projekt geändert wurde. Ist das über ein Jahr her, wird das Label gelb, das Projekt wird dann vermutlich nicht mehr gepflegt."],
         ["Warum sehe ich keine Original-Cover?", "Cover und Spielfiguren sind urheberrechtlich geschützt. Die Bilder hier sind eigene Pixel-Art-Motive, die das Spiel nur andeuten."],
         ["Wo ist der Installationshelfer?", "Er läuft bisher nur in einer Testversion und ist auf dieser Seite ausgeschaltet. Bis dahin helfen die bekannten Fehler im Steckbrief und der Entwickler-Thread."]
       ],
@@ -130,6 +135,9 @@
       navHub: "Hub", skip: "Skip to content", langGroup: "Language",
       footer: "The Thor-Hub doesn't host any files. Downloads always go through the original source. New mods are added automatically every week and aren't checked by hand. The images are original pixel art, not artwork from the games.",
       answerLang: "English", du: "in a casual tone",
+      sortLabel: "Sort", sorts: { default: "Recommended", new: "New", popular: "Popular", az: "A–Z" },
+      stars: n => `${n} stars`, active: d => `active ${d}`, staleTip: "No changes in over a year",
+      suggest: "Missing a project? Suggest it ↗",
       filterLabel: "Filter", typeAll: "All", typePlural: { "dual-screen-mod": "Dual-screen mods", recomp: "Recomps", app: "Apps" },
       countFiltered: (n, m) => `${n} of ${m} entries`, textHits: k => k === 1 ? " · 1 of them via description or requirements" : ` · ${k} of them via description or requirements`,
       noneFiltered: "No results with these filters.",
@@ -158,7 +166,8 @@
         ["How do I install a mod?", "Every page has a \"Step by step\" section. For the hand-made entries the steps come from the original source's install instructions; automatic entries get a general guide. You can tick off steps as you go."],
         ["What is the \"Add to Obtainium\" button?", "Obtainium is a free Android app that installs apps straight from their GitHub releases and notifies you about new versions. The button shows up for projects that offer an APK on GitHub and opens the project in Obtainium."],
         ["What does the search find?", "Game names, typos included, plus words from the description and requirements, for example \"Cinderbox\" or \"ROM\". The filter narrows things down by type: dual-screen mods, recomps or apps."],
-        ["A mod is missing or an entry is wrong.", "Report it as an issue in the Thor-Hub's GitHub repository."],
+        ["A mod is missing or an entry is wrong.", "\"Missing a project? Suggest it\" on the start page opens a short form on GitHub. You can report mistakes in an entry there as an issue too."],
+        ["What do \"stars\" and \"active\" mean?", "\"Stars\" is the number of stars on GitHub, i.e. how many people bookmarked the project. \"active\" shows when the project last changed. If that was over a year ago, the label turns yellow; the project is probably no longer maintained."],
         ["Why are there no original covers?", "Covers and game characters are protected by copyright. The images here are original pixel art that only hints at each game."],
         ["Where is the install helper?", "So far it only runs in a test version and is switched off on this site. Until then, the known issues on each page and the developer thread are the way to go."]
       ],
@@ -231,6 +240,10 @@
     const d = new Date(iso + "T12:00:00");
     return isNaN(d) ? iso : d.toLocaleDateString(state.lang === "en" ? "en-GB" : "de-DE");
   }
+  function fmtShort(iso) {
+    const d = new Date(iso + "T12:00:00");
+    return isNaN(d) ? iso : d.toLocaleDateString(state.lang === "en" ? "en-GB" : "de-DE", { month: "2-digit", year: "numeric" });
+  }
   const picture = (e, cls) => e.bild ? h("img", { class: cls, src: e.bild, alt: tr(e.bild_alt), width: "320", height: "180", loading: "lazy", decoding: "async" }) : null;
 
   /* ---------- Labels ---------- */
@@ -239,6 +252,11 @@
     list.append(h("li", { class: "chip type" }, t("type")[e.typ] || e.typ));
     list.append(h("li", { class: "chip " + (e.kosten === "free" ? "ok" : e.kosten === "patreon" ? "warn" : "") }, t("cost")[e.kosten] || e.kosten));
     list.append(h("li", { class: "chip " + (e.open_source === "yes" ? "ok" : "warn") }, t("os")[e.open_source] || e.open_source));
+    if (typeof e.sterne === "number") list.append(h("li", { class: "chip meta" }, t("stars")(e.sterne)));
+    if (e.zuletzt_aktiv) {
+      const stale = Date.now() - Date.parse(e.zuletzt_aktiv) > 365 * 864e5;
+      list.append(h("li", { class: "chip meta" + (stale ? " warn" : ""), title: stale ? t("staleTip") : null }, t("active")(fmtShort(e.zuletzt_aktiv))));
+    }
     if (e.pruefdatum) list.append(h("li", { class: "chip ok" }, t("checked")(fmtDate(e.pruefdatum))));
     else if (e.auto) list.append(h("li", { class: "chip warn" }, t("autoChip")));
     return list;
@@ -266,11 +284,23 @@
     }
     const filters = h("div", { class: "filters", role: "group", "aria-label": t("filterLabel") },
       h("span", { class: "flabel" }, t("filterLabel")), typeBtns);
+    const sortSel = h("select", { id: "sort", class: "sortsel" },
+      Object.entries(t("sorts")).map(([k, v]) => h("option", { value: k, selected: state.sort === k ? true : null }, v)));
+    sortSel.addEventListener("change", () => { state.sort = sortSel.value; update(); });
+    const sortBar = h("div", { class: "sortbar" },
+      h("label", { for: "sort", class: "flabel" }, t("sortLabel")), sortSel,
+      ext(REPO + "/issues/new?template=projekt-vorschlagen.yml", t("suggest"), "suggest"));
+    const sorters = {
+      new: (a, b) => (b.entwurf_vom || "").localeCompare(a.entwurf_vom || ""),
+      popular: (a, b) => (b.sterne ?? -1) - (a.sterne ?? -1),
+      az: (a, b) => a.spiel.localeCompare(b.spiel, state.lang),
+    };
 
     function update() {
       state.query = input.value;
       const r = window.ThorSearch.search(state.query, state.entries, { textOf });
-      const list = r.results.filter(pass);
+      let list = r.results.filter(pass);
+      if (sorters[state.sort] && r.mode !== "suggest") list = list.slice().sort(sorters[state.sort]);
       grid.replaceChildren(...list.map(tile));
       status.replaceChildren();
       const hits = list.filter(e => r.results.indexOf(e) >= r.results.length - r.textHits).length;
@@ -295,7 +325,7 @@
         h("ul", {}, t("faqTop").map(i => h("li", {}, h("a", { href: "#faq-" + (i + 1) }, t("faq")[i][0])))),
         h("a", { class: "all", href: "#faq" }, t("allQuestions"))),
       h("div", { class: "search", role: "search" }, h("label", { for: "q" }, t("searchLabel")), input),
-      filters, status, grid
+      filters, sortBar, status, grid
     );
     update();
     return main.querySelector("h1");
@@ -309,7 +339,6 @@
   }
 
   /* ---------- FAQ und Datenschutz ---------- */
-  const REPO = "https://github.com/teddytang0206/thor-hub";
   function renderFaq(openIndex) {
     document.title = t("faqTitle") + " · Thor-Hub";
     const want = Number.isInteger(openIndex) ? openIndex : 0;

@@ -1,0 +1,39 @@
+name: Projekt vorschlagen / Suggest a project
+description: Ein Mod, Recomp oder eine App für den AYN Thor fehlt im Hub. / A mod, recomp or app for the AYN Thor is missing.
+title: "Vorschlag: "
+labels: ["vorschlag"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link zum Projekt / Project link
+      description: Am besten das GitHub-Repository. / Ideally the GitHub repository.
+      placeholder: https://github.com/…
+    validations:
+      required: true
+  - type: dropdown
+    id: typ
+    attributes:
+      label: Typ / Type
+      options:
+        - Dual-Screen-Mod
+        - Recomp
+        - App
+        - Weiß nicht / Not sure
+    validations:
+      required: true
+  - type: input
+    id: spiel
+    attributes:
+      label: Spiel / Game
+      description: Für welches Spiel ist es? Bei Apps leer lassen. / Which game is it for? Leave empty for apps.
+  - type: input
+    id: gefunden
+    attributes:
+      label: Wo hast du es gefunden? / Where did you find it?
+      description: z. B. Link zum Reddit-Post oder TikTok-Video / e.g. link to the Reddit post or TikTok video
+  - type: textarea
+    id: hinweise
+    attributes:
+      label: Hinweise / Notes
+      description: Kostet es etwas? Was braucht man? Gab es Probleme? / Does it cost anything? What do you need? Any issues?

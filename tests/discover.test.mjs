@@ -26,6 +26,7 @@ const results = [
   tmc,
 ];
 const api = {
+  repo: async full => full === "samyost1/tmc-android" ? { stargazers_count: 99, pushed_at: "2026-12-01T00:00:00Z" } : null,
   search: async q => q === CONFIG.queries[0] ? results : [],
   releases: async f => f.endsWith("gute-mod") ? [{ assets: [{ name: "app-release.apk" }] }] : [],
   issues: async f => f.endsWith("gute-mod") ? [{ title: "Black screen on boot", number: 4, html_url: "https://github.com/beispiel/gute-mod/issues/4" }] : [],
@@ -39,7 +40,11 @@ assert.equal(skipped["beispiel/alt"], "zu lange nicht gepflegt");
 assert.equal(skipped["beispiel/brandneu"], "zu neu");
 assert.equal(skipped["beispiel/marvel-thor-wallpaper"], "passt thematisch nicht");
 assert.equal(skipped["beispiel/gesperrt"], "Sperrliste");
-assert.equal(JSON.stringify(entries.slice(0, manual.length)), manualCopy, "Handgepflegte Steckbriefe dürfen sich nicht ändern");
+// Handgepflegte Steckbriefe: nur sterne und zuletzt_aktiv dürfen sich ändern
+const strip = arr => JSON.stringify(arr.map(({ sterne, zuletzt_aktiv, ...rest }) => rest));
+assert.equal(strip(entries.slice(0, manual.length)), strip(JSON.parse(manualCopy)), "Handgepflegte Steckbriefe dürfen sich inhaltlich nicht ändern");
+const tmcEntry = entries.find(e => e.id === "minish-cap");
+assert.equal(tmcEntry.sterne, 99); assert.equal(tmcEntry.zuletzt_aktiv, "2026-12-01");
 
 const g = entries.find(e => e.repo === "beispiel/gute-mod");
 assert.equal(g.auto, true); assert.equal(g.typ, "dual-screen-mod"); assert.equal(g.open_source, "yes");

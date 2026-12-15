@@ -354,6 +354,16 @@ footer p { margin: 0; }
 .steps li.done .num { background: var(--green); color: var(--line); }
 .steps li.done label span { color: var(--muted); text-decoration: line-through; }
 
+
+/* Sortierung und Vorschlagen */
+.sortbar { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 4px 0 6px; }
+.sortsel {
+  font: 16px var(--body); min-height: 36px; padding: 0 8px; color: var(--text); cursor: pointer;
+  background: var(--surface); border: 3px solid var(--line); box-shadow: 3px 3px 0 var(--line); border-radius: 0;
+}
+.sortbar .suggest { margin-left: auto; font: 9px/1.4 var(--pixel); text-transform: uppercase; color: var(--blue); }
+.chip.meta { color: var(--text); }
+
 @media (max-width: 480px) {
   body { font-size: 17px; }
   .brand h1 { font-size: 20px; }

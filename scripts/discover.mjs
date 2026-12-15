@@ -49,6 +49,7 @@ function makeApi(fixture) {
   if (fixture) {
     return {
       search: async q => fixture.search[q] || [],
+      repo: async full => fixture.repos?.[full] || null,
       releases: async full => fixture.releases?.[full] || [],
       issues: async full => fixture.issues?.[full] || [],
     };
@@ -62,6 +63,7 @@ function makeApi(fixture) {
   };
   return {
     search: async q => (await get(`/search/repositories?q=${encodeURIComponent(q)}&sort=updated&per_page=30`)).items || [],
+    repo: async full => get(`/repos/${full}`).catch(() => null),
     releases: async full => get(`/repos/${full}/releases?per_page=5`).catch(() => []),
     issues: async full => (await get(`/repos/${full}/issues?state=open&per_page=30`).catch(() => [])).filter(i => !i.pull_request),
   };
@@ -165,6 +167,16 @@ export async function run({ api, entries, blocklist, today, now = Date.now(), lo
       while (knownIds.has(entry.id)) entry.id += "-2";
       knownIds.add(entry.id); known.add(url); entries.push(entry); added++; report.added.push(repo.full_name);
     }
+  }
+  // Handgepflegte Einträge: nur Sterne und letzte Aktivität auffrischen, Inhalt bleibt unangetastet
+  for (const e of entries) {
+    if (e.auto) continue;
+    const m = /^https:\/\/github\.com\/([^/]+\/[^/#?]+)/.exec(e.originalquelle || "");
+    if (!m || !api.repo) continue;
+    const r = await api.repo(m[1]);
+    if (!r) continue;
+    e.sterne = r.stargazers_count; e.zuletzt_aktiv = (r.pushed_at || "").slice(0, 10) || e.zuletzt_aktiv;
+    report.meta = (report.meta || 0) + 1;
   }
   // Auto-Einträge ohne eigenes Bild bekommen eine automatisch gezeichnete Pixel-Art
   for (const e of entries) {
