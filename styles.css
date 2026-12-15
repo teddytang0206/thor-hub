@@ -357,10 +357,26 @@ footer p { margin: 0; }
 
 /* Sortierung und Vorschlagen */
 .sortbar { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 4px 0 6px; }
-.sortsel {
-  font: 16px var(--body); min-height: 36px; padding: 0 8px; color: var(--text); cursor: pointer;
-  background: var(--surface); border: 3px solid var(--line); box-shadow: 3px 3px 0 var(--line); border-radius: 0;
+/* Auswahlliste im Pixel-Design */
+.psel { position: relative; }
+.psel-btn {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 36px; padding: 0 10px; cursor: pointer;
+  font: 9px/1 var(--pixel); text-transform: uppercase; color: var(--accent-ink); background: var(--accent);
+  border: 3px solid var(--line); box-shadow: 3px 3px 0 var(--line);
 }
+.psel-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--line); }
+.psel-arrow { font-size: 7px; color: var(--red); }
+.psel-btn[aria-expanded="true"] .psel-arrow { transform: rotate(180deg); }
+.psel-list {
+  position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; min-width: 100%; margin: 0; padding: 4px 0; list-style: none;
+  background: var(--surface); border: 3px solid var(--line); box-shadow: 5px 5px 0 var(--line); outline: none;
+}
+.psel-list li {
+  font: 9px/1 var(--pixel); text-transform: uppercase; color: var(--text); white-space: nowrap;
+  padding: 11px 14px 11px 26px; cursor: pointer; position: relative;
+}
+.psel-list li.sel::before { content: "▶"; position: absolute; left: 9px; color: var(--red); font-size: 7px; top: 12px; }
+.psel-list li.act { background: var(--accent); color: var(--accent-ink); }
 .sortbar .suggest { margin-left: auto; font: 9px/1.4 var(--pixel); text-transform: uppercase; color: var(--blue); }
 .chip.meta { color: var(--text); }
 

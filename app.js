@@ -284,11 +284,9 @@
     }
     const filters = h("div", { class: "filters", role: "group", "aria-label": t("filterLabel") },
       h("span", { class: "flabel" }, t("filterLabel")), typeBtns);
-    const sortSel = h("select", { id: "sort", class: "sortsel" },
-      Object.entries(t("sorts")).map(([k, v]) => h("option", { value: k, selected: state.sort === k ? true : null }, v)));
-    sortSel.addEventListener("change", () => { state.sort = sortSel.value; update(); });
+    const sortSel = pixelSelect("sort", t("sortLabel"), t("sorts"), state.sort, v => { state.sort = v; update(); });
     const sortBar = h("div", { class: "sortbar" },
-      h("label", { for: "sort", class: "flabel" }, t("sortLabel")), sortSel,
+      h("span", { id: "sort-label", class: "flabel" }, t("sortLabel")), sortSel,
       ext(REPO + "/issues/new?template=projekt-vorschlagen.yml", t("suggest"), "suggest"));
     const sorters = {
       new: (a, b) => (b.entwurf_vom || "").localeCompare(a.entwurf_vom || ""),
@@ -414,6 +412,58 @@
       )
     );
     return main.querySelector("h1");
+  }
+
+  /* ---------- Auswahlliste im Pixel-Design ----------
+   * Ersetzt <select>, dessen aufgeklappte Liste der Browser zeichnet und die sich nicht gestalten lässt.
+   * Bedienbar mit Maus, Touch und Tastatur (Pfeile, Pos1/Ende, Enter, Esc, Tab).
+   */
+  function pixelSelect(id, label, options, value, onChange) {
+    const keys = Object.keys(options);
+    let current = value, active = Math.max(0, keys.indexOf(value));
+    const btn = h("button", { type: "button", id, class: "psel-btn", "aria-haspopup": "listbox", "aria-expanded": "false", "aria-labelledby": `${id}-label ${id}` },
+      h("span", { class: "psel-val" }, options[current]), h("span", { class: "psel-arrow", "aria-hidden": "true" }, "▼"));
+    const list = h("ul", { class: "psel-list", role: "listbox", id: `${id}-list`, tabindex: "-1", "aria-label": label, hidden: true },
+      keys.map((k, i) => h("li", { role: "option", id: `${id}-opt-${k}`, "aria-selected": String(k === current), class: k === current ? "sel" : "",
+        onclick: () => choose(i), onmousemove: () => highlight(i) }, options[k])));
+    const wrap = h("div", { class: "psel" }, btn, list);
+
+    function highlight(i) {
+      active = (i + keys.length) % keys.length;
+      [...list.children].forEach((li, j) => li.classList.toggle("act", j === active));
+      list.setAttribute("aria-activedescendant", `${id}-opt-${keys[active]}`);
+      list.children[active].scrollIntoView({ block: "nearest" });
+    }
+    function open() {
+      list.hidden = false; btn.setAttribute("aria-expanded", "true");
+      highlight(keys.indexOf(current)); list.focus();
+      document.addEventListener("pointerdown", outside, true);
+    }
+    function close(refocus = true) {
+      list.hidden = true; btn.setAttribute("aria-expanded", "false");
+      document.removeEventListener("pointerdown", outside, true);
+      if (refocus) btn.focus();
+    }
+    function choose(i) {
+      current = keys[i];
+      btn.querySelector(".psel-val").textContent = options[current];
+      [...list.children].forEach((li, j) => { li.setAttribute("aria-selected", String(j === i)); li.classList.toggle("sel", j === i); });
+      close(); onChange(current);
+    }
+    function outside(ev) { if (!wrap.contains(ev.target)) close(false); }
+
+    btn.addEventListener("click", () => (list.hidden ? open() : close()));
+    btn.addEventListener("keydown", ev => { if (["ArrowDown", "ArrowUp", "Enter", " "].includes(ev.key)) { ev.preventDefault(); open(); } });
+    list.addEventListener("keydown", ev => {
+      if (ev.key === "ArrowDown") { ev.preventDefault(); highlight(active + 1); }
+      else if (ev.key === "ArrowUp") { ev.preventDefault(); highlight(active - 1); }
+      else if (ev.key === "Home") { ev.preventDefault(); highlight(0); }
+      else if (ev.key === "End") { ev.preventDefault(); highlight(keys.length - 1); }
+      else if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); choose(active); }
+      else if (ev.key === "Escape") { ev.preventDefault(); close(); }
+      else if (ev.key === "Tab") close(false);
+    });
+    return wrap;
   }
 
   /* ---------- Obtainium ---------- */
