@@ -557,7 +557,7 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": true,
-    "sterne": 210,
+    "sterne": 211,
     "zuletzt_aktiv": "2026-08-19"
   },
   {
@@ -669,7 +669,7 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": true,
-    "sterne": 262,
+    "sterne": 265,
     "zuletzt_aktiv": "2026-11-28"
   },
   {
@@ -802,6 +802,7 @@
     "open_source": "yes",
     "lizenz": "GPL-3.0",
     "originalquelle": "https://github.com/bhuiyah/ff7-recomp-android",
+    "apk": true,
     "entwickler_thread": "https://github.com/bhuiyah/ff7-recomp-android/issues",
     "weitere_quellen": [],
     "bekannte_fehler": [
@@ -809,8 +810,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Battery drain in sleep mode.",
-          "en": "Battery drain in sleep mode."
+          "de": "Portrait On-Screen Touch Control Issue",
+          "en": "Portrait On-Screen Touch Control Issue"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -818,22 +819,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #135 verfolgen.",
-            "en": "No fix published yet. Follow issue #135."
+            "de": "Noch keine Lösung veröffentlicht. Issue #148 verfolgen.",
+            "en": "No fix published yet. Follow issue #148."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #135",
-          "en": "GitHub issue #135"
+          "de": "GitHub-Issue #148",
+          "en": "GitHub issue #148"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/135"
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/148"
       },
       {
         "id": "A2",
         "status": "open",
         "symptom": {
-          "de": "Question: Achievements on both Steam and RetroAchievements",
-          "en": "Question: Achievements on both Steam and RetroAchievements"
+          "de": "Dpad",
+          "en": "Dpad"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -841,22 +842,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #128 verfolgen.",
-            "en": "No fix published yet. Follow issue #128."
+            "de": "Noch keine Lösung veröffentlicht. Issue #147 verfolgen.",
+            "en": "No fix published yet. Follow issue #147."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #128",
-          "en": "GitHub issue #128"
+          "de": "GitHub-Issue #147",
+          "en": "GitHub issue #147"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/128"
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/147"
       },
       {
         "id": "A3",
         "status": "open",
         "symptom": {
-          "de": "How to get game files working, access to directory",
-          "en": "How to get game files working, access to directory"
+          "de": "MIUI install problem",
+          "en": "MIUI install problem"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -864,22 +865,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #127 verfolgen.",
-            "en": "No fix published yet. Follow issue #127."
+            "de": "Noch keine Lösung veröffentlicht. Issue #146 verfolgen.",
+            "en": "No fix published yet. Follow issue #146."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #127",
-          "en": "GitHub issue #127"
+          "de": "GitHub-Issue #146",
+          "en": "GitHub issue #146"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/127"
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/146"
       },
       {
         "id": "A4",
         "status": "open",
         "symptom": {
-          "de": "Issue crashing at forgotten city second fmv",
-          "en": "Issue crashing at forgotten city second fmv"
+          "de": "Area map is flickering",
+          "en": "Area map is flickering"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -887,22 +888,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #126 verfolgen.",
-            "en": "No fix published yet. Follow issue #126."
+            "de": "Noch keine Lösung veröffentlicht. Issue #139 verfolgen.",
+            "en": "No fix published yet. Follow issue #139."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #126",
-          "en": "GitHub issue #126"
+          "de": "GitHub-Issue #139",
+          "en": "GitHub issue #139"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/126"
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/139"
       },
       {
         "id": "A5",
         "status": "open",
         "symptom": {
-          "de": "Feature suggestion: Toggleable visibility for individual on-screen buttons (like DuckStation)",
-          "en": "Feature suggestion: Toggleable visibility for individual on-screen buttons (like DuckStation)"
+          "de": "FFNx.toml unparseable when a mod sets a quoted list in FFNxConfig (SAC mod_ext) → FFNx falls back to all defaults",
+          "en": "FFNx.toml unparseable when a mod sets a quoted list in FFNxConfig (SAC mod_ext) → FFNx falls back to all defaults"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -910,22 +911,21 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #88 verfolgen.",
-            "en": "No fix published yet. Follow issue #88."
+            "de": "Noch keine Lösung veröffentlicht. Issue #138 verfolgen.",
+            "en": "No fix published yet. Follow issue #138."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #88",
-          "en": "GitHub issue #88"
+          "de": "GitHub-Issue #138",
+          "en": "GitHub issue #138"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/88"
+        "quelle_url": "https://github.com/bhuiyah/ff7-recomp-android/issues/138"
       }
     ],
-    "sterne": 163,
-    "zuletzt_aktiv": "2026-12-14",
+    "sterne": 165,
+    "zuletzt_aktiv": "2026-12-17",
     "pruefdatum": null,
-    "entwurf_vom": "2026-11-26",
-    "apk": true
+    "entwurf_vom": "2026-11-26"
   },
   {
     "id": "better-dual-screen-assistant",
@@ -2791,11 +2791,35 @@
     "open_source": "yes",
     "lizenz": "CC-BY-4.0",
     "originalquelle": "https://github.com/maluramichael/awesome-reverse-engineer-anything",
+    "apk": false,
     "entwickler_thread": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues",
     "weitere_quellen": [],
     "bekannte_fehler": [
       {
         "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Broken links",
+          "en": "Broken links"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #11 verfolgen.",
+            "en": "No fix published yet. Follow issue #11."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #11",
+          "en": "GitHub issue #11"
+        },
+        "quelle_url": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/11"
+      },
+      {
+        "id": "A2",
         "status": "open",
         "symptom": {
           "de": "Candidates from the weekly search",
@@ -2818,11 +2842,10 @@
         "quelle_url": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/7"
       }
     ],
-    "sterne": 501,
-    "zuletzt_aktiv": "2026-12-14",
+    "sterne": 505,
+    "zuletzt_aktiv": "2026-12-17",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07",
-    "apk": false
+    "entwurf_vom": "2026-12-07"
   },
   {
     "id": "ff9-recomp-android",
@@ -2862,6 +2885,7 @@
     "open_source": "yes",
     "lizenz": "GPL-3.0",
     "originalquelle": "https://github.com/bhuiyah/ff9-recomp-android",
+    "apk": true,
     "entwickler_thread": "https://github.com/bhuiyah/ff9-recomp-android/issues",
     "weitere_quellen": [],
     "bekannte_fehler": [
@@ -2869,8 +2893,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Can't seem to card battle",
-          "en": "Can't seem to card battle"
+          "de": "Feature requests for the HTML guide functionality",
+          "en": "Feature requests for the HTML guide functionality"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2878,45 +2902,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #97 verfolgen.",
-            "en": "No fix published yet. Follow issue #97."
+            "de": "Noch keine Lösung veröffentlicht. Issue #116 verfolgen.",
+            "en": "No fix published yet. Follow issue #116."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #97",
-          "en": "GitHub issue #97"
+          "de": "GitHub-Issue #116",
+          "en": "GitHub issue #116"
         },
-        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/97"
+        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/116"
       },
       {
         "id": "A2",
         "status": "open",
         "symptom": {
-          "de": "IfaMods 2.3 multiplayer works, but IMGUI is not rendered",
-          "en": "IfaMods 2.3 multiplayer works, but IMGUI is not rendered"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #92 verfolgen.",
-            "en": "No fix published yet. Follow issue #92."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #92",
-          "en": "GitHub issue #92"
-        },
-        "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/92"
-      },
-      {
-        "id": "A3",
-        "status": "open",
-        "symptom": {
-          "de": "Performance Improvements",
-          "en": "Performance Improvements"
+          "de": "Performance Improvements (Main aspects achieved)",
+          "en": "Performance Improvements (Main aspects achieved)"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -2935,7 +2936,7 @@
         "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/91"
       },
       {
-        "id": "A4",
+        "id": "A3",
         "status": "open",
         "symptom": {
           "de": "Save States",
@@ -2958,11 +2959,10 @@
         "quelle_url": "https://github.com/bhuiyah/ff9-recomp-android/issues/76"
       }
     ],
-    "sterne": 102,
-    "zuletzt_aktiv": "2026-12-14",
+    "sterne": 103,
+    "zuletzt_aktiv": "2026-12-17",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-07",
-    "apk": true
+    "entwurf_vom": "2026-12-07"
   },
   {
     "id": "ff8-recomp-android",
@@ -3554,8 +3554,31 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Request:Japanese rom support (to use Japanese text)",
-          "en": "Request:Japanese rom support (to use Japanese text)"
+          "de": "(Put a pin on this if needed) Feature request for multiplayer UI options: weapon modifier and active Buff Power indicators (transparency level setting would be welcome)",
+          "en": "(Put a pin on this if needed) Feature request for multiplayer UI options: weapon modifier and active Buff Power indicators (transparency level setting would be welcome)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #86 verfolgen.",
+            "en": "No fix published yet. Follow issue #86."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #86",
+          "en": "GitHub issue #86"
+        },
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/86"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Request:Building with Japanese rom support (to use Japanese text)",
+          "en": "Request:Building with Japanese rom support (to use Japanese text)"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3574,7 +3597,7 @@
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/85"
       },
       {
-        "id": "A2",
+        "id": "A3",
         "status": "open",
         "symptom": {
           "de": "Camera restricted when using Sky Jump",
@@ -3597,7 +3620,7 @@
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/83"
       },
       {
-        "id": "A3",
+        "id": "A4",
         "status": "open",
         "symptom": {
           "de": "Feature request: true 60+fps (integrate Darkshade/UprisingHack 60FPS patch)",
@@ -3620,7 +3643,7 @@
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/82"
       },
       {
-        "id": "A4",
+        "id": "A5",
         "status": "open",
         "symptom": {
           "de": "RetroAchievements support",
@@ -3641,33 +3664,10 @@
           "en": "GitHub issue #65"
         },
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/65"
-      },
-      {
-        "id": "A5",
-        "status": "open",
-        "symptom": {
-          "de": "Feature suggestion - weapon modifier and homing multipliers as well as Power bans for standard fighters as multiplayer options",
-          "en": "Feature suggestion - weapon modifier and homing multipliers as well as Power bans for standard fighters as multiplayer options"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #64 verfolgen.",
-            "en": "No fix published yet. Follow issue #64."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #64",
-          "en": "GitHub issue #64"
-        },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/64"
       }
     ],
-    "sterne": 168,
-    "zuletzt_aktiv": "2026-12-15",
+    "sterne": 170,
+    "zuletzt_aktiv": "2026-12-17",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-10"
   },
@@ -4049,6 +4049,7 @@
     "open_source": "yes",
     "lizenz": "AGPL-3.0",
     "originalquelle": "https://github.com/tshop-app/tshop",
+    "apk": true,
     "entwickler_thread": "https://github.com/tshop-app/tshop/issues",
     "weitere_quellen": [],
     "bekannte_fehler": [
@@ -4168,11 +4169,10 @@
         "quelle_url": "https://github.com/tshop-app/tshop/issues/63"
       }
     ],
-    "sterne": 14,
-    "zuletzt_aktiv": "2026-12-14",
+    "sterne": 17,
+    "zuletzt_aktiv": "2026-12-17",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-14",
-    "apk": true
+    "entwurf_vom": "2026-12-14"
   },
   {
     "id": "fanmakepokemonmaps-android",
@@ -4627,6 +4627,75 @@
         "id": "A1",
         "status": "open",
         "symptom": {
+          "de": "Removal Request: Dissidia 012 HD Remastered",
+          "en": "Removal Request: Dissidia 012 HD Remastered"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4014 verfolgen.",
+            "en": "No fix published yet. Follow issue #4014."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4014",
+          "en": "GitHub issue #4014"
+        },
+        "quelle_url": "https://github.com/kalasyan/recompa/issues/4014"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Spirit Tracks stuck in update loop with both ports marked as installed",
+          "en": "Spirit Tracks stuck in update loop with both ports marked as installed"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4013 verfolgen.",
+            "en": "No fix published yet. Follow issue #4013."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4013",
+          "en": "GitHub issue #4013"
+        },
+        "quelle_url": "https://github.com/kalasyan/recompa/issues/4013"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Steam login still stalling",
+          "en": "Steam login still stalling"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4012 verfolgen.",
+            "en": "No fix published yet. Follow issue #4012."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4012",
+          "en": "GitHub issue #4012"
+        },
+        "quelle_url": "https://github.com/kalasyan/recompa/issues/4012"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
           "de": "Recompa features",
           "en": "Recompa features"
         },
@@ -4647,7 +4716,7 @@
         "quelle_url": "https://github.com/kalasyan/recompa/issues/4011"
       },
       {
-        "id": "A2",
+        "id": "A5",
         "status": "open",
         "symptom": {
           "de": "Security hardening: Catalog authentication and software supply chain protection",
@@ -4668,79 +4737,10 @@
           "en": "GitHub issue #4009"
         },
         "quelle_url": "https://github.com/kalasyan/recompa/issues/4009"
-      },
-      {
-        "id": "A3",
-        "status": "open",
-        "symptom": {
-          "de": "[port] OpenGroove - PS1's Bust A Groove port",
-          "en": "[port] OpenGroove - PS1's Bust A Groove port"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #4008 verfolgen.",
-            "en": "No fix published yet. Follow issue #4008."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #4008",
-          "en": "GitHub issue #4008"
-        },
-        "quelle_url": "https://github.com/kalasyan/recompa/issues/4008"
-      },
-      {
-        "id": "A4",
-        "status": "open",
-        "symptom": {
-          "de": "FEATURE REQUEST: gitlab support",
-          "en": "FEATURE REQUEST: gitlab support"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #4007 verfolgen.",
-            "en": "No fix published yet. Follow issue #4007."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #4007",
-          "en": "GitHub issue #4007"
-        },
-        "quelle_url": "https://github.com/kalasyan/recompa/issues/4007"
-      },
-      {
-        "id": "A5",
-        "status": "open",
-        "symptom": {
-          "de": "The apk is signed by someone other than expected. It was not installed.",
-          "en": "The apk is signed by someone other than expected. It was not installed."
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #4004 verfolgen.",
-            "en": "No fix published yet. Follow issue #4004."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #4004",
-          "en": "GitHub issue #4004"
-        },
-        "quelle_url": "https://github.com/kalasyan/recompa/issues/4004"
       }
     ],
-    "sterne": 434,
-    "zuletzt_aktiv": "2026-12-15",
+    "sterne": 440,
+    "zuletzt_aktiv": "2026-12-17",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-15"
   },
@@ -5143,5 +5143,628 @@
     "zuletzt_aktiv": "2026-12-15",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-15"
+  },
+  {
+    "id": "dw4-pc",
+    "auto": true,
+    "repo": "Dekirai/DW4_PC",
+    "spiel": "DW4 PC",
+    "mod_name": "Dekirai/DW4_PC",
+    "typ": "recomp",
+    "bild": "images/dw4-pc.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Segelboot auf dem Meer",
+      "en": "Pixel art: a sailboat on the sea"
+    },
+    "namensvarianten": [
+      "DW4_PC",
+      "DW4 PC",
+      "digimon world 4",
+      "pc",
+      "port",
+      "recompilation",
+      "seamless coop"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Digimon World 4 for PC with seamless online multiplayer",
+      "en": "Description from GitHub: Digimon World 4 for PC with seamless online multiplayer"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/Dekirai/DW4_PC",
+    "apk": true,
+    "entwickler_thread": "https://github.com/Dekirai/DW4_PC/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://dekirai.crygod.de/dw4online"
+      }
+    ],
+    "bekannte_fehler": [],
+    "sterne": 3,
+    "zuletzt_aktiv": "2026-12-17",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-17"
+  },
+  {
+    "id": "demons-souls-recomp",
+    "auto": true,
+    "repo": "timboat/demons-souls-recomp",
+    "spiel": "demons souls recomp",
+    "mod_name": "timboat/demons-souls-recomp",
+    "typ": "recomp",
+    "bild": "images/demons-souls-recomp.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "demons-souls-recomp",
+      "demons souls recomp",
+      "demons souls",
+      "pc port",
+      "ps3",
+      "ps3recomp",
+      "recompilation"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
+      "en": "Description from GitHub: Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/timboat/demons-souls-recomp",
+    "apk": true,
+    "entwickler_thread": "https://github.com/timboat/demons-souls-recomp/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Crash: <where in the game>",
+          "en": "Crash: <where in the game>"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #70 verfolgen.",
+            "en": "No fix published yet. Follow issue #70."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #70",
+          "en": "GitHub issue #70"
+        },
+        "quelle_url": "https://github.com/timboat/demons-souls-recomp/issues/70"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "movement bug & Lighting glitches in the game",
+          "en": "movement bug & Lighting glitches in the game"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #69 verfolgen.",
+            "en": "No fix published yet. Follow issue #69."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #69",
+          "en": "GitHub issue #69"
+        },
+        "quelle_url": "https://github.com/timboat/demons-souls-recomp/issues/69"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "[FEATURE]: Implement Documentation tab within the launcher",
+          "en": "[FEATURE]: Implement Documentation tab within the launcher"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #67 verfolgen.",
+            "en": "No fix published yet. Follow issue #67."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #67",
+          "en": "GitHub issue #67"
+        },
+        "quelle_url": "https://github.com/timboat/demons-souls-recomp/issues/67"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Crash: <where in the game>",
+          "en": "Crash: <where in the game>"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #65 verfolgen.",
+            "en": "No fix published yet. Follow issue #65."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #65",
+          "en": "GitHub issue #65"
+        },
+        "quelle_url": "https://github.com/timboat/demons-souls-recomp/issues/65"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Crash: <where in the game>",
+          "en": "Crash: <where in the game>"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #62 verfolgen.",
+            "en": "No fix published yet. Follow issue #62."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #62",
+          "en": "GitHub issue #62"
+        },
+        "quelle_url": "https://github.com/timboat/demons-souls-recomp/issues/62"
+      }
+    ],
+    "sterne": 312,
+    "zuletzt_aktiv": "2026-12-17",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-17"
+  },
+  {
+    "id": "dagda",
+    "auto": true,
+    "repo": "K1ngst0m/Dagda",
+    "spiel": "Dagda",
+    "mod_name": "K1ngst0m/Dagda",
+    "typ": "recomp",
+    "bild": "images/dagda.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "Dagda",
+      "3ds",
+      "dagda",
+      "pc port",
+      "recomplauncher",
+      "rust",
+      "sdl3",
+      "shin megami tensei",
+      "shin megami tensei iv apocalypse",
+      "shin megami tensei iv final",
+      "smt4a",
+      "smt4f",
+      "static recompilation",
+      "vulkan"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Dagda — Native PC port of Shin Megami Tensei IV: Apocalypse (SMT4A) / Shin Megami Tensei IV: FINAL (真・女神転生IV FINAL, SMT4F)",
+      "en": "Description from GitHub: Dagda — Native PC port of Shin Megami Tensei IV: Apocalypse (SMT4A) / Shin Megami Tensei IV: FINAL (真・女神転生IV FINAL, SMT4F)"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/K1ngst0m/Dagda",
+    "apk": false,
+    "entwickler_thread": "https://github.com/K1ngst0m/Dagda/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [],
+    "sterne": 15,
+    "zuletzt_aktiv": "2026-12-17",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-17"
+  },
+  {
+    "id": "gen2recomped",
+    "auto": true,
+    "repo": "UNDERdecoded/Gen2Recomped",
+    "spiel": "Gen2Recomped",
+    "mod_name": "UNDERdecoded/Gen2Recomped",
+    "typ": "recomp",
+    "bild": "images/gen2recomped.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "Gen2Recomped"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Generation 2 Pokemon Recomp forked from Gen1Recomp and modified",
+      "en": "Description from GitHub: Generation 2 Pokemon Recomp forked from Gen1Recomp and modified"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/UNDERdecoded/Gen2Recomped",
+    "apk": true,
+    "entwickler_thread": "https://github.com/UNDERdecoded/Gen2Recomped/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "RecompLauncher support",
+          "en": "RecompLauncher support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #414 verfolgen.",
+            "en": "No fix published yet. Follow issue #414."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #414",
+          "en": "GitHub issue #414"
+        },
+        "quelle_url": "https://github.com/UNDERdecoded/Gen2Recomped/issues/414"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Proposal: a portzone.json for one-button installs in PortZone",
+          "en": "Proposal: a portzone.json for one-button installs in PortZone"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #413 verfolgen.",
+            "en": "No fix published yet. Follow issue #413."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #413",
+          "en": "GitHub issue #413"
+        },
+        "quelle_url": "https://github.com/UNDERdecoded/Gen2Recomped/issues/413"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "RecompLauncher support",
+          "en": "RecompLauncher support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #412 verfolgen.",
+            "en": "No fix published yet. Follow issue #412."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #412",
+          "en": "GitHub issue #412"
+        },
+        "quelle_url": "https://github.com/UNDERdecoded/Gen2Recomped/issues/412"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "discord link is dead",
+          "en": "discord link is dead"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #411 verfolgen.",
+            "en": "No fix published yet. Follow issue #411."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #411",
+          "en": "GitHub issue #411"
+        },
+        "quelle_url": "https://github.com/UNDERdecoded/Gen2Recomped/issues/411"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Pokemon emerald incorrect pokemon sounds e missing music fx",
+          "en": "Pokemon emerald incorrect pokemon sounds e missing music fx"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #409 verfolgen.",
+            "en": "No fix published yet. Follow issue #409."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #409",
+          "en": "GitHub issue #409"
+        },
+        "quelle_url": "https://github.com/UNDERdecoded/Gen2Recomped/issues/409"
+      }
+    ],
+    "sterne": 493,
+    "zuletzt_aktiv": "2026-12-17",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-17"
+  },
+  {
+    "id": "b2hwii-android",
+    "auto": true,
+    "repo": "PotatoRecomp/B2HWii-Android",
+    "spiel": "B2HWii Android",
+    "mod_name": "PotatoRecomp/B2HWii-Android",
+    "typ": "recomp",
+    "bild": "images/b2hwii-android.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "B2HWii-Android",
+      "B2HWii Android",
+      "port",
+      "sengoku basara",
+      "static recompilation",
+      "vulkan",
+      "wii"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Unofficial Android port of Sengoku Basara 2 Heroes (Wii, RBSJ08): PowerPC statically recompiled to C++, no emulator on the phone. Port made by xu@shiinobu.",
+      "en": "Description from GitHub: Unofficial Android port of Sengoku Basara 2 Heroes (Wii, RBSJ08): PowerPC statically recompiled to C++, no emulator on the phone. Port made by xu@shiinobu."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/PotatoRecomp/B2HWii-Android",
+    "apk": true,
+    "entwickler_thread": "https://github.com/PotatoRecomp/B2HWii-Android/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "can't run iso file",
+          "en": "can't run iso file"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #25 verfolgen.",
+            "en": "No fix published yet. Follow issue #25."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #25",
+          "en": "GitHub issue #25"
+        },
+        "quelle_url": "https://github.com/PotatoRecomp/B2HWii-Android/issues/25"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Crash pd jam 08.27",
+          "en": "Crash pd jam 08.27"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #24 verfolgen.",
+            "en": "No fix published yet. Follow issue #24."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #24",
+          "en": "GitHub issue #24"
+        },
+        "quelle_url": "https://github.com/PotatoRecomp/B2HWii-Android/issues/24"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Crash di jam  08.28 dan FPS menurun di HP mediatke Helio P35",
+          "en": "Crash di jam  08.28 dan FPS menurun di HP mediatke Helio P35"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #23 verfolgen.",
+            "en": "No fix published yet. Follow issue #23."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #23",
+          "en": "GitHub issue #23"
+        },
+        "quelle_url": "https://github.com/PotatoRecomp/B2HWii-Android/issues/23"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Crash di jam 08.28,dan FPs yg menurun di HP mediatek P35",
+          "en": "Crash di jam 08.28,dan FPs yg menurun di HP mediatek P35"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #22 verfolgen.",
+            "en": "No fix published yet. Follow issue #22."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #22",
+          "en": "GitHub issue #22"
+        },
+        "quelle_url": "https://github.com/PotatoRecomp/B2HWii-Android/issues/22"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "tidak ada fitur penambahan cheat",
+          "en": "tidak ada fitur penambahan cheat"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #21 verfolgen.",
+            "en": "No fix published yet. Follow issue #21."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #21",
+          "en": "GitHub issue #21"
+        },
+        "quelle_url": "https://github.com/PotatoRecomp/B2HWii-Android/issues/21"
+      }
+    ],
+    "sterne": 47,
+    "zuletzt_aktiv": "2026-12-17",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-17"
   }
 ]
