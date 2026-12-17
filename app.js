@@ -53,7 +53,7 @@
       footer: "Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle. Neue Mods kommen jede Woche automatisch dazu und werden nicht von Hand geprüft. Die Bilder sind eigene Pixel-Art-Motive, keine Originalgrafiken der Spiele.",
       answerLang: "Deutsch", du: "per Du",
       sortLabel: "Sortieren", sorts: { default: "Empfohlen", new: "Neu", popular: "Beliebt", az: "A–Z" },
-      stars: n => `${n} Sterne`, active: d => `aktiv ${d}`, staleTip: "Seit über einem Jahr keine Änderung",
+      stars: n => `${n} Sterne`, active: d => `aktiv ${d}`, statStars: "Sterne", statActive: "zuletzt aktiv", autoBadge: "Auto", autoTip: "Automatisch aufgenommen, nicht geprüft", staleTip: "Seit über einem Jahr keine Änderung",
       suggest: "Projekt fehlt? Vorschlagen ↗",
       filterLabel: "Filter", typeAll: "Alle", typePlural: { "dual-screen-mod": "Dual-Screen-Mods", recomp: "Recomps", app: "Apps" },
       countFiltered: (n, m) => `${n} von ${m} Einträgen`, textHits: k => k === 1 ? " · 1 davon über Beschreibung oder Voraussetzungen" : ` · ${k} davon über Beschreibung oder Voraussetzungen`,
@@ -136,7 +136,7 @@
       footer: "The Thor-Hub doesn't host any files. Downloads always go through the original source. New mods are added automatically every week and aren't checked by hand. The images are original pixel art, not artwork from the games.",
       answerLang: "English", du: "in a casual tone",
       sortLabel: "Sort", sorts: { default: "Recommended", new: "New", popular: "Popular", az: "A–Z" },
-      stars: n => `${n} stars`, active: d => `active ${d}`, staleTip: "No changes in over a year",
+      stars: n => `${n} stars`, active: d => `active ${d}`, statStars: "Stars", statActive: "last active", autoBadge: "Auto", autoTip: "Added automatically, not checked", staleTip: "No changes in over a year",
       suggest: "Missing a project? Suggest it ↗",
       filterLabel: "Filter", typeAll: "All", typePlural: { "dual-screen-mod": "Dual-screen mods", recomp: "Recomps", app: "Apps" },
       countFiltered: (n, m) => `${n} of ${m} entries`, textHits: k => k === 1 ? " · 1 of them via description or requirements" : ` · ${k} of them via description or requirements`,
@@ -329,11 +329,26 @@
     return main.querySelector("h1");
   }
 
+  // Kachel: nur was beim Stöbern zählt. Typ und „Auto“ als Schilder auf dem Bild, Sterne und Aktivität als Kennzahlen.
   function tile(e) {
+    const labels = h("ul", { class: "chips", "aria-label": t("chipsLabel") });
+    if (e.kosten === "patreon") labels.append(h("li", { class: "chip warn" }, t("cost").patreon));
+    if (e.kosten === "free") labels.append(h("li", { class: "chip ok" }, t("cost").free));
+    if (e.open_source === "yes") labels.append(h("li", { class: "chip ok" }, t("os").yes));
+    const stale = e.zuletzt_aktiv && Date.now() - Date.parse(e.zuletzt_aktiv) > 365 * 864e5;
+    const stats = [];
+    if (typeof e.sterne === "number") stats.push(h("div", { class: "stat" }, h("b", {}, String(e.sterne)), h("span", {}, t("statStars"))));
+    if (e.zuletzt_aktiv) stats.push(h("div", { class: "stat" + (stale ? " stale" : ""), title: stale ? t("staleTip") : null },
+      h("b", {}, fmtShort(e.zuletzt_aktiv)), h("span", {}, t("statActive"))));
     return h("li", {},
       h("a", { class: "tile", href: "#" + e.id },
-        picture(e, "tile-img"),
-        h("div", { class: "tile-body" }, h("h2", {}, e.spiel), h("p", { class: "mod" }, e.mod_name), chips(e))));
+        h("div", { class: "tile-pic" }, picture(e, "tile-img"),
+          h("span", { class: "badge-type" }, t("type")[e.typ] || e.typ),
+          e.auto ? h("span", { class: "badge-auto", title: t("autoTip") }, t("autoBadge")) : null),
+        h("div", { class: "tile-body" },
+          h("h2", {}, e.spiel), h("p", { class: "mod" }, e.mod_name),
+          labels.children.length ? labels : null,
+          stats.length ? h("div", { class: "tile-stats" }, stats) : null)));
   }
 
   /* ---------- FAQ und Datenschutz ---------- */

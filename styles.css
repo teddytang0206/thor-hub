@@ -380,6 +380,22 @@ footer p { margin: 0; }
 .sortbar .suggest { margin-left: auto; font: 9px/1.4 var(--pixel); text-transform: uppercase; color: var(--blue); }
 .chip.meta { color: var(--text); }
 
+
+/* Schlanke Kachel: Typ und Auto als Schilder auf dem Bild, Sterne und Aktivität als Kennzahlen */
+.tile-pic { position: relative; }
+.badge-type, .badge-auto {
+  position: absolute; top: 14px; font: 8px/1 var(--pixel); text-transform: uppercase; padding: 6px 7px;
+  border: 2px solid var(--line); box-shadow: 2px 2px 0 var(--line); color: var(--line);
+}
+.badge-type { left: 8px; background: var(--blue); }
+.badge-auto { right: 8px; background: var(--accent); }
+.tile-body .chips { margin-top: 2px; }
+.tile-stats { display: flex; gap: 22px; margin-top: 14px; padding-top: 12px; border-top: 2px dashed var(--hi); }
+.stat { display: flex; flex-direction: column; gap: 6px; }
+.stat b { font: 600 1.35rem/1 var(--body); color: var(--accent-text); letter-spacing: .02em; }
+.stat span { font: 7px/1 var(--pixel); text-transform: uppercase; color: var(--muted); }
+.stat.stale b { color: var(--red); }
+
 @media (max-width: 480px) {
   body { font-size: 17px; }
   .brand h1 { font-size: 20px; }
@@ -425,3 +441,5 @@ footer p { margin: 0; }
 
 /* Lange Pfade und Adressen umbrechen statt über den Rand laufen */
 .steps label > span, .checklist label > span, .error p, .error li, .notice, .answer p, .answer li { overflow-wrap: anywhere; min-width: 0; }
+html[data-theme="light"] .badge-type { color: #fff; }
+html[data-theme="light"] .tile-stats { border-top-color: var(--bevel-dark); }
