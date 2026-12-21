@@ -173,7 +173,7 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": true,
-    "sterne": 132,
+    "sterne": 136,
     "zuletzt_aktiv": "2026-10-06"
   },
   {
@@ -557,7 +557,7 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": true,
-    "sterne": 211,
+    "sterne": 215,
     "zuletzt_aktiv": "2026-08-19"
   },
   {
@@ -669,8 +669,8 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": true,
-    "sterne": 265,
-    "zuletzt_aktiv": "2026-11-28"
+    "sterne": 269,
+    "zuletzt_aktiv": "2026-12-21"
   },
   {
     "id": "stardew-valley",
@@ -757,7 +757,7 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": false,
-    "sterne": 9,
+    "sterne": 10,
     "zuletzt_aktiv": "2026-10-22"
   },
   {
@@ -2842,8 +2842,8 @@
         "quelle_url": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/7"
       }
     ],
-    "sterne": 505,
-    "zuletzt_aktiv": "2026-12-17",
+    "sterne": 508,
+    "zuletzt_aktiv": "2026-12-21",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -3514,8 +3514,8 @@
       "zakuro"
     ],
     "kurz": {
-      "de": "Beschreibung aus GitHub: Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
-      "en": "Description from GitHub: Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM."
+      "de": "Beschreibung aus GitHub: Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU/JP ROM.",
+      "en": "Description from GitHub: Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU/JP ROM."
     },
     "du_brauchst": [
       {
@@ -3523,8 +3523,8 @@
         "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
       },
       {
-        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
-        "en": "Install steps from the original source's README (no APK found in releases)"
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
       },
       {
         "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
@@ -3538,7 +3538,7 @@
       "en": "not stated"
     },
     "originalquelle": "https://github.com/Angle-Brackets/UprisingRecompiled",
-    "apk": false,
+    "apk": true,
     "entwickler_thread": "https://github.com/Angle-Brackets/UprisingRecompiled/issues",
     "weitere_quellen": [
       {
@@ -3554,8 +3554,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "(Put a pin on this if needed) Feature request for multiplayer UI options: weapon modifier and active Buff Power indicators (transparency level setting would be welcome)",
-          "en": "(Put a pin on this if needed) Feature request for multiplayer UI options: weapon modifier and active Buff Power indicators (transparency level setting would be welcome)"
+          "de": "Barrel Roll not consistently working on Chapter 25",
+          "en": "Barrel Roll not consistently working on Chapter 25"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3563,22 +3563,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #86 verfolgen.",
-            "en": "No fix published yet. Follow issue #86."
+            "de": "Noch keine Lösung veröffentlicht. Issue #99 verfolgen.",
+            "en": "No fix published yet. Follow issue #99."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #86",
-          "en": "GitHub issue #86"
+          "de": "GitHub-Issue #99",
+          "en": "GitHub issue #99"
         },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/86"
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/99"
       },
       {
         "id": "A2",
         "status": "open",
         "symptom": {
-          "de": "Request:Building with Japanese rom support (to use Japanese text)",
-          "en": "Request:Building with Japanese rom support (to use Japanese text)"
+          "de": "Magnus fighting against the camera on keyboard and mouse controls during his chapter.",
+          "en": "Magnus fighting against the camera on keyboard and mouse controls during his chapter."
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3586,22 +3586,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #85 verfolgen.",
-            "en": "No fix published yet. Follow issue #85."
+            "de": "Noch keine Lösung veröffentlicht. Issue #97 verfolgen.",
+            "en": "No fix published yet. Follow issue #97."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #85",
-          "en": "GitHub issue #85"
+          "de": "GitHub-Issue #97",
+          "en": "GitHub issue #97"
         },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/85"
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/97"
       },
       {
         "id": "A3",
         "status": "open",
         "symptom": {
-          "de": "Camera restricted when using Sky Jump",
-          "en": "Camera restricted when using Sky Jump"
+          "de": "previous achievement",
+          "en": "previous achievement"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3609,22 +3609,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #83 verfolgen.",
-            "en": "No fix published yet. Follow issue #83."
+            "de": "Noch keine Lösung veröffentlicht. Issue #96 verfolgen.",
+            "en": "No fix published yet. Follow issue #96."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #83",
-          "en": "GitHub issue #83"
+          "de": "GitHub-Issue #96",
+          "en": "GitHub issue #96"
         },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/83"
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/96"
       },
       {
         "id": "A4",
         "status": "open",
         "symptom": {
-          "de": "Feature request: true 60+fps (integrate Darkshade/UprisingHack 60FPS patch)",
-          "en": "Feature request: true 60+fps (integrate Darkshade/UprisingHack 60FPS patch)"
+          "de": "(Glitch applying to base game but worth mentioning) Mega Laser Cancel; broken due to not decrementing the Mega Laser charge",
+          "en": "(Glitch applying to base game but worth mentioning) Mega Laser Cancel; broken due to not decrementing the Mega Laser charge"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3632,22 +3632,22 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #82 verfolgen.",
-            "en": "No fix published yet. Follow issue #82."
+            "de": "Noch keine Lösung veröffentlicht. Issue #94 verfolgen.",
+            "en": "No fix published yet. Follow issue #94."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #82",
-          "en": "GitHub issue #82"
+          "de": "GitHub-Issue #94",
+          "en": "GitHub issue #94"
         },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/82"
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/94"
       },
       {
         "id": "A5",
         "status": "open",
         "symptom": {
-          "de": "RetroAchievements support",
-          "en": "RetroAchievements support"
+          "de": "Feature request: built-in weapon editor",
+          "en": "Feature request: built-in weapon editor"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -3655,19 +3655,19 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #65 verfolgen.",
-            "en": "No fix published yet. Follow issue #65."
+            "de": "Noch keine Lösung veröffentlicht. Issue #93 verfolgen.",
+            "en": "No fix published yet. Follow issue #93."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #65",
-          "en": "GitHub issue #65"
+          "de": "GitHub-Issue #93",
+          "en": "GitHub issue #93"
         },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/65"
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/93"
       }
     ],
-    "sterne": 170,
-    "zuletzt_aktiv": "2026-12-17",
+    "sterne": 184,
+    "zuletzt_aktiv": "2026-12-21",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-10"
   },
@@ -4244,7 +4244,7 @@
       }
     ],
     "sterne": 22,
-    "zuletzt_aktiv": "2026-12-15",
+    "zuletzt_aktiv": "2026-12-21",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-14"
   },
@@ -4790,8 +4790,8 @@
         "id": "A1",
         "status": "open",
         "symptom": {
-          "de": "Android: A button unavailable during certain minigames with Flexible Touch enabled",
-          "en": "Android: A button unavailable during certain minigames with Flexible Touch enabled"
+          "de": "Implementing reverb instead of the echo in dungeons and caves",
+          "en": "Implementing reverb instead of the echo in dungeons and caves"
         },
         "ursache": {
           "de": "Unbekannt (offenes Issue).",
@@ -4799,18 +4799,64 @@
         },
         "loesung": [
           {
-            "de": "Noch keine Lösung veröffentlicht. Issue #1075 verfolgen.",
-            "en": "No fix published yet. Follow issue #1075."
+            "de": "Noch keine Lösung veröffentlicht. Issue #1125 verfolgen.",
+            "en": "No fix published yet. Follow issue #1125."
           }
         ],
         "quelle": {
-          "de": "GitHub-Issue #1075",
-          "en": "GitHub issue #1075"
+          "de": "GitHub-Issue #1125",
+          "en": "GitHub issue #1125"
         },
-        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1075"
+        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1125"
       },
       {
         "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "S23 Ultra - Performance Issues",
+          "en": "S23 Ultra - Performance Issues"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1112 verfolgen.",
+            "en": "No fix published yet. Follow issue #1112."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1112",
+          "en": "GitHub issue #1112"
+        },
+        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1112"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Renaming of save states",
+          "en": "Renaming of save states"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1097 verfolgen.",
+            "en": "No fix published yet. Follow issue #1097."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1097",
+          "en": "GitHub issue #1097"
+        },
+        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1097"
+      },
+      {
+        "id": "A4",
         "status": "open",
         "symptom": {
           "de": "Support for Samsung Xclipse GPU Eclipse Drivers",
@@ -4833,30 +4879,7 @@
         "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1073"
       },
       {
-        "id": "A3",
-        "status": "open",
-        "symptom": {
-          "de": "True 60 (decomp): side hop on flat ground lands at once, no hop",
-          "en": "True 60 (decomp): side hop on flat ground lands at once, no hop"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #1072 verfolgen.",
-            "en": "No fix published yet. Follow issue #1072."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #1072",
-          "en": "GitHub issue #1072"
-        },
-        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1072"
-      },
-      {
-        "id": "A4",
+        "id": "A5",
         "status": "open",
         "symptom": {
           "de": "GameCube Visuals Tweaks",
@@ -4877,33 +4900,10 @@
           "en": "GitHub issue #1057"
         },
         "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1057"
-      },
-      {
-        "id": "A5",
-        "status": "open",
-        "symptom": {
-          "de": "Disabling Antialiasing doesn't actually disable AA everywhere.",
-          "en": "Disabling Antialiasing doesn't actually disable AA everywhere."
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #1056 verfolgen.",
-            "en": "No fix published yet. Follow issue #1056."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #1056",
-          "en": "GitHub issue #1056"
-        },
-        "quelle_url": "https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp/issues/1056"
       }
     ],
-    "sterne": 2013,
-    "zuletzt_aktiv": "2026-12-15",
+    "sterne": 2051,
+    "zuletzt_aktiv": "2026-12-21",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-15"
   },
@@ -5139,8 +5139,8 @@
         "quelle_url": "https://github.com/luhaouyu/BloodyRoarExtreme-Port/issues/1"
       }
     ],
-    "sterne": 5,
-    "zuletzt_aktiv": "2026-12-15",
+    "sterne": 6,
+    "zuletzt_aktiv": "2026-12-21",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-15"
   },
@@ -5766,5 +5766,590 @@
     "zuletzt_aktiv": "2026-12-17",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-17"
+  },
+  {
+    "id": "bettersuspend",
+    "auto": true,
+    "repo": "acrylicus/BetterSuspend",
+    "spiel": "Better Suspend",
+    "mod_name": "acrylicus/BetterSuspend",
+    "typ": "dual-screen-mod",
+    "bild": "images/bettersuspend.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Handheld mit zwei Bildschirmen",
+      "en": "Pixel art: a handheld with two screens"
+    },
+    "namensvarianten": [
+      "BetterSuspend",
+      "Better Suspend"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Lets the AYN Thor sleep in deep Doze with the lid closed without killing your suspended game",
+      "en": "Description from GitHub: Lets the AYN Thor sleep in deep Doze with the lid closed without killing your suspended game"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/acrylicus/BetterSuspend",
+    "apk": true,
+    "entwickler_thread": "https://github.com/acrylicus/BetterSuspend/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "New Thor V1.0.0.492 OTA",
+          "en": "New Thor V1.0.0.492 OTA"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1 verfolgen.",
+            "en": "No fix published yet. Follow issue #1."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1",
+          "en": "GitHub issue #1"
+        },
+        "quelle_url": "https://github.com/acrylicus/BetterSuspend/issues/1"
+      }
+    ],
+    "sterne": 18,
+    "zuletzt_aktiv": "2026-12-21",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-21"
+  },
+  {
+    "id": "awesome-switch-recomp",
+    "auto": true,
+    "repo": "AIshihzong/awesome-switch-recomp",
+    "spiel": "awesome switch recomp",
+    "mod_name": "AIshihzong/awesome-switch-recomp",
+    "typ": "recomp",
+    "bild": "images/awesome-switch-recomp.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "awesome-switch-recomp",
+      "awesome switch recomp",
+      "apple silicon",
+      "arm64",
+      "awesome",
+      "awesome list",
+      "decompilation",
+      "game port",
+      "ios",
+      "macos",
+      "native port",
+      "nintendo switch",
+      "pc port",
+      "recomp",
+      "recompilation",
+      "recompiled games",
+      "reverse engineering",
+      "static recompilation",
+      "steam deck",
+      "switch 2",
+      "switch recomp"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Awesome Switch Recomp: list of Nintendo Switch and Switch 2 static recompilation (recomp) projects and native ports. Play your own Switch games on iPhone, iPad, Mac, PC, Android and Steam Deck. Bring-your-own-copy only: no ROMs, no keys. Bilingual EN/中文.",
+      "en": "Description from GitHub: Awesome Switch Recomp: list of Nintendo Switch and Switch 2 static recompilation (recomp) projects and native ports. Play your own Switch games on iPhone, iPad, Mac, PC, Android and Steam Deck. Bring-your-own-copy only: no ROMs, no keys. Bilingual EN/中文."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "CC0-1.0",
+    "originalquelle": "https://github.com/AIshihzong/awesome-switch-recomp",
+    "apk": false,
+    "entwickler_thread": "https://github.com/AIshihzong/awesome-switch-recomp/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "[Project] [Project Idea] Standalone Recompilation for Bluey's Happy Snaps (UE5)",
+          "en": "[Project] [Project Idea] Standalone Recompilation for Bluey's Happy Snaps (UE5)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1 verfolgen.",
+            "en": "No fix published yet. Follow issue #1."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1",
+          "en": "GitHub issue #1"
+        },
+        "quelle_url": "https://github.com/AIshihzong/awesome-switch-recomp/issues/1"
+      }
+    ],
+    "sterne": 45,
+    "zuletzt_aktiv": "2026-12-21",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-21"
+  },
+  {
+    "id": "gba-duo-companions",
+    "auto": true,
+    "repo": "khumam/gba-duo-companions",
+    "spiel": "gba duo companions",
+    "mod_name": "khumam/gba-duo-companions",
+    "typ": "app",
+    "bild": "images/gba-duo-companions.svg",
+    "bild_alt": {
+      "de": "Pixelbild: App-Symbole auf zwei Bildschirmen",
+      "en": "Pixel art: app icons on two screens"
+    },
+    "namensvarianten": [
+      "gba-duo-companions",
+      "gba duo companions",
+      "companion",
+      "companion app",
+      "emulator",
+      "emulator frontend",
+      "gameboy",
+      "gameboy advance",
+      "gameboy color",
+      "gba",
+      "gba emulator",
+      "gbc",
+      "gbc emulator"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Companions for GBA Duo",
+      "en": "Description from GitHub: Companions for GBA Duo"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/khumam/gba-duo-companions",
+    "apk": false,
+    "entwickler_thread": "https://github.com/khumam/gba-duo-companions/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://gbaduo.com"
+      }
+    ],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Russian localization of Aria of Sorrow Companion for Shedevr — permission and submission",
+          "en": "Russian localization of Aria of Sorrow Companion for Shedevr — permission and submission"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #14 verfolgen.",
+            "en": "No fix published yet. Follow issue #14."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #14",
+          "en": "GitHub issue #14"
+        },
+        "quelle_url": "https://github.com/khumam/gba-duo-companions/issues/14"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Cannot press Y to use packs on roms menu",
+          "en": "Cannot press Y to use packs on roms menu"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4 verfolgen.",
+            "en": "No fix published yet. Follow issue #4."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4",
+          "en": "GitHub issue #4"
+        },
+        "quelle_url": "https://github.com/khumam/gba-duo-companions/issues/4"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Companion pack submission: Harry Potter and the Prisoner of Azkaban",
+          "en": "Companion pack submission: Harry Potter and the Prisoner of Azkaban"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #3 verfolgen.",
+            "en": "No fix published yet. Follow issue #3."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #3",
+          "en": "GitHub issue #3"
+        },
+        "quelle_url": "https://github.com/khumam/gba-duo-companions/issues/3"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Request companion packs for the GBA Castlevanias (Circle of the moon, Harmony of Dissonance, Aria of sorrow)",
+          "en": "Request companion packs for the GBA Castlevanias (Circle of the moon, Harmony of Dissonance, Aria of sorrow)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #2 verfolgen.",
+            "en": "No fix published yet. Follow issue #2."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #2",
+          "en": "GitHub issue #2"
+        },
+        "quelle_url": "https://github.com/khumam/gba-duo-companions/issues/2"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Metroid Fusion companion: EU ROM (AMTP) support – tested, working",
+          "en": "Metroid Fusion companion: EU ROM (AMTP) support – tested, working"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1 verfolgen.",
+            "en": "No fix published yet. Follow issue #1."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1",
+          "en": "GitHub issue #1"
+        },
+        "quelle_url": "https://github.com/khumam/gba-duo-companions/issues/1"
+      }
+    ],
+    "sterne": 23,
+    "zuletzt_aktiv": "2026-12-21",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-21"
+  },
+  {
+    "id": "dsh-sr-ledger",
+    "auto": true,
+    "repo": "PerryLink/dsh-sr-ledger",
+    "spiel": "dsh sr ledger",
+    "mod_name": "PerryLink/dsh-sr-ledger",
+    "typ": "dual-screen-mod",
+    "bild": "images/dsh-sr-ledger.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Handheld mit zwei Bildschirmen",
+      "en": "Pixel art: a handheld with two screens"
+    },
+    "namensvarianten": [
+      "dsh-sr-ledger",
+      "dsh sr ledger",
+      "deepseek harness",
+      "dsh",
+      "dsh plugin",
+      "prisma",
+      "research",
+      "risk of bias",
+      "systematic review"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Systematic-review ledger for DeepSeek Harness: PRISMA 2020 protocol revisions, imported records, dual screening with explicit conflict adjudication, RoB 2 / ROBINS-I / GRADE assessments, derived PRISMA counts with integrity issues, and an export bundle (prisma.json/md, evidence-table.md, ledger.json) backed by a hash-chained append-only journal.",
+      "en": "Description from GitHub: Systematic-review ledger for DeepSeek Harness: PRISMA 2020 protocol revisions, imported records, dual screening with explicit conflict adjudication, RoB 2 / ROBINS-I / GRADE assessments, derived PRISMA counts with integrity issues, and an export bundle (prisma.json/md, evidence-table.md, ledger.json) backed by a hash-chained append-only journal."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "Installationsweg laut README der Originalquelle (kein APK im Release gefunden)",
+        "en": "Install steps from the original source's README (no APK found in releases)"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "Apache-2.0",
+    "originalquelle": "https://github.com/PerryLink/dsh-sr-ledger",
+    "apk": false,
+    "entwickler_thread": "https://github.com/PerryLink/dsh-sr-ledger/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://www.npmjs.com/package/dsh-sr-ledger"
+      }
+    ],
+    "bekannte_fehler": [],
+    "sterne": 3,
+    "zuletzt_aktiv": "2026-12-21",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-21"
+  },
+  {
+    "id": "callofrecomp",
+    "auto": true,
+    "repo": "Dr3amyBerry/callofrecomp",
+    "spiel": "callofrecomp",
+    "mod_name": "Dr3amyBerry/callofrecomp",
+    "typ": "recomp",
+    "bild": "images/callofrecomp.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "callofrecomp",
+      "c language",
+      "call of duty",
+      "game porting",
+      "game preservation",
+      "retro gaming",
+      "reverse engineering",
+      "static recompilation"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Experimental static recompilation of classic Call of Duty 1.5 for Android. Bring your own original PC game files.",
+      "en": "Description from GitHub: Experimental static recompilation of classic Call of Duty 1.5 for Android. Bring your own original PC game files."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/Dr3amyBerry/callofrecomp",
+    "apk": true,
+    "entwickler_thread": "https://github.com/Dr3amyBerry/callofrecomp/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://callofrecomp-packager.mauvezebra128.chatgpt.site"
+      }
+    ],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Please, add fps counter and improve performance",
+          "en": "Please, add fps counter and improve performance"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #7 verfolgen.",
+            "en": "No fix published yet. Follow issue #7."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #7",
+          "en": "GitHub issue #7"
+        },
+        "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/7"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "United Offensive when?",
+          "en": "United Offensive when?"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #6 verfolgen.",
+            "en": "No fix published yet. Follow issue #6."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #6",
+          "en": "GitHub issue #6"
+        },
+        "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/6"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "que edición de cod 1.5 soporta?",
+          "en": "que edición de cod 1.5 soporta?"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #5 verfolgen.",
+            "en": "No fix published yet. Follow issue #5."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #5",
+          "en": "GitHub issue #5"
+        },
+        "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/5"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Physical Controller Support",
+          "en": "Physical Controller Support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #3 verfolgen.",
+            "en": "No fix published yet. Follow issue #3."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #3",
+          "en": "GitHub issue #3"
+        },
+        "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/3"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "Poor performance and the addition of English language support.",
+          "en": "Poor performance and the addition of English language support."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #2 verfolgen.",
+            "en": "No fix published yet. Follow issue #2."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #2",
+          "en": "GitHub issue #2"
+        },
+        "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/2"
+      }
+    ],
+    "sterne": 31,
+    "zuletzt_aktiv": "2026-12-21",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-21"
   }
 ]
