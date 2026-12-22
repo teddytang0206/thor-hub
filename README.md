@@ -14,7 +14,8 @@ Der Hub stellt keine Mod-Dateien bereit. Alle Downloads laufen über die Origina
 
 | Datei | Inhalt |
 |---|---|
-| `index.html`, `styles.css` | Seite und Gestaltung |
+| `index.html` | Startseite (Landingpage, DE/EN) |
+| `hub.html`, `styles.css` | Hub mit Suche und Steckbriefen, Gestaltung |
 | `app.js` | Übersicht, Steckbrief-Ansicht, Abhak-Liste, Helfer (mit Plan B) |
 | `search.js` | Suche ohne KI, verträgt Tippfehler |
 | `data/steckbriefe.json` | Die fünf Steckbriefe, von Hand gepflegt |
@@ -47,7 +48,7 @@ python3 -m http.server 8000
 # dann http://localhost:8000 öffnen
 ```
 
-Die Seite lädt die Steckbriefe per `fetch`, deshalb funktioniert ein Doppelklick auf `index.html` nicht.
+Die Seite lädt die Steckbriefe per `fetch`, deshalb funktioniert ein Doppelklick auf `hub.html` nicht.
 
 ## Tests
 

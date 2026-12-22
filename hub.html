@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Steckbriefe zu Dual-Screen-Mods, Recomps und Apps für den AYN Thor: was du brauchst, was es kostet, bekannte Fehler.">
+<title>Thor-Hub</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#141228">
+<script>
+  // Design vor dem ersten Zeichnen setzen, damit die Seite nicht kurz im falschen Modus aufblitzt
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem("thorhub-theme"); } catch (e) {}
+    if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="stylesheet" href="styles.css?v=202612221206">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
+<div class="wrap">
+  <nav class="topnav" aria-label="Navigation">
+    <a href="#faq" class="faqbtn"><span aria-hidden="true">?</span> <span data-i18n="faqTitle">FAQ</span></a>
+    <div class="navright">
+      <button type="button" class="themebtn" data-theme-toggle aria-pressed="false">☀ Hell</button>
+      <div class="lang" role="group" aria-label="Sprache">
+        <button type="button" data-lang="de" aria-pressed="true">DE</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <p class="loading">Thor-Hub …</p>
+  </main>
+  <footer>
+    <p data-i18n="footer">Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle.</p>
+    <p class="footlinks"><a href="./" data-i18n="aboutLink">Was ist der Thor-Hub?</a> · <a href="#faq" data-i18n="faqTitle">FAQ</a> · <a href="#datenschutz" data-i18n="privacyTitle">Datenschutz</a></p>
+  </footer>
+</div>
+<script src="search.js?v=202612221206"></script>
+<script src="app.js?v=202612221206"></script>
+</body>
+</html>

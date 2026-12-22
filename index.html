@@ -3,42 +3,202 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Steckbriefe zu Dual-Screen-Mods, Recomps und Apps für den AYN Thor: was du brauchst, was es kostet, bekannte Fehler.">
-<title>Thor-Hub</title>
+<meta name="description" content="Thor-Hub: alle Dual-Screen-Mods und Recomps für den AYN Thor an einem Ort. Was du brauchst, was es kostet, bekannte Fehler und ein Installationshelfer.">
+<title>Thor-Hub: Alle Dual-Screen-Mods und Recomps. Ein Ort.</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="theme-color" content="#141228">
 <script>
-  // Design vor dem ersten Zeichnen setzen, damit die Seite nicht kurz im falschen Modus aufblitzt
+  // Alte Links auf Steckbriefe (…/thor-hub/#minish-cap, #faq, #datenschutz) führen weiter in den Hub
+  if (location.hash.length > 1) location.replace("hub.html" + location.hash);
+  // Sprache wie im Hub: gespeicherte Wahl, sonst Browsersprache
   (function () {
-    var t = null;
-    try { t = localStorage.getItem("thorhub-theme"); } catch (e) {}
-    if (t !== "light" && t !== "dark") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-    document.documentElement.dataset.theme = t;
+    var l = null;
+    try { l = localStorage.getItem("thorhub-lang"); } catch (e) {}
+    if (l !== "de" && l !== "en") l = /^de\b/i.test(navigator.language || "") ? "de" : "en";
+    document.documentElement.lang = l;
   })();
 </script>
-<link rel="stylesheet" href="styles.css?v=202612221206">
+<style>
+@font-face { font-family: "Press Start 2P"; src: url("fonts/press-start-2p-400.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Pixelify Sans"; src: url("fonts/pixelify-sans-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Pixelify Sans"; src: url("fonts/pixelify-sans-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+:root { --bg:#141228; --bg2:#1c1a38; --card:#26244a; --line:#0b0a18; --hi:#4a4688; --text:#f4f1e6; --muted:#b9b4d6; --yellow:#ffd447; --red:#ff5a5f; --green:#5ee08a; --blue:#59b8ff; --px:"Press Start 2P", ui-monospace, monospace; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 19px/1.55 "Pixelify Sans", system-ui, sans-serif; font-variant-ligatures: none; font-feature-settings: "liga" 0; }
+html[lang="de"] [lang="en"], html[lang="en"] [lang="de"] { display: none !important; }
+a { color: var(--yellow); } a:hover { color: #fff0a8; }
+.px { font-family: var(--px); }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+.btn { display: inline-block; font: 13px/1.4 var(--px); color: var(--bg); background: var(--yellow); padding: 18px 22px; text-decoration: none; border: 4px solid var(--line); box-shadow: 6px 6px 0 var(--line); }
+.btn:hover { color: var(--bg); background: #fff0a8; }
+.btn:focus-visible, .langbtn:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.btn.small { font-size: 11px; padding: 14px 16px; box-shadow: 4px 4px 0 var(--line); }
+header { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 22px 24px; max-width: 1160px; margin: 0 auto; }
+.brand { display: flex; gap: 12px; align-items: center; text-decoration: none; }
+.brand span { font: 14px var(--px); color: var(--yellow); }
+.navr { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.langbtn { font: 11px var(--px); color: var(--muted); background: var(--card); border: 3px solid var(--line); padding: 12px 10px; min-height: 44px; cursor: pointer; }
+.langbtn[aria-pressed="true"] { color: var(--bg); background: var(--blue); }
+.hero { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding-top: 40px; padding-bottom: 72px; }
+.hero > div { flex: 1 1 440px; min-width: 0; }
+.eyebrow { margin: 0 0 18px; font: 12px/1.8 var(--px); color: var(--blue); }
+h1 { margin: 0 0 24px; font: 34px/1.45 var(--px); color: var(--yellow); text-shadow: 3px 3px 0 var(--red), 6px 6px 0 var(--line); }
+h2 { margin: 0 0 16px; font: 20px/1.5 var(--px); color: var(--yellow); }
+h2::before { content: "■ "; color: var(--red); }
+.lead { font-size: 21px; margin: 0 0 14px; max-width: 34em; }
+.muted { color: var(--muted); }
+.card { background: var(--card); border: 4px solid var(--line); box-shadow: 8px 8px 0 var(--line); }
+.mock { max-width: 460px; }
+.mock img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; image-rendering: pixelated; }
+.mock .in { padding: 20px 22px 24px; }
+.chip { display: inline-block; font: 11px var(--px); padding: 5px 7px; border: 2px solid currentColor; margin: 0 6px 8px 0; }
+.chip.fill { background: var(--blue); color: var(--bg); border-color: var(--blue); }
+.box { display: inline-block; width: 12px; height: 12px; border: 3px solid var(--muted); margin-right: 10px; vertical-align: -1px; }
+.band { background: var(--bg2); border-top: 4px solid var(--line); border-bottom: 4px solid var(--line); }
+.sec { padding-top: 72px; padding-bottom: 72px; }
+.grid5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 20px; margin: 32px 0; }
+.grid5 > div { background: var(--card); border: 4px solid var(--line); padding: 22px; }
+.grid5 b { display: block; font: 12px/1.6 var(--px); color: var(--blue); margin-bottom: 12px; font-weight: 400; }
+.split { display: flex; flex-wrap: wrap; gap: 48px; align-items: center; }
+.split > div { flex: 1 1 420px; min-width: 0; }
+.q { background: #0f0e20; border: 4px solid var(--line); padding: 14px 16px; margin: 0 0 16px; }
+.a { background: #0d1a3a; border: 4px solid var(--green); padding: 16px 18px; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+.two h2 { font-size: 16px; line-height: 1.6; }
+.end { text-align: center; padding-top: 88px; padding-bottom: 88px; }
+.end .pics { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
+.end .pics img { width: 200px; max-width: 28vw; aspect-ratio: 16/9; object-fit: cover; border: 4px solid var(--line); image-rendering: pixelated; }
+footer { border-top: 4px dashed var(--hi); }
+footer p { margin: 0 auto; max-width: 1160px; padding: 24px; font-size: 15px; color: var(--muted); }
+@media (max-width: 600px) { h1 { font-size: 24px; } h2 { font-size: 16px; } body { font-size: 18px; } .lead { font-size: 19px; } }
+</style>
 </head>
 <body>
-<a class="skip" href="#main" data-i18n="skip">Zum Inhalt springen</a>
-<div class="wrap">
-  <nav class="topnav" aria-label="Navigation">
-    <a href="#faq" class="faqbtn"><span aria-hidden="true">?</span> <span data-i18n="faqTitle">FAQ</span></a>
-    <div class="navright">
-      <button type="button" class="themebtn" data-theme-toggle aria-pressed="false">☀ Hell</button>
-      <div class="lang" role="group" aria-label="Sprache">
-        <button type="button" data-lang="de" aria-pressed="true">DE</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
-      </div>
+<header>
+  <a class="brand" href="hub.html"><img src="logo.svg" alt="" width="36" height="36"><span>Thor-Hub</span></a>
+  <div class="navr">
+    <button type="button" class="langbtn" data-lang="de" aria-pressed="false">DE</button>
+    <button type="button" class="langbtn" data-lang="en" aria-pressed="false">EN</button>
+    <a class="btn small" href="hub.html"><span lang="de">Zum Hub</span><span lang="en">Open the hub</span></a>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div>
+    <p class="eyebrow" lang="de">Dein Thor hat zwei Bildschirme. Warum bleibt der untere schwarz?</p>
+    <p class="eyebrow" lang="en">Your Thor has two screens. Why does the bottom one stay black?</p>
+    <h1 lang="de">Thor-Hub: Alle Dual-Screen-Mods und Recomps. Ein Ort.</h1>
+    <h1 lang="en">Thor-Hub: Every Dual-Screen Mod and Recomp. One Place.</h1>
+    <p class="lead" lang="de">Du hast es auf TikTok gesehen: Zelda mit Karte und Inventar unten, wie früher auf dem DS. Dann fängt die Suche an, und man findet alles nur verstreut.</p>
+    <p class="lead" lang="en">You saw it on TikTok: Zelda with the map and inventory on the bottom screen, just like on the DS. Then the search begins, and everything you find is scattered.</p>
+    <p class="lead muted" lang="de">Welche ROM-Version? Kostet das was? Kann ich dieser APK trauen?</p>
+    <p class="lead muted" lang="en">Which ROM version? Does it cost anything? Can I trust this APK?</p>
+    <p style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin:30px 0 0">
+      <a class="btn" href="hub.html"><span lang="de">Spiel suchen</span><span lang="en">Find a game</span></a>
+      <span class="muted" style="font-size:17px"><span lang="de">Kostenlos · ohne Anmeldung · DE/EN</span><span lang="en">Free · no account · EN/DE</span></span>
+    </p>
+  </div>
+  <div class="card mock" aria-hidden="true">
+    <img src="images/minish-cap.svg" alt="">
+    <div class="in">
+      <span class="chip fill">Dual-Screen-Mod</span><span class="chip" style="color:var(--green)">Open Source</span><span class="chip" style="color:var(--muted)">GPL-3.0</span>
+      <p class="px" style="margin:6px 0 14px;font-size:13px;line-height:1.6">The Minish Cap</p>
+      <p class="px" style="margin:0 0 8px;font-size:11px;color:var(--yellow)"><span lang="de">Du brauchst</span><span lang="en">You need</span></p>
+      <p style="margin:0 0 4px"><span class="box"></span><span lang="de">AYN Thor oder anderes Dual-Screen-Gerät</span><span lang="en">AYN Thor or another dual-screen device</span></p>
+      <p style="margin:0 0 4px"><span class="box"></span><span lang="de">Eigene ROM (baserom.gba)</span><span lang="en">Your own ROM (baserom.gba)</span></p>
+      <p style="margin:0 0 14px"><span class="box"></span><span lang="de">APK aus den GitHub-Releases</span><span lang="en">APK from the GitHub releases</span></p>
+      <p class="muted" style="margin:0;font-size:16px;border-top:2px dashed var(--hi);padding-top:12px"><span lang="de">Bekannte Fehler: 7 · mit Quelle</span><span lang="en">Known issues: 7 · with sources</span></p>
     </div>
-  </nav>
-  <main id="main" tabindex="-1">
-    <p class="loading">Thor-Hub …</p>
-  </main>
-  <footer>
-    <p data-i18n="footer">Der Thor-Hub stellt keine Dateien bereit. Downloads laufen immer über die Originalquelle.</p>
-    <p class="footlinks"><a href="#faq" data-i18n="faqTitle">FAQ</a> · <a href="#datenschutz" data-i18n="privacyTitle">Datenschutz</a></p>
-  </footer>
-</div>
-<script src="search.js?v=202612221206"></script>
-<script src="app.js?v=202612221206"></script>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap sec">
+    <h2 lang="de">Der Thor-Hub sammelt die Antworten an einem Ort.</h2>
+    <h2 lang="en">The Thor-Hub puts the answers in one place.</h2>
+    <p class="lead muted" lang="de">Für fast 50 Dual-Screen-Mods, Recomps und Apps steht auf einer Seite:</p>
+    <p class="lead muted" lang="en">For almost 50 dual-screen mods, recomps and apps, one page tells you:</p>
+    <div class="grid5">
+      <div><b lang="de">Was du brauchst</b><b lang="en">What you need</b><span lang="de">Gerät, Spielversion, App</span><span lang="en">Device, game version, app</span></div>
+      <div><b lang="de">Was es kostet</b><b lang="en">What it costs</b><span lang="de">Kostenlos oder Patreon</span><span lang="en">Free or Patreon</span></div>
+      <div><b lang="de">Offener Code</b><b lang="en">Open code</b><span lang="de">Ob der Code offen liegt, mit Lizenz</span><span lang="en">Whether the code is open, with its license</span></div>
+      <div><b lang="de">Bekannte Fehler</b><b lang="en">Known issues</b><span lang="de">Jeweils mit Quelle</span><span lang="en">Each with its source</span></div>
+      <div><b lang="de">Wie aktiv</b><b lang="en">How active</b><span lang="de">Sterne auf GitHub und letzte Änderung</span><span lang="en">GitHub stars and last change</span></div>
+    </div>
+    <p style="margin:0;font-size:20px;max-width:46em" lang="de">Die fünf wichtigsten Mods haben eine Anleitung zum Abhaken. Die Suche findet auch „Minsh Cap“ oder „Cinderbox“. Der Filter trennt Mods, Recomps und Apps.</p>
+    <p style="margin:0;font-size:20px;max-width:46em" lang="en">The five main mods come with a step-by-step guide to tick off. The search finds "Minsh Cap" or "Cinderbox" too. A filter separates mods, recomps and apps.</p>
+  </div>
+</section>
+
+<section class="wrap sec split">
+  <div>
+    <p class="px" style="margin:0 0 14px;font-size:12px;color:var(--green)"><span lang="de">Neu: Installationshelfer</span><span lang="en">New: install helper</span></p>
+    <h2 lang="de">Wenn es hakt</h2>
+    <h2 lang="en">When it gets stuck</h2>
+    <p class="lead" lang="de">Der Mod startet nicht oder die Texte fehlen? Beschreib dein Problem direkt im Steckbrief.</p>
+    <p class="lead" lang="en">The mod won't start or text is missing? Describe your problem right on the mod's page.</p>
+    <p class="lead muted" lang="de">Der Installationshelfer sucht die Antwort in den bekannten Fehlern und zeigt dir die Schritte. Steht sie dort nicht, sagt er dir das ehrlich, statt zu raten.</p>
+    <p class="lead muted" lang="en">The install helper looks for the answer in the known issues and shows you the steps. If it isn't there, it tells you honestly instead of guessing.</p>
+  </div>
+  <div class="card" style="padding:22px;max-width:520px" aria-hidden="true">
+    <p class="px" style="margin:0 0 12px;font-size:12px;color:var(--yellow)"><span lang="de">Installationshelfer</span><span lang="en">Install helper</span></p>
+    <div class="q"><span lang="de">Die Texte fehlen, ich nutze eine deutsche ROM.</span><span lang="en">Text is missing, I'm using a German ROM.</span></div>
+    <div class="a">
+      <p class="px" style="margin:0 0 10px;font-size:11px;color:var(--green)"><span lang="de">Lösung</span><span lang="en">Fix</span></p>
+      <p style="margin:0 0 10px" lang="de">Bei einer EU- oder JP-ROM fehlen oft die Texte, weil die Standard-APK für die USA-ROM gebaut ist.</p>
+      <p style="margin:0 0 10px" lang="en">With an EU or JP ROM, text often goes missing because the standard APK is built for the US ROM.</p>
+      <ol style="margin:0 0 10px;padding-left:22px" lang="de"><li>Eine USA-ROM (baserom.gba) verwenden.</li><li>Für eine EU-Version die EU-APK selbst bauen (siehe README).</li></ol>
+      <ol style="margin:0 0 10px;padding-left:22px" lang="en"><li>Use a US ROM (baserom.gba).</li><li>For an EU version, build the EU APK yourself (see README).</li></ol>
+      <p class="muted" style="margin:0;font-size:16px"><span lang="de">Mehr dazu: Bekannter Fehler M1 · Quelle: README und Issues</span><span lang="en">More: known issue M1 · Source: README and issues</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap sec two">
+    <div>
+      <h2 lang="de">Was du selbst tust</h2><h2 lang="en">What you do yourself</h2>
+      <p style="margin:0" lang="de">Du lädst von der Originalquelle, mit deiner eigenen Spielkopie. Der Hub hostet keine Dateien. Projekte mit APK schickst du mit einem Tipp an Obtainium.</p>
+      <p style="margin:0" lang="en">You download from the original source, with your own copy of the game. The hub hosts no files. Projects with an APK go to Obtainium with one tap.</p>
+    </div>
+    <div>
+      <h2 lang="de">Woher die Einträge kommen</h2><h2 lang="en">Where the entries come from</h2>
+      <p style="margin:0" lang="de">Jeder Eintrag verlinkt seine Quelle. Zweimal pro Woche kommen neue Projekte von GitHub dazu, als „nicht geprüft“ gekennzeichnet.</p>
+      <p style="margin:0" lang="en">Every entry links its source. Twice a week, new projects are added from GitHub, marked as "not checked".</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap end">
+  <div class="pics" aria-hidden="true">
+    <img src="images/dusklight.svg" alt=""><img src="images/minish-cap.svg" alt=""><img src="images/black-ops-2.svg" alt="">
+  </div>
+  <h2 style="max-width:22em;margin:0 auto 18px" lang="de">Welches Spiel willst du als Erstes auf zwei Bildschirmen spielen?</h2>
+  <h2 style="max-width:22em;margin:0 auto 18px" lang="en">Which game do you want to play on two screens first?</h2>
+  <p class="lead muted" style="margin:0 auto 32px" lang="de">Kostenlos, ohne Anmeldung, auf Deutsch und Englisch.</p>
+  <p class="lead muted" style="margin:0 auto 32px" lang="en">Free, no account, in English and German.</p>
+  <a class="btn" href="hub.html"><span lang="de">Tipp es ein</span><span lang="en">Type it in</span></a>
+</section>
+</main>
+
+<footer>
+  <p><span lang="de">Fragen an den Helfer gehen an Google Gemini. Der Thor-Hub stellt keine Dateien bereit. Die Bilder sind eigene Pixel-Art-Motive, keine Originalgrafiken der Spiele.</span><span lang="en">Questions to the helper are sent to Google Gemini. The Thor-Hub hosts no files. The images are original pixel art, not artwork from the games.</span>
+  · <a href="hub.html#faq">FAQ</a> · <a href="hub.html#datenschutz"><span lang="de">Datenschutz</span><span lang="en">Privacy</span></a></p>
+</footer>
+
+<script>
+  // DE/EN umschalten und wie im Hub merken
+  (function () {
+    var btns = document.querySelectorAll("[data-lang]");
+    function set(l) {
+      document.documentElement.lang = l;
+      btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === l)); });
+      document.title = l === "de" ? "Thor-Hub: Alle Dual-Screen-Mods und Recomps. Ein Ort." : "Thor-Hub: Every Dual-Screen Mod and Recomp. One Place.";
+    }
+    btns.forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.lang); try { localStorage.setItem("thorhub-lang", b.dataset.lang); } catch (e) {} }); });
+    set(document.documentElement.lang);
+  })();
+</script>
 </body>
 </html>
