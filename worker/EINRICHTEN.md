@@ -19,7 +19,7 @@ Thor-Hub (GitHub Pages)  →  Worker (Cloudflare, Key als Secret)  →  Gemini-A
 2. Typ **Geheimnis**, Name `GEMINI_API_KEY`, Wert = dein Key aus Google AI Studio. Speichern.
 3. Der Key gehört nur dorthin, nie ins Repo und nicht in den Chat.
 
-Optional als normale Variable: `GEMINI_MODEL`. Standard ist `gemini-flash-latest`. Welche Modelle es gibt, zeigt Google AI Studio.
+Optional als normale Variable: `GEMINI_MODEL`. Standard ist `gemini-3.5-flash-lite`. Welche Modelle es gibt, zeigt Google AI Studio.
 
 ## 3. Adresse an den Hub geben
 

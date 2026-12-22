@@ -4,7 +4,7 @@ compatibility_date = "2026-12-01"
 
 [vars]
 ALLOWED_ORIGIN = "https://teddytang0206.github.io"
-GEMINI_MODEL = "gemini-flash-latest"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 # Begrenzung: 6 Fragen pro Minute und Besucher.
 # Der Key kommt NICHT hierher, sondern als Secret:  npx wrangler secret put GEMINI_API_KEY

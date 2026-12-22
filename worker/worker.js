@@ -6,14 +6,14 @@
  *
  * Secrets / Variablen (in Cloudflare eintragen, nie ins Repo):
  *   GEMINI_API_KEY   Secret, der Key aus Google AI Studio
- *   GEMINI_MODEL     optional, Standard "gemini-flash-latest"
+ *   GEMINI_MODEL     optional, Standard "gemini-3.5-flash-lite"
  *   ALLOWED_ORIGIN   optional, Standard "https://teddytang0206.github.io"
  *   DATA_URL         optional, Standard: steckbriefe.json auf GitHub Pages
  *   RATE_LIMITER     optional, Cloudflare-Rate-Limiting-Binding (siehe wrangler.toml)
  */
 
 const DEFAULTS = {
-  model: "gemini-flash-latest",
+  model: "gemini-3.5-flash-lite",
   origin: "https://teddytang0206.github.io",
   dataUrl: "https://teddytang0206.github.io/thor-hub/data/steckbriefe.json"
 };
@@ -61,7 +61,9 @@ export default {
       return reply(200, { text });
     } catch (err) {
       const code = err && err.code === "rate_limited" ? 429 : 502;
-      return reply(code, { error: code === 429 ? "rate_limited" : "upstream" });
+      console.log("Gemini-Fehler", JSON.stringify(err));
+      // Status und Fehlermeldung von Google helfen beim Einrichten; den Key enthalten sie nicht.
+      return reply(code, { error: code === 429 ? "rate_limited" : "upstream", status: err && err.status, detail: err && err.detail });
     }
   }
 };
@@ -127,14 +129,18 @@ async function askGemini(env, prompt) {
     headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
     body: JSON.stringify({
       contents: [{ role: "user", parts: [{ text: prompt }] }],
-      generationConfig: { responseMimeType: "application/json", temperature: 0.2, maxOutputTokens: 1024 }
+      generationConfig: { responseMimeType: "application/json", temperature: 0.2, maxOutputTokens: 2048 }
     })
   });
-  if (res.status === 429) throw { code: "rate_limited" };
-  if (!res.ok) throw { code: "upstream", status: res.status };
+  if (res.status === 429) throw { code: "rate_limited", status: 429 };
+  if (!res.ok) {
+    let detail = "";
+    try { detail = String((await res.json())?.error?.message || "").slice(0, 300); } catch (_) {}
+    throw { code: "upstream", status: res.status, detail };
+  }
   const data = await res.json();
   const parts = data?.candidates?.[0]?.content?.parts || [];
-  const text = parts.map(p => p.text || "").join("");
-  if (!text) throw { code: "upstream" };
+  const text = parts.filter(p => !p.thought).map(p => p.text || "").join("");
+  if (!text) throw { code: "upstream", status: 200, detail: "leere Antwort, finishReason " + (data?.candidates?.[0]?.finishReason || "?") };
   return text;
 }
