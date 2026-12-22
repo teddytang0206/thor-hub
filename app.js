@@ -11,7 +11,7 @@
   const ON_PAGES = /\.github\.io$/.test(location.hostname);
   const REPO = "https://github.com/teddytang0206/thor-hub";
   // Adresse des Cloudflare Workers. Leer = Helfer auf GitHub Pages aus (Plan B).
-  const HELPER_URL = "";
+  const HELPER_URL = "https://thor-hub-helfer.c-tang-472.workers.dev";
   const LANG_KEY = "thorhub-lang";
   const THEME_KEY = "thorhub-theme";
   const state = { entries: [], byId: new Map(), query: "", checks: new Map(), sample: undefined, abort: null, lang: initialLang(),
