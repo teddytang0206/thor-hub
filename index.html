@@ -9,7 +9,8 @@
 <meta name="theme-color" content="#141228">
 <script>
   // Alte Links auf Steckbriefe (…/thor-hub/#minish-cap, #faq, #datenschutz) führen weiter in den Hub
-  if (location.hash.length > 1) location.replace("hub.html" + location.hash);
+  function toHub() { if (location.hash.length > 1) location.replace("hub.html" + location.hash); }
+  toHub(); window.addEventListener("hashchange", toHub);
   // Sprache wie im Hub: gespeicherte Wahl, sonst Browsersprache
   (function () {
     var l = null;
