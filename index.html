@@ -57,6 +57,9 @@ h2::before { content: "■ "; color: var(--red); }
 .box { display: inline-block; width: 12px; height: 12px; border: 3px solid var(--muted); margin-right: 10px; vertical-align: -1px; }
 .band { background: var(--bg2); border-top: 4px solid var(--line); border-bottom: 4px solid var(--line); }
 .sec { padding-top: 72px; padding-bottom: 72px; }
+.grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin: 28px 0 0; }
+.grid3 > div { background: var(--card); border: 4px solid var(--line); padding: 22px; }
+.grid3 b { display: block; font: 13px/1.6 var(--px); color: var(--yellow); margin-bottom: 12px; font-weight: 400; }
 .grid5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 20px; margin: 32px 0; }
 .grid5 > div { background: var(--card); border: 4px solid var(--line); padding: 22px; }
 .grid5 b { display: block; font: 12px/1.6 var(--px); color: var(--blue); margin-bottom: 12px; font-weight: 400; }
@@ -66,7 +69,7 @@ h2::before { content: "■ "; color: var(--red); }
 .a { background: #0d1a3a; border: 4px solid var(--green); padding: 16px 18px; }
 .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
 .two h2 { font-size: 16px; line-height: 1.6; }
-.end { text-align: center; padding-top: 88px; padding-bottom: 88px; }
+.end { text-align: center; padding-top: 80px; padding-bottom: 80px; }
 .end .pics { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
 .end .pics img { width: 200px; max-width: 28vw; aspect-ratio: 16/9; object-fit: cover; border: 4px solid var(--line); image-rendering: pixelated; }
 footer { border-top: 4px dashed var(--hi); }
@@ -87,14 +90,14 @@ footer p { margin: 0 auto; max-width: 1160px; padding: 24px; font-size: 15px; co
 <main>
 <section class="wrap hero">
   <div>
-    <p class="eyebrow" lang="de">Dein Thor hat zwei Bildschirme. Warum bleibt der untere schwarz?</p>
-    <p class="eyebrow" lang="en">Your Thor has two screens. Why does the bottom one stay black?</p>
+    <p class="eyebrow" lang="de">Dein Thor hat zwei Bildschirme. Wie oft benutzt du eigentlich den unteren?</p>
+    <p class="eyebrow" lang="en">Your Thor has two screens. How often do you actually use the bottom one?</p>
     <h1 lang="de">Thor-Hub: Alle Dual-Screen-Mods und Recomps. Ein Ort.</h1>
     <h1 lang="en">Thor-Hub: Every Dual-Screen Mod and Recomp. One Place.</h1>
-    <p class="lead" lang="de">Du hast es auf TikTok gesehen: Zelda mit Karte und Inventar unten, wie früher auf dem DS. Dann fängt die Suche an, und man findet alles nur verstreut.</p>
-    <p class="lead" lang="en">You saw it on TikTok: Zelda with the map and inventory on the bottom screen, just like on the DS. Then the search begins, and everything you find is scattered.</p>
-    <p class="lead muted" lang="de">Welche ROM-Version? Kostet das was? Kann ich dieser APK trauen?</p>
-    <p class="lead muted" lang="en">Which ROM version? Does it cost anything? Can I trust this APK?</p>
+    <p class="lead" lang="de">Du kennst das Video. Zelda, Karte unten, Inventar unten, genau wie damals auf dem DS. Du willst das. Sofort.</p>
+    <p class="lead" lang="en">You know the video. Zelda, map on the bottom, inventory on the bottom, just like on the DS back then. You want that. Now.</p>
+    <p class="lead muted" lang="de">Eine Stunde später hast du zwölf Tabs offen. Ein Reddit-Thread, ein GitHub-Repo, ein TikTok-Kommentar: „link?“. Keine Antwort.</p>
+    <p class="lead muted" lang="en">An hour later you have twelve tabs open. A Reddit thread, a GitHub repo, a TikTok comment: "link?". No reply.</p>
     <p style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin:30px 0 0">
       <a class="btn" href="hub.html"><span lang="de">Spiel suchen</span><span lang="en">Find a game</span></a>
       <span class="muted" style="font-size:17px"><span lang="de">Kostenlos · ohne Anmeldung · DE/EN</span><span lang="en">Free · no account · EN/DE</span></span>
@@ -116,70 +119,82 @@ footer p { margin: 0 auto; max-width: 1160px; padding: 24px; font-size: 15px; co
 
 <section class="band">
   <div class="wrap sec">
-    <h2 lang="de">Der Thor-Hub sammelt die Antworten an einem Ort.</h2>
-    <h2 lang="en">The Thor-Hub puts the answers in one place.</h2>
-    <p class="lead muted" lang="de">Für fast 50 Dual-Screen-Mods, Recomps und Apps steht auf einer Seite:</p>
-    <p class="lead muted" lang="en">For almost 50 dual-screen mods, recomps and apps, one page tells you:</p>
-    <div class="grid5">
-      <div><b lang="de">Was du brauchst</b><b lang="en">What you need</b><span lang="de">Gerät, Spielversion, App</span><span lang="en">Device, game version, app</span></div>
-      <div><b lang="de">Was es kostet</b><b lang="en">What it costs</b><span lang="de">Kostenlos oder Patreon</span><span lang="en">Free or Patreon</span></div>
-      <div><b lang="de">Offener Code</b><b lang="en">Open code</b><span lang="de">Ob der Code offen liegt, mit Lizenz</span><span lang="en">Whether the code is open, with its license</span></div>
-      <div><b lang="de">Bekannte Fehler</b><b lang="en">Known issues</b><span lang="de">Jeweils mit Quelle</span><span lang="en">Each with its source</span></div>
-      <div><b lang="de">Wie aktiv</b><b lang="en">How active</b><span lang="de">Sterne auf GitHub und letzte Änderung</span><span lang="en">GitHub stars and last change</span></div>
+    <h2 lang="de">Und dann die Fragen, die keiner beantwortet</h2>
+    <h2 lang="en">And then the questions nobody answers</h2>
+    <div class="grid3">
+      <div><b lang="de">Welche ROM?</b><b lang="en">Which ROM?</b><span lang="de">Die deutsche? Die US-Version?</span><span lang="en">The German one? The US version?</span></div>
+      <div><b lang="de">Kostet das was?</b><b lang="en">Does it cost anything?</b><span lang="de">Oder merkst du es erst nach der Installation?</span><span lang="en">Or do you only find out after installing?</span></div>
+      <div><b lang="de">Kannst du dieser APK trauen?</b><b lang="en">Can you trust this APK?</b><span lang="de">Oder installierst du einfach und hoffst?</span><span lang="en">Or do you just install it and hope?</span></div>
     </div>
-    <p style="margin:0;font-size:20px;max-width:46em" lang="de">Die fünf wichtigsten Mods haben eine Anleitung zum Abhaken. Die Suche findet auch „Minsh Cap“ oder „Cinderbox“. Der Filter trennt Mods, Recomps und Apps.</p>
-    <p style="margin:0;font-size:20px;max-width:46em" lang="en">The five main mods come with a step-by-step guide to tick off. The search finds "Minsh Cap" or "Cinderbox" too. A filter separates mods, recomps and apps.</p>
   </div>
 </section>
 
-<section class="wrap sec split">
-  <div>
-    <p class="px" style="margin:0 0 14px;font-size:12px;color:var(--green)"><span lang="de">Neu: Installationshelfer</span><span lang="en">New: install helper</span></p>
-    <h2 lang="de">Wenn es hakt</h2>
-    <h2 lang="en">When it gets stuck</h2>
-    <p class="lead" lang="de">Der Mod startet nicht oder die Texte fehlen? Beschreib dein Problem direkt im Steckbrief.</p>
-    <p class="lead" lang="en">The mod won't start or text is missing? Describe your problem right on the mod's page.</p>
-    <p class="lead muted" lang="de">Der Installationshelfer sucht die Antwort in den bekannten Fehlern und zeigt dir die Schritte. Steht sie dort nicht, sagt er dir das ehrlich, statt zu raten.</p>
-    <p class="lead muted" lang="en">The install helper looks for the answer in the known issues and shows you the steps. If it isn't there, it tells you honestly instead of guessing.</p>
+<section class="wrap sec">
+  <h2 lang="de">Hör auf zu suchen. Fang an zu spielen.</h2>
+  <h2 lang="en">Stop searching. Start playing.</h2>
+  <p class="lead muted" lang="de">Fast 50 Dual-Screen-Mods, Recomps und Apps. Jeder auf einer Seite, die dir vorher sagt, worauf du dich einlässt:</p>
+  <p class="lead muted" lang="en">Almost 50 dual-screen mods, recomps and apps. Each on one page that tells you up front what you're getting into:</p>
+  <div class="grid5">
+    <div><b lang="de">Was du brauchst</b><b lang="en">What you need</b><span lang="de">Gerät, Spielversion, App</span><span lang="en">Device, game version, app</span></div>
+    <div><b lang="de">Was es kostet</b><b lang="en">What it costs</b><span lang="de">Kostenlos oder Patreon, bevor du loslegst</span><span lang="en">Free or Patreon, before you start</span></div>
+    <div><b lang="de">Offener Code</b><b lang="en">Open code</b><span lang="de">Ob der Code offen liegt, mit Lizenz</span><span lang="en">Whether the code is open, with its license</span></div>
+    <div><b lang="de">Woran andere scheitern</b><b lang="en">Where others got stuck</b><span lang="de">Bekannte Fehler, jeweils mit Quelle</span><span lang="en">Known issues, each with its source</span></div>
+    <div><b lang="de">Ob noch jemand dran ist</b><b lang="en">Is anyone still on it</b><span lang="de">Sterne auf GitHub und letzte Änderung</span><span lang="en">GitHub stars and last change</span></div>
   </div>
-  <div class="card" style="padding:22px;max-width:520px" aria-hidden="true">
-    <p class="px" style="margin:0 0 12px;font-size:12px;color:var(--yellow)"><span lang="de">Installationshelfer</span><span lang="en">Install helper</span></p>
-    <div class="q"><span lang="de">Die Texte fehlen, ich nutze eine deutsche ROM.</span><span lang="en">Text is missing, I'm using a German ROM.</span></div>
-    <div class="a">
-      <p class="px" style="margin:0 0 10px;font-size:11px;color:var(--green)"><span lang="de">Lösung</span><span lang="en">Fix</span></p>
-      <p style="margin:0 0 10px" lang="de">Bei einer EU- oder JP-ROM fehlen oft die Texte, weil die Standard-APK für die USA-ROM gebaut ist.</p>
-      <p style="margin:0 0 10px" lang="en">With an EU or JP ROM, text often goes missing because the standard APK is built for the US ROM.</p>
-      <ol style="margin:0 0 10px;padding-left:22px" lang="de"><li>Eine USA-ROM (baserom.gba) verwenden.</li><li>Für eine EU-Version die EU-APK selbst bauen (siehe README).</li></ol>
-      <ol style="margin:0 0 10px;padding-left:22px" lang="en"><li>Use a US ROM (baserom.gba).</li><li>For an EU version, build the EU APK yourself (see README).</li></ol>
-      <p class="muted" style="margin:0;font-size:16px"><span lang="de">Mehr dazu: Bekannter Fehler M1 · Quelle: README und Issues</span><span lang="en">More: known issue M1 · Source: README and issues</span></p>
+  <p style="margin:0;font-size:20px;max-width:46em" lang="de">Du tippst „Minsh Cap“? Gefunden. Du weißt nur, dass Stardew irgendwas mit „Cinderbox“ braucht? Gefunden.</p>
+  <p style="margin:0;font-size:20px;max-width:46em" lang="en">You type "Minsh Cap"? Found. All you know is that Stardew needs something called "Cinderbox"? Found.</p>
+</section>
+
+<section class="band">
+  <div class="wrap sec split">
+    <div>
+      <p class="px" style="margin:0 0 14px;font-size:12px;color:var(--green)"><span lang="de">Neu: Installationshelfer</span><span lang="en">New: install helper</span></p>
+      <h2 lang="de">Der Mod startet nicht. Und jetzt?</h2>
+      <h2 lang="en">The mod won't start. Now what?</h2>
+      <p class="lead muted" lang="de">Früher: Kommentar schreiben, warten, hoffen.</p>
+      <p class="lead muted" lang="en">Before: write a comment, wait, hope.</p>
+      <p class="lead" lang="de">Jetzt: Problem in den Steckbrief tippen. Der Installationshelfer sucht in den bekannten Fehlern und zeigt dir die Schritte. Weiß er es nicht, sagt er es dir. Er rät nicht.</p>
+      <p class="lead" lang="en">Now: type the problem into the mod's page. The install helper searches the known issues and shows you the steps. If it doesn't know, it tells you. It doesn't guess.</p>
     </div>
+    <div class="card" style="padding:22px;max-width:520px" aria-hidden="true">
+      <p class="px" style="margin:0 0 12px;font-size:12px;color:var(--yellow)"><span lang="de">Installationshelfer</span><span lang="en">Install helper</span></p>
+      <div class="q"><span lang="de">Die Texte fehlen, ich nutze eine deutsche ROM.</span><span lang="en">Text is missing, I'm using a German ROM.</span></div>
+      <div class="a">
+        <p class="px" style="margin:0 0 10px;font-size:11px;color:var(--green)"><span lang="de">Lösung</span><span lang="en">Fix</span></p>
+        <p style="margin:0 0 10px" lang="de">Bei einer EU- oder JP-ROM fehlen oft die Texte, weil die Standard-APK für die USA-ROM gebaut ist.</p>
+        <p style="margin:0 0 10px" lang="en">With an EU or JP ROM, text often goes missing because the standard APK is built for the US ROM.</p>
+        <ol style="margin:0 0 10px;padding-left:22px" lang="de"><li>Eine USA-ROM (baserom.gba) verwenden.</li><li>Für eine EU-Version die EU-APK selbst bauen (siehe README).</li></ol>
+        <ol style="margin:0 0 10px;padding-left:22px" lang="en"><li>Use a US ROM (baserom.gba).</li><li>For an EU version, build the EU APK yourself (see README).</li></ol>
+        <p class="muted" style="margin:0;font-size:16px"><span lang="de">Mehr dazu: Bekannter Fehler M1 · Quelle: README und Issues</span><span lang="en">More: known issue M1 · Source: README and issues</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec two">
+  <div>
+    <h2 lang="de">Was der Hub nicht macht</h2><h2 lang="en">What the hub doesn't do</h2>
+    <p style="margin:0" lang="de">Er hostet keine Dateien. Du lädst von der Originalquelle, mit deiner eigenen Spielkopie. Hat ein Projekt eine APK, schickst du es mit einem Tipp an Obtainium.</p>
+    <p style="margin:0" lang="en">It hosts no files. You download from the original source, with your own copy of the game. If a project has an APK, one tap sends it to Obtainium.</p>
+  </div>
+  <div>
+    <h2 lang="de">Woher das alles kommt</h2><h2 lang="en">Where it all comes from</h2>
+    <p style="margin:0" lang="de">Jeder Eintrag verlinkt seine Quelle. Zweimal pro Woche kommen neue Projekte von GitHub dazu, als „nicht geprüft“ gekennzeichnet.</p>
+    <p style="margin:0" lang="en">Every entry links its source. Twice a week, new projects are added from GitHub, marked as "not checked".</p>
   </div>
 </section>
 
 <section class="band">
-  <div class="wrap sec two">
-    <div>
-      <h2 lang="de">Was du selbst tust</h2><h2 lang="en">What you do yourself</h2>
-      <p style="margin:0" lang="de">Du lädst von der Originalquelle, mit deiner eigenen Spielkopie. Der Hub hostet keine Dateien. Projekte mit APK schickst du mit einem Tipp an Obtainium.</p>
-      <p style="margin:0" lang="en">You download from the original source, with your own copy of the game. The hub hosts no files. Projects with an APK go to Obtainium with one tap.</p>
+  <div class="wrap end">
+    <div class="pics" aria-hidden="true">
+      <img src="images/dusklight.svg" alt=""><img src="images/minish-cap.svg" alt=""><img src="images/black-ops-2.svg" alt="">
     </div>
-    <div>
-      <h2 lang="de">Woher die Einträge kommen</h2><h2 lang="en">Where the entries come from</h2>
-      <p style="margin:0" lang="de">Jeder Eintrag verlinkt seine Quelle. Zweimal pro Woche kommen neue Projekte von GitHub dazu, als „nicht geprüft“ gekennzeichnet.</p>
-      <p style="margin:0" lang="en">Every entry links its source. Twice a week, new projects are added from GitHub, marked as "not checked".</p>
-    </div>
+    <h2 style="max-width:22em;margin:0 auto 18px" lang="de">Der untere Bildschirm wartet. Welches Spiel bekommt ihn zuerst?</h2>
+    <h2 style="max-width:22em;margin:0 auto 18px" lang="en">The bottom screen is waiting. Which game gets it first?</h2>
+    <p class="lead muted" style="margin:0 auto 32px" lang="de">Kostenlos. Ohne Anmeldung. Deutsch und Englisch.</p>
+    <p class="lead muted" style="margin:0 auto 32px" lang="en">Free. No account. English and German.</p>
+    <a class="btn" href="hub.html"><span lang="de">Spiel suchen</span><span lang="en">Find a game</span></a>
   </div>
-</section>
-
-<section class="wrap end">
-  <div class="pics" aria-hidden="true">
-    <img src="images/dusklight.svg" alt=""><img src="images/minish-cap.svg" alt=""><img src="images/black-ops-2.svg" alt="">
-  </div>
-  <h2 style="max-width:22em;margin:0 auto 18px" lang="de">Welches Spiel willst du als Erstes auf zwei Bildschirmen spielen?</h2>
-  <h2 style="max-width:22em;margin:0 auto 18px" lang="en">Which game do you want to play on two screens first?</h2>
-  <p class="lead muted" style="margin:0 auto 32px" lang="de">Kostenlos, ohne Anmeldung, auf Deutsch und Englisch.</p>
-  <p class="lead muted" style="margin:0 auto 32px" lang="en">Free, no account, in English and German.</p>
-  <a class="btn" href="hub.html"><span lang="de">Tipp es ein</span><span lang="en">Type it in</span></a>
 </section>
 </main>
 
