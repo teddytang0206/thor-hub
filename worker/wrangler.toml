@@ -1,0 +1,17 @@
+name = "thor-hub-helfer"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://teddytang0206.github.io"
+GEMINI_MODEL = "gemini-flash-latest"
+
+# Begrenzung: 6 Fragen pro Minute und Besucher.
+# Der Key kommt NICHT hierher, sondern als Secret:  npx wrangler secret put GEMINI_API_KEY
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 6
+  period = 60

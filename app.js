@@ -1,7 +1,8 @@
 /* Thor-Hub · Version 1 (MVP)
  * Ansichten: Übersicht (#) und Steckbrief (#<id>), Sprache DE/EN.
  * Daten: data/steckbriefe.json (von Hand gepflegt, Texte als {de, en}).
- * Helfer: Artifact-Fähigkeit „sample“ (Claude fragen); fehlt sie, greift Plan B.
+ * Helfer: eigener Worker (HELPER_URL, Gemini) oder Artifact-Fähigkeit „sample“ (Claude fragen);
+ *         fehlt beides, greift Plan B.
  */
 (function () {
   "use strict";
@@ -9,6 +10,8 @@
   const main = document.getElementById("main");
   const ON_PAGES = /\.github\.io$/.test(location.hostname);
   const REPO = "https://github.com/teddytang0206/thor-hub";
+  // Adresse des Cloudflare Workers. Leer = Helfer auf GitHub Pages aus (Plan B).
+  const HELPER_URL = "";
   const LANG_KEY = "thorhub-lang";
   const THEME_KEY = "thorhub-theme";
   const state = { entries: [], byId: new Map(), query: "", checks: new Map(), sample: undefined, abort: null, lang: initialLang(),
@@ -39,6 +42,7 @@
       helper: "Installationshelfer", helperLabel: "Dein Problem",
       helperPh: "z. B. „Die Texte fehlen, ich nutze eine deutsche ROM.“",
       helperHint: "Beschreibe Fehlermeldung, Version oder ROM-Region. Der Helfer antwortet nur aus diesem Steckbrief.",
+      helperPrivacy: "Deine Frage geht an Google Gemini. Gib keine persönlichen Daten ein.",
       ask: "Helfer fragen", thinking: "Helfer sucht im Steckbrief", wait: "Moment, ich schaue nach",
       offPages: "In dieser öffentlichen Version ist der Helfer noch ausgeschaltet. Er läuft bisher nur in einer Testversion.",
       offHere: "Der Helfer ist hier gerade nicht verfügbar.", off: "Helfer aus",
@@ -97,6 +101,8 @@
         ["Links zu anderen Seiten", "Steckbriefe verlinken auf externe Seiten wie GitHub. Der Knopf „Zu Obtainium hinzufügen“ führt über eine Weiterleitungsseite des Obtainium-Projekts. Dort gelten jeweils deren eigene Datenschutzbestimmungen."],
         ["Fragen zum Datenschutz", "Schreib ein Issue im GitHub-Repository des Thor-Hub."]
       ],
+      privacyHelper: ["Installationshelfer", "Wenn du den Helfer fragst, gehen deine Frage, die Sprache und der Name des Steckbriefs über einen eigenen Dienst bei Cloudflare, Inc. (USA) an die Gemini-API von Google (USA). Der Helfer nutzt die kostenlose Stufe der Gemini-API. Google darf Fragen und Antworten dort laut seinen Bedingungen auch zur Verbesserung seiner Produkte verwenden. Gib deshalb keine persönlichen Daten ein. Der Thor-Hub selbst speichert deine Fragen nicht."],
+      faqHelperOn: "Auf jeder Steckbrief-Seite unter „Installationshelfer“. Er antwortet nur aus dem Steckbrief und sagt „unbekannt“, wenn die Antwort dort nicht steht. Deine Frage geht dafür an Google Gemini, Details stehen im Datenschutz.",
       privacyGithub: "Datenschutzerklärung von GitHub ↗", privacyAsOf: "Stand: Dezember 2026"
     },
     en: {
@@ -122,6 +128,7 @@
       helper: "Install helper", helperLabel: "Your problem",
       helperPh: "e.g. \"Text is missing, I'm using a German ROM.\"",
       helperHint: "Describe the error message, version or ROM region. The helper only answers from this page.",
+      helperPrivacy: "Your question is sent to Google Gemini. Don't enter personal data.",
       ask: "Ask the helper", thinking: "Helper is checking this page", wait: "One moment",
       offPages: "The helper is switched off in this public version. So far it only runs in a test version.",
       offHere: "The helper isn't available here right now.", off: "Helper off",
@@ -180,6 +187,8 @@
         ["Links to other sites", "Mod pages link to external sites such as GitHub. The \"Add to Obtainium\" button goes through a redirect page run by the Obtainium project. Their own privacy policies apply there."],
         ["Privacy questions", "Open an issue in the Thor-Hub's GitHub repository."]
       ],
+      privacyHelper: ["Install helper", "When you ask the helper, your question, the language and the name of the page go through a small service at Cloudflare, Inc. (USA) to Google's Gemini API (USA). The helper uses the free tier of the Gemini API. Under Google's terms, questions and answers there may also be used to improve Google's products. So please don't enter personal data. The Thor-Hub itself doesn't store your questions."],
+      faqHelperOn: "On every mod page under \"Install helper\". It only answers from that page and says \"unknown\" when the answer isn't there. Your question is sent to Google Gemini for this; see the privacy page for details.",
       privacyGithub: "GitHub privacy statement ↗", privacyAsOf: "As of December 2026"
     }
   };
@@ -360,11 +369,21 @@
       h("article", { class: "detail page" },
         h("h1", { tabindex: "-1" }, t("faqTitle")),
         h("p", { class: "kurz" }, t("faqLead")),
-        h("div", { class: "faq" }, t("faq").map(([q, a], i) =>
+        h("div", { class: "faq" }, faqItems().map(([q, a], i) =>
           h("details", { class: "card", id: "frage-" + (i + 1), open: i === want ? true : null }, h("summary", {}, q), h("p", {}, a)))),
         h("div", { class: "actions" }, ext(REPO, t("faqRepo"), "btn secondary"))));
     return main.querySelector("h1");
   }
+  // Mit eingeschaltetem Helfer: eigener Datenschutzabschnitt und passende FAQ-Antwort
+  function privacyItems() {
+    const items = t("privacy").slice();
+    if (HELPER_URL) items.splice(items.length - 1, 0, t("privacyHelper"));
+    return items;
+  }
+  function faqItems() {
+    return HELPER_URL ? t("faq").map(([q, a], i, all) => i === all.length - 1 ? [q, t("faqHelperOn")] : [q, a]) : t("faq");
+  }
+
   function renderPrivacy() {
     document.title = t("privacyTitle") + " · Thor-Hub";
     main.replaceChildren(
@@ -372,7 +391,7 @@
       h("article", { class: "detail page" },
         h("h1", { tabindex: "-1" }, t("privacyTitle")),
         h("p", { class: "kurz" }, t("privacyLead")),
-        t("privacy").map(([head, body]) => h("section", { class: "card" }, h("h2", {}, head), h("p", {}, body))),
+        privacyItems().map(([head, body]) => h("section", { class: "card" }, h("h2", {}, head), h("p", {}, body))),
         h("div", { class: "actions" },
           ext("https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement", t("privacyGithub"), "btn secondary"),
           ext(REPO + "/issues", "GitHub Issues ↗", "btn secondary")),
@@ -535,7 +554,7 @@
     const ta = h("textarea", { id: "frage", maxlength: "1000", placeholder: t("helperPh"), "aria-describedby": "helper-hint" });
     const btn = h("button", { class: "btn", type: "button" }, t("ask"));
     const out = h("div", { "aria-live": "polite" });
-    const hint = h("p", { id: "helper-hint", class: "hint" }, t("helperHint"));
+    const hint = h("p", { id: "helper-hint", class: "hint" }, t("helperHint") + (HELPER_URL ? " " + t("helperPrivacy") : ""));
     const label = h("label", { for: "frage", class: "hint" }, t("helperLabel"));
     const section = h("section", { class: "card helper", "aria-labelledby": "helper-h" },
       h("h2", { id: "helper-h" }, t("helper")), label, ta, hint, h("div", { class: "actions" }, btn), out);
@@ -557,7 +576,9 @@
       btn.disabled = true;
       out.replaceChildren(answerBox("", t("thinking"), [h("p", { class: "dots" }, t("wait"))]));
       try {
-        const res = await state.sample(buildPrompt(e, q), { modelTier: "quick", signal: ac.signal });
+        const res = HELPER_URL
+          ? await askWorker(e.id, q, ac.signal)
+          : await state.sample(buildPrompt(e, q), { modelTier: "quick", signal: ac.signal });
         out.replaceChildren(renderAnswer(e, parseAnswer(res.text)));
       } catch (err) {
         if (ac.signal.aborted) return;
@@ -635,11 +656,24 @@
     return answerBox(a.art, t("kinds")[a.art], body);
   }
 
+  async function askWorker(id, frage, signal) {
+    let res;
+    try {
+      res = await fetch(HELPER_URL, { method: "POST", signal, headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id, frage, lang: state.lang }) });
+    } catch (err) { if (signal.aborted) throw err; throw { code: "network" }; }
+    if (res.status === 429) throw { code: "rate_limited" };
+    if (res.status === 503) throw { code: "not_granted" };
+    if (!res.ok) throw { code: "upstream" };
+    return res.json();
+  }
+
   // window.claude kann verzögert erscheinen; null nach Zeitüberschreitung → Plan B
   let samplePromise = null;
   function whenSample() {
     if (samplePromise) return samplePromise;
     samplePromise = (async () => {
+      if (HELPER_URL) { state.sample = "worker"; return state.sample; }
       if (ON_PAGES) { state.sample = null; return null; } // auf GitHub Pages gibt es „Claude fragen“ nicht
       for (let i = 0; i < 60 && !(window.claude && window.claude.use); i++) await new Promise(r => setTimeout(r, 100));
       try { state.sample = window.claude && window.claude.use ? await window.claude.use("sample") : null; }
