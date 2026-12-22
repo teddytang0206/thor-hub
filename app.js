@@ -656,7 +656,16 @@
     return answerBox(a.art, t("kinds")[a.art], body);
   }
 
+  // Gemini schlägt gelegentlich einmalig fehl: dann einmal still wiederholen
   async function askWorker(id, frage, signal) {
+    try { return await askWorkerOnce(id, frage, signal); }
+    catch (err) {
+      if (signal.aborted || !err || (err.code !== "upstream" && err.code !== "network")) throw err;
+      await new Promise(r => setTimeout(r, 800));
+      return askWorkerOnce(id, frage, signal);
+    }
+  }
+  async function askWorkerOnce(id, frage, signal) {
     let res;
     try {
       res = await fetch(HELPER_URL, { method: "POST", signal, headers: { "Content-Type": "application/json" },
