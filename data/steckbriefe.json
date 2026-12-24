@@ -173,7 +173,7 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": true,
-    "sterne": 136,
+    "sterne": 137,
     "zuletzt_aktiv": "2026-10-06"
   },
   {
@@ -557,7 +557,7 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": true,
-    "sterne": 215,
+    "sterne": 216,
     "zuletzt_aktiv": "2026-08-19"
   },
   {
@@ -669,8 +669,8 @@
       "en": "Based on the install instructions in the original source's README."
     },
     "apk": true,
-    "sterne": 269,
-    "zuletzt_aktiv": "2026-12-21"
+    "sterne": 276,
+    "zuletzt_aktiv": "2026-12-24"
   },
   {
     "id": "stardew-valley",
@@ -2842,8 +2842,8 @@
         "quelle_url": "https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/7"
       }
     ],
-    "sterne": 508,
-    "zuletzt_aktiv": "2026-12-21",
+    "sterne": 516,
+    "zuletzt_aktiv": "2026-12-24",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-07"
   },
@@ -3084,61 +3084,14 @@
     "open_source": "yes",
     "lizenz": "MIT",
     "originalquelle": "https://github.com/MisterAlex95/Xrecomp",
+    "apk": true,
     "entwickler_thread": "https://github.com/MisterAlex95/Xrecomp/issues",
     "weitere_quellen": [],
-    "bekannte_fehler": [
-      {
-        "id": "A1",
-        "status": "open",
-        "symptom": {
-          "de": "Performance issue and black screen",
-          "en": "Performance issue and black screen"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #3 verfolgen.",
-            "en": "No fix published yet. Follow issue #3."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #3",
-          "en": "GitHub issue #3"
-        },
-        "quelle_url": "https://github.com/MisterAlex95/Xrecomp/issues/3"
-      },
-      {
-        "id": "A2",
-        "status": "open",
-        "symptom": {
-          "de": "Sonic heroes stage Loading freeze",
-          "en": "Sonic heroes stage Loading freeze"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #2 verfolgen.",
-            "en": "No fix published yet. Follow issue #2."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #2",
-          "en": "GitHub issue #2"
-        },
-        "quelle_url": "https://github.com/MisterAlex95/Xrecomp/issues/2"
-      }
-    ],
-    "sterne": 30,
-    "zuletzt_aktiv": "2026-12-14",
+    "bekannte_fehler": [],
+    "sterne": 34,
+    "zuletzt_aktiv": "2026-12-24",
     "pruefdatum": null,
-    "entwurf_vom": "2026-12-10",
-    "apk": true
+    "entwurf_vom": "2026-12-10"
   },
   {
     "id": "silksongandroid",
@@ -3554,6 +3507,29 @@
         "id": "A1",
         "status": "open",
         "symptom": {
+          "de": "Crashes when loading (swirling logo)",
+          "en": "Crashes when loading (swirling logo)"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #101 verfolgen.",
+            "en": "No fix published yet. Follow issue #101."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #101",
+          "en": "GitHub issue #101"
+        },
+        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/101"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
           "de": "Barrel Roll not consistently working on Chapter 25",
           "en": "Barrel Roll not consistently working on Chapter 25"
         },
@@ -3574,7 +3550,7 @@
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/99"
       },
       {
-        "id": "A2",
+        "id": "A3",
         "status": "open",
         "symptom": {
           "de": "Magnus fighting against the camera on keyboard and mouse controls during his chapter.",
@@ -3597,7 +3573,7 @@
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/97"
       },
       {
-        "id": "A3",
+        "id": "A4",
         "status": "open",
         "symptom": {
           "de": "previous achievement",
@@ -3620,7 +3596,7 @@
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/96"
       },
       {
-        "id": "A4",
+        "id": "A5",
         "status": "open",
         "symptom": {
           "de": "(Glitch applying to base game but worth mentioning) Mega Laser Cancel; broken due to not decrementing the Mega Laser charge",
@@ -3641,33 +3617,10 @@
           "en": "GitHub issue #94"
         },
         "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/94"
-      },
-      {
-        "id": "A5",
-        "status": "open",
-        "symptom": {
-          "de": "Feature request: built-in weapon editor",
-          "en": "Feature request: built-in weapon editor"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #93 verfolgen.",
-            "en": "No fix published yet. Follow issue #93."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #93",
-          "en": "GitHub issue #93"
-        },
-        "quelle_url": "https://github.com/Angle-Brackets/UprisingRecompiled/issues/93"
       }
     ],
-    "sterne": 184,
-    "zuletzt_aktiv": "2026-12-21",
+    "sterne": 191,
+    "zuletzt_aktiv": "2026-12-24",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-10"
   },
@@ -5428,9 +5381,56 @@
     "apk": false,
     "entwickler_thread": "https://github.com/K1ngst0m/Dagda/issues",
     "weitere_quellen": [],
-    "bekannte_fehler": [],
-    "sterne": 15,
-    "zuletzt_aktiv": "2026-12-17",
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Music Broken",
+          "en": "Music Broken"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #4 verfolgen.",
+            "en": "No fix published yet. Follow issue #4."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #4",
+          "en": "GitHub issue #4"
+        },
+        "quelle_url": "https://github.com/K1ngst0m/Dagda/issues/4"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "crashing on Intel Arc B580",
+          "en": "crashing on Intel Arc B580"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1 verfolgen.",
+            "en": "No fix published yet. Follow issue #1."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1",
+          "en": "GitHub issue #1"
+        },
+        "quelle_url": "https://github.com/K1ngst0m/Dagda/issues/1"
+      }
+    ],
+    "sterne": 44,
+    "zuletzt_aktiv": "2026-12-24",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-17"
   },
@@ -6217,7 +6217,7 @@
     ],
     "kosten": "none_mentioned",
     "open_source": "yes",
-    "lizenz": "MIT",
+    "lizenz": "GPL-3.0",
     "originalquelle": "https://github.com/Dr3amyBerry/callofrecomp",
     "apk": true,
     "entwickler_thread": "https://github.com/Dr3amyBerry/callofrecomp/issues",
@@ -6233,6 +6233,29 @@
     "bekannte_fehler": [
       {
         "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "It is necessary to have the custom driver",
+          "en": "It is necessary to have the custom driver"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #8 verfolgen.",
+            "en": "No fix published yet. Follow issue #8."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #8",
+          "en": "GitHub issue #8"
+        },
+        "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/8"
+      },
+      {
+        "id": "A2",
         "status": "open",
         "symptom": {
           "de": "Please, add fps counter and improve performance",
@@ -6255,7 +6278,7 @@
         "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/7"
       },
       {
-        "id": "A2",
+        "id": "A3",
         "status": "open",
         "symptom": {
           "de": "United Offensive when?",
@@ -6278,7 +6301,7 @@
         "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/6"
       },
       {
-        "id": "A3",
+        "id": "A4",
         "status": "open",
         "symptom": {
           "de": "que edición de cod 1.5 soporta?",
@@ -6299,29 +6322,6 @@
           "en": "GitHub issue #5"
         },
         "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/5"
-      },
-      {
-        "id": "A4",
-        "status": "open",
-        "symptom": {
-          "de": "Physical Controller Support",
-          "en": "Physical Controller Support"
-        },
-        "ursache": {
-          "de": "Unbekannt (offenes Issue).",
-          "en": "Unknown (open issue)."
-        },
-        "loesung": [
-          {
-            "de": "Noch keine Lösung veröffentlicht. Issue #3 verfolgen.",
-            "en": "No fix published yet. Follow issue #3."
-          }
-        ],
-        "quelle": {
-          "de": "GitHub-Issue #3",
-          "en": "GitHub issue #3"
-        },
-        "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/3"
       },
       {
         "id": "A5",
@@ -6347,9 +6347,531 @@
         "quelle_url": "https://github.com/Dr3amyBerry/callofrecomp/issues/2"
       }
     ],
-    "sterne": 31,
-    "zuletzt_aktiv": "2026-12-21",
+    "sterne": 35,
+    "zuletzt_aktiv": "2026-12-24",
     "pruefdatum": null,
     "entwurf_vom": "2026-12-21"
+  },
+  {
+    "id": "zakuroishi",
+    "auto": true,
+    "repo": "Sekyleky/Zakuroishi",
+    "spiel": "Zakuroishi",
+    "mod_name": "Sekyleky/Zakuroishi",
+    "typ": "recomp",
+    "bild": "images/zakuroishi.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "Zakuroishi",
+      "3ds",
+      "3ds emulator",
+      "android emulator",
+      "aot",
+      "emulator",
+      "hd textures",
+      "nintendo 3ds",
+      "rust",
+      "static recompilation",
+      "vulkan"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Open-source 3DS emulator for Android phones, tablets and handhelds, with one screen or two. Games run as native ARM64 code, with HD textures, frame generation and mods. A fork of Zakuro, developed with the help of AI. Only the interface is closed source.",
+      "en": "Description from GitHub: Open-source 3DS emulator for Android phones, tablets and handhelds, with one screen or two. Games run as native ARM64 code, with HD textures, frame generation and mods. A fork of Zakuro, developed with the help of AI. Only the interface is closed source."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/Sekyleky/Zakuroishi",
+    "apk": true,
+    "entwickler_thread": "https://github.com/Sekyleky/Zakuroishi/issues",
+    "weitere_quellen": [
+      {
+        "titel": {
+          "de": "Projektseite",
+          "en": "Project page"
+        },
+        "url": "https://github.com/Sekyleky/Zakuroishi/releases/latest"
+      }
+    ],
+    "bekannte_fehler": [],
+    "sterne": 20,
+    "zuletzt_aktiv": "2026-12-24",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-24"
+  },
+  {
+    "id": "apricot-native",
+    "auto": true,
+    "repo": "MicheleYin/apricot-native",
+    "spiel": "apricot native",
+    "mod_name": "MicheleYin/apricot-native",
+    "typ": "recomp",
+    "bild": "images/apricot-native.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "apricot-native",
+      "apricot native",
+      "3ds",
+      "recomp",
+      "recompilation"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Nintendo 3DS games recompiled for the Ayn Thor and other Android handhelds. A fork of Pocket Native.",
+      "en": "Description from GitHub: Nintendo 3DS games recompiled for the Ayn Thor and other Android handhelds. A fork of Pocket Native."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/MicheleYin/apricot-native",
+    "apk": true,
+    "entwickler_thread": "https://github.com/MicheleYin/apricot-native",
+    "weitere_quellen": [],
+    "bekannte_fehler": [],
+    "sterne": 3,
+    "zuletzt_aktiv": "2026-12-24",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-24"
+  },
+  {
+    "id": "dsr-native",
+    "auto": true,
+    "repo": "kvse/dsr-native",
+    "spiel": "dsr native",
+    "mod_name": "kvse/dsr-native",
+    "typ": "recomp",
+    "bild": "images/dsr-native.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "dsr-native",
+      "dsr native"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Static Recompilation of Dark Souls Remastered for Nintendo Switch on Android.",
+      "en": "Description from GitHub: Static Recompilation of Dark Souls Remastered for Nintendo Switch on Android."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "unclear",
+    "lizenz": {
+      "de": "nicht angegeben",
+      "en": "not stated"
+    },
+    "originalquelle": "https://github.com/kvse/dsr-native",
+    "apk": true,
+    "entwickler_thread": "https://github.com/kvse/dsr-native/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "font size",
+          "en": "font size"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #176 verfolgen.",
+            "en": "No fix published yet. Follow issue #176."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #176",
+          "en": "GitHub issue #176"
+        },
+        "quelle_url": "https://github.com/kvse/dsr-native/issues/176"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Unstable fps",
+          "en": "Unstable fps"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #173 verfolgen.",
+            "en": "No fix published yet. Follow issue #173."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #173",
+          "en": "GitHub issue #173"
+        },
+        "quelle_url": "https://github.com/kvse/dsr-native/issues/173"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "Show battery temperature as a setting",
+          "en": "Show battery temperature as a setting"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #172 verfolgen.",
+            "en": "No fix published yet. Follow issue #172."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #172",
+          "en": "GitHub issue #172"
+        },
+        "quelle_url": "https://github.com/kvse/dsr-native/issues/172"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "The game crashes as soon as I start it after creating my character.",
+          "en": "The game crashes as soon as I start it after creating my character."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #171 verfolgen.",
+            "en": "No fix published yet. Follow issue #171."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #171",
+          "en": "GitHub issue #171"
+        },
+        "quelle_url": "https://github.com/kvse/dsr-native/issues/171"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "1080p rendering option; SGSR upscaling support",
+          "en": "1080p rendering option; SGSR upscaling support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #168 verfolgen.",
+            "en": "No fix published yet. Follow issue #168."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #168",
+          "en": "GitHub issue #168"
+        },
+        "quelle_url": "https://github.com/kvse/dsr-native/issues/168"
+      }
+    ],
+    "sterne": 319,
+    "zuletzt_aktiv": "2026-12-24",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-24"
+  },
+  {
+    "id": "sh4-pc",
+    "auto": true,
+    "repo": "phoenixd123/sh4-pc",
+    "spiel": "sh4 pc",
+    "mod_name": "phoenixd123/sh4-pc",
+    "typ": "recomp",
+    "bild": "images/sh4-pc.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "sh4-pc",
+      "sh4 pc"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Silent Hill 4: The Room - native Windows port, recompiled from the GOG release (based on sh4vita)",
+      "en": "Description from GitHub: Silent Hill 4: The Room - native Windows port, recompiled from the GOG release (based on sh4vita)"
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "GPL-3.0",
+    "originalquelle": "https://github.com/phoenixd123/sh4-pc",
+    "apk": true,
+    "entwickler_thread": "https://github.com/phoenixd123/sh4-pc/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Linux and appimage support",
+          "en": "Linux and appimage support"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #1 verfolgen.",
+            "en": "No fix published yet. Follow issue #1."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #1",
+          "en": "GitHub issue #1"
+        },
+        "quelle_url": "https://github.com/phoenixd123/sh4-pc/issues/1"
+      }
+    ],
+    "sterne": 14,
+    "zuletzt_aktiv": "2026-12-24",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-24"
+  },
+  {
+    "id": "chaotixrecompiled",
+    "auto": true,
+    "repo": "YuutaTsubasa/ChaotixRecompiled",
+    "spiel": "Chaotix Recompiled",
+    "mod_name": "YuutaTsubasa/ChaotixRecompiled",
+    "typ": "recomp",
+    "bild": "images/chaotixrecompiled.svg",
+    "bild_alt": {
+      "de": "Pixelbild: Chip neben einem Bildschirm",
+      "en": "Pixel art: a chip next to a screen"
+    },
+    "namensvarianten": [
+      "ChaotixRecompiled",
+      "Chaotix Recompiled",
+      "cpp17",
+      "decompilation",
+      "sdl3",
+      "sega 32x",
+      "static recompilation"
+    ],
+    "kurz": {
+      "de": "Beschreibung aus GitHub: Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
+      "en": "Description from GitHub: Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included."
+    },
+    "du_brauchst": [
+      {
+        "de": "Ein Dual-Screen-Gerät wie den AYN Thor (laut automatischer Einordnung, bitte in der README prüfen)",
+        "en": "A dual-screen device like the AYN Thor (auto-detected, please check the README)"
+      },
+      {
+        "de": "APK aus den Releases der Originalquelle",
+        "en": "APK from the original source's releases"
+      },
+      {
+        "de": "Weitere Voraussetzungen wie Spieldateien oder ROM: siehe README",
+        "en": "Other requirements such as game files or ROM: see README"
+      }
+    ],
+    "kosten": "none_mentioned",
+    "open_source": "yes",
+    "lizenz": "MIT",
+    "originalquelle": "https://github.com/YuutaTsubasa/ChaotixRecompiled",
+    "apk": true,
+    "entwickler_thread": "https://github.com/YuutaTsubasa/ChaotixRecompiled/issues",
+    "weitere_quellen": [],
+    "bekannte_fehler": [
+      {
+        "id": "A1",
+        "status": "open",
+        "symptom": {
+          "de": "Level Editor and Creator",
+          "en": "Level Editor and Creator"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #229 verfolgen.",
+            "en": "No fix published yet. Follow issue #229."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #229",
+          "en": "GitHub issue #229"
+        },
+        "quelle_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/229"
+      },
+      {
+        "id": "A2",
+        "status": "open",
+        "symptom": {
+          "de": "Adding a physicist",
+          "en": "Adding a physicist"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #223 verfolgen.",
+            "en": "No fix published yet. Follow issue #223."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #223",
+          "en": "GitHub issue #223"
+        },
+        "quelle_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/223"
+      },
+      {
+        "id": "A3",
+        "status": "open",
+        "symptom": {
+          "de": "There is a bug in the 64-bit version.",
+          "en": "There is a bug in the 64-bit version."
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #216 verfolgen.",
+            "en": "No fix published yet. Follow issue #216."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #216",
+          "en": "GitHub issue #216"
+        },
+        "quelle_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/216"
+      },
+      {
+        "id": "A4",
+        "status": "open",
+        "symptom": {
+          "de": "Error in the stage BOTANIC BASE In Solo mode",
+          "en": "Error in the stage BOTANIC BASE In Solo mode"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #208 verfolgen.",
+            "en": "No fix published yet. Follow issue #208."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #208",
+          "en": "GitHub issue #208"
+        },
+        "quelle_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/208"
+      },
+      {
+        "id": "A5",
+        "status": "open",
+        "symptom": {
+          "de": "In the process solo There is a problem",
+          "en": "In the process solo There is a problem"
+        },
+        "ursache": {
+          "de": "Unbekannt (offenes Issue).",
+          "en": "Unknown (open issue)."
+        },
+        "loesung": [
+          {
+            "de": "Noch keine Lösung veröffentlicht. Issue #206 verfolgen.",
+            "en": "No fix published yet. Follow issue #206."
+          }
+        ],
+        "quelle": {
+          "de": "GitHub-Issue #206",
+          "en": "GitHub issue #206"
+        },
+        "quelle_url": "https://github.com/YuutaTsubasa/ChaotixRecompiled/issues/206"
+      }
+    ],
+    "sterne": 86,
+    "zuletzt_aktiv": "2026-12-24",
+    "pruefdatum": null,
+    "entwurf_vom": "2026-12-24"
   }
 ]
